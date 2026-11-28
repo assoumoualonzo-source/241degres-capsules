@@ -1,0 +1,97 @@
+{
+  "type": "info",
+  "date": "28 NOV. 2026",
+  "title": "Poulet importé fini en janvier, médecine traditionnelle encadrée, Oligui Nguema au sommet de la CEEAC, salaires bloqués à l'AGASA, reprise du National Foot : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabonreview · 26/11/2026",
+      "kicker": "1 · TON ASSIETTE",
+      "headline": "POULET IMPORTÉ :\nFINI EN JANVIER",
+      "problem": "Le Gabon achète encore presque tout son poulet à l'étranger",
+      "clear": "Plus d'importations au 1er janvier, poulet local à Noël",
+      "voice": "Première info, ton assiette. Le ministre de l'Agriculture le confirme : à partir du 1er janvier 2027, le Gabon arrête d'importer le poulet de chair. Il promet du poulet gabonais dans nos assiettes dès le 24 décembre. Des poussins arrivent déjà par avion pour les éleveurs du pays. La grande question maintenant : le prix au marché.",
+      "cover": "POULET IMPORTÉ : FINI EN JANVIER"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : AGP Gabon · 28/11/2026",
+      "kicker": "2 · TA SANTÉ",
+      "headline": "MÉDECINE TRADI :\nDES RÈGLES",
+      "problem": "Des soins traditionnels sans vrai cadre, donc sans contrôle",
+      "clear": "16 textes validés : praticiens reconnus, produits classés",
+      "voice": "Deuxième info, ta santé. Les tradipraticiens vont enfin avoir des règles. Vendredi à Libreville, le ministère de la Santé a validé seize textes pour encadrer la médecine traditionnelle : qui a le droit de soigner, dans quels lieux, et avec quels produits. Objectif : protéger les patients et faire travailler ensemble médecine traditionnelle et hôpital.",
+      "cover": "MÉDECINE TRADITIONNELLE ENCADRÉE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabon Media Time · 28/11/2026",
+      "kicker": "3 · AFRIQUE CENTRALE",
+      "headline": "AFRIQUE CENTRALE :\nSOMMET À MALABO",
+      "problem": "Voyager et commercer entre pays voisins reste compliqué",
+      "clear": "Libre circulation à accélérer. Le Tchad prend la présidence",
+      "voice": "Troisième info, l'Afrique centrale. Vendredi, à Malabo, Brice Clotaire Oligui Nguema a participé au sommet de la C E E A C, la communauté des pays d'Afrique centrale. Il a demandé que les accords signés soient vraiment appliqués. Les chefs d'État veulent faciliter les voyages et le commerce entre pays voisins. Le Tchad prend la présidence, et le départ du Rwanda est acté.",
+      "cover": "SOMMET CEEAC : OLIGUI À MALABO"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabonreview · 27/11/2026",
+      "kicker": "4 · TON SALAIRE",
+      "headline": "AGASA : SALAIRES\nBLOQUÉS",
+      "problem": "Une erreur de l'administration prive 24 agents de salaire",
+      "clear": "Le syndicat exige les salaires et un calendrier de paiement",
+      "voice": "Quatrième info, ton salaire. À l'AGASA, l'agence qui contrôle ce que tu manges, vingt-quatre fonctionnaires ne sont plus payés depuis fin octobre. En cause : une confusion de l'administration, qui croyait qu'ils touchaient deux salaires. Vendredi, une partie d'entre eux a été renvoyée dans leurs ministères d'origine. Leur syndicat réclame les salaires et les rappels.",
+      "cover": "AGASA : 24 AGENTS SANS SALAIRE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : L'Union · 27/11/2026",
+      "kicker": "5 · SPORT",
+      "headline": "NATIONAL FOOT :\nC'EST REPARTI",
+      "problem": "Le championnat a été repoussé plusieurs fois cette saison",
+      "clear": "Mangasport–CF Mounana en ouverture ce samedi à Angondjé",
+      "voice": "Cinquième info, le foot. Le championnat national est enfin reparti ! Ce samedi à 15 heures 30, au stade de l'Amitié d'Angondjé, Mangasport, le champion en titre, a ouvert la saison face au CF Mounana, de retour en première division. Cette fois, le championnat est soutenu par la Gabonaise des jeux. Le score ? Dis-le-nous en commentaire.",
+      "cover": "NATIONAL FOOT : C'EST REPARTI"
+    },
+    {
+      "kind": "civic",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "LE RÉFLEXE CITOYEN",
+      "headline": "NE LÂCHE\nPAS TES\nSOINS.",
+      "question": "Parle à ton médecin avant de changer de traitement",
+      "voice": "Le réflexe citoyen du jour : médecine traditionnelle ou pas, n'arrête jamais un traitement de l'hôpital sans en parler à ton médecin. Les deux peuvent aller ensemble, mais pas en cachette."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Poulet importé interdit au 1er janvier 2027, poulet local le 24 décembre : https://www.gabonreview.com/poufa-75-200-poussins-deja-receptionnes/ | https://directinfosgabon.com/poulet-made-in-gabon-1-750-fcfa-le-kilo-des-le-24-decembre-2026/ (propos du ministre de l'Agriculture sur Gabon 24, 25/11/2026)",
+    "Médecine traditionnelle, 16 textes validés : https://agpgabon.ga/gabon-medecine-traditionnelle-16-textes-pour-renforcer-lintegration-dans-le-systeme-de-sante/ | https://www.gabonreview.com/medecine-traditionnelle-le-gabon-accelere-son-integration-au-systeme-de-sante/ | https://fr.infosgabon.com/gabon-la-medecine-traditionnelle-a-lheure-de-la-reforme-libreville-veut-sortir-les-tradipraticiens-de-linformel/",
+    "Oligui Nguema au 27e sommet de la CEEAC (Sipopo, Malabo) : https://www.union.sonapresse.com/fr/ceeac-oligui-nguema-appelle-la-mise-en-oeuvre-effective-des-textes | https://gabonactu.com/blog/2026/11/28/ceeac-le-tchad-prend-la-presidence-tournante-de-lorganisation/ | https://gabonmediatime.com/ceeac-le-retrait-du-rwanda-desormais-acte-a-sipopo/",
+    "AGASA, salaires suspendus : https://gabonactu.com/blog/2026/11/27/agasa-14-fonctionnaires-renvoyes-dans-leurs-administrations-dorigine/ | https://www.gabonreview.com/agasa-24-agents-prives-de-salaire-le-malaise-social-sinstalle/",
+    "Reprise du National Foot 1 le 28 novembre : https://www.union.sonapresse.com/fr/national-foot-enfin-la-reprise | https://www.gabonreview.com/national-foot-la-linafp-fixe-la-reprise-du-championnat-au-28-novembre/"
+  ],
+  "credits": "Photos : Gabonreview (poussins du POUFA à l'aéroport ; agents de l'AGASA), AGP Gabon (atelier sur la médecine traditionnelle), Gabon Media Time (photo de famille du sommet de la CEEAC), L'Union (Mangasport) ; Unsplash (burak cesur)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PouletLocal #MedecineTraditionnelle #CEEAC #AGASA #NationalFoot"
+}

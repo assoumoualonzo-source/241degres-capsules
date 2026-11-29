@@ -1,0 +1,61 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "29 NOV. 2026",
+  "title": "Artistes gabonais : le BUGADA paie les droits d'auteur 2025 à partir de ce lundi 30 novembre 🎨🎶📚 Ton jour, l'heure et les papiers à prendre",
+  "cover_title": "TES DROITS\nD'AUTEUR PAYÉS",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1585619443911-c2bb23fb2a49?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "TES DROITS\nD'AUTEUR\nPAYÉS !",
+      "voice": "Artiste du Gabon, tes droits d'auteur 2025 sont payés dès demain. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "kicker": "DÈS LUNDI 30",
+      "headline": "DROITS 2025 :\nLA PAIE ARRIVE",
+      "voice": "Le Bugada, le Bureau gabonais des droits d'auteur, lance le paiement des droits de l'exercice 2025. Ça commence ce lundi 30 novembre, à son siège du Haut de Gué-Gué, à Libreville.",
+      "image": "https://images.unsplash.com/photo-1608539091730-04103fc424b4?w=2400&q=85"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "kicker": "TON JOUR",
+      "headline": "3 JOURS,\n3 SECTIONS",
+      "voice": "Lundi, c'est le tour des arts dramatiques et des arts figuratifs. Mardi premier décembre, la littérature. Et mercredi 2 décembre, la musique. Chacun son jour, pour éviter la foule.",
+      "image": "https://images.unsplash.com/photo-1736722679797-6d6c70a87826?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1642543492383-8893a7d9d6b6?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "QUOI\nPRENDRE ?",
+      "problem": "Tes droits 2025 t'attendent au Haut de Gué-Gué",
+      "clear": "Carte de membre + pièce d'identité, de 9 h à 15 h",
+      "voice": "Pense à ta carte de membre, et à ta pièce d'identité, l'original et une copie : carte d'identité, passeport ou permis. Paiements de 9 heures à 15 heures."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1681985155628-d39383de04ba?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Partage à un artiste !",
+      "voice": "Et toi, tu connais un artiste concerné ? Envoie-lui la vidéo, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Gabonactu, « Bugada : le paiement des droits d'auteur 2025 débute le 30 novembre », 27/11/2026 : https://gabonactu.com/blog/2026/11/27/bugada-le-paiement-des-droits-dauteur-2025-debute-le-30-novembre/",
+    "Gabon Media Time, « Droits d'auteur : les artistes à la caisse dès le 30 novembre », 29/11/2026 : https://gabonmediatime.com/droits-dauteur-les-artistes-a-la-caisse-des-le-30-novembre/"
+  ],
+  "credits": "Photos d'illustration : Unsplash (Victor Eke, Joecalih, Maslah Arts, Kelly Sikkema, Mika Chavala).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #DroitsDAuteur #ArtistesGabonais #MusiqueGabonaise #pourtoi",
+  "cover_shot_scene": 1
+}

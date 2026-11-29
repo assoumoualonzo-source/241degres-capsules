@@ -1,0 +1,96 @@
+{
+  "type": "info",
+  "date": "29 NOV. 2026",
+  "title": "Novembre bleu et dépistage, fin des recherches pour le Prospector 5, paiement des droits d'auteur, Oligui Nguema et les salaires des dirigeants publics, Mangasport gagne la reprise du National Foot : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabon Media Time · 28/11/2026",
+      "kicker": "1 · TA SANTÉ",
+      "headline": "NOVEMBRE BLEU :\nFAIS-TOI DÉPISTER",
+      "problem": "Le cancer de la prostate est souvent découvert trop tard",
+      "clear": "Un examen simple chez le médecin peut te sauver la vie",
+      "voice": "Première info, ta santé. Novembre bleu se termine. Ce mois sert à parler des cancers des hommes, surtout celui de la prostate. Ce week-end, à Libreville, au Trésor public, à Mouila ou à Tchibanga, des journées de sensibilisation ont eu lieu. Le message est le même partout : fais-toi dépister tôt. Un cancer trouvé tôt se soigne mieux.",
+      "cover": "PROSTATE : FAIS-TOI DÉPISTER"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabon 24 · 28/11/2026",
+      "kicker": "2 · SÉCURITÉ EN MER",
+      "headline": "PROSPECTOR 5 :\nFIN DES RECHERCHES",
+      "problem": "Un travailleur disparu n'a jamais été retrouvé",
+      "clear": "Les enquêtes continuent. Aucune pollution constatée",
+      "voice": "Deuxième info, la sécurité en mer. Après plus d'un mois, la Marine nationale arrête les recherches autour du Prospector 5. Cette plateforme pétrolière a coulé fin octobre au large de Mayoumba. Quatre corps ont été retrouvés, mais un travailleur indien reste introuvable. Les enquêtes continuent pour comprendre le naufrage. Bonne nouvelle : aucune pollution n'a été constatée.",
+      "cover": "PROSPECTOR 5 : RECHERCHES FINIES"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1585619443911-c2bb23fb2a49?w=2400&q=85",
+      "kicker": "3 · CULTURE",
+      "headline": "DROITS D'AUTEUR :\nPAIEMENT LUNDI",
+      "problem": "Les artistes attendent l'argent de leurs œuvres de 2025",
+      "clear": "Au BUGADA à Gué-Gué, avec ta carte de membre et ta pièce",
+      "voice": "Troisième info, la culture. Tu es artiste ? C'est l'heure de toucher tes droits d'auteur de 2025. Le Bugada, le bureau qui collecte l'argent des œuvres, paie à partir de ce lundi, à Gué-Gué. Lundi, le théâtre et les arts plastiques. Mardi, les écrivains. Mercredi, les musiciens. N'oublie pas ta carte de membre et ta pièce d'identité.",
+      "cover": "DROITS D'AUTEUR : PAIEMENT LUNDI"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : L'Union · 27/11/2026",
+      "kicker": "4 · ARGENT PUBLIC",
+      "headline": "SALAIRES DES DG :\nNOUVELLES RÈGLES",
+      "problem": "Les salaires des patrons du public sont payés par l'État",
+      "clear": "DG et PCA convoqués à la présidence les 2 et 3 décembre",
+      "voice": "Quatrième info, l'argent public. Sur instruction du président Brice Clotaire Oligui Nguema, les patrons des entreprises et établissements publics sont convoqués à la présidence mercredi et jeudi. On va leur présenter un nouveau cadre pour leurs salaires. Les montants ne sont pas encore connus. Ces salaires sont payés avec l'argent de l'État.",
+      "cover": "SALAIRES DES DG : NOUVEAU CADRE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonactu · 29/11/2026",
+      "kicker": "5 · SPORT",
+      "headline": "NATIONAL FOOT :\nMANGASPORT 3-1",
+      "problem": "Le championnat reprenait après plusieurs reports",
+      "clear": "Prochaine journée le week-end du 12 décembre",
+      "voice": "Cinquième info, le foot. Pour la reprise du championnat national, Mangasport, le champion en titre, a battu le CF Mounana trois buts à un, samedi, au stade de l'Amitié d'Angondjé. Ce stade n'avait plus accueilli de match officiel depuis près de dix ans. Prochain rendez-vous : le week-end du 12 décembre. Ton pronostic ? Dis-le en commentaire.",
+      "cover": "NATIONAL FOOT : MANGASPORT 3-1"
+    },
+    {
+      "kind": "civic",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "LE RÉFLEXE CITOYEN",
+      "headline": "VA TE\nFAIRE\nDÉPISTER.",
+      "question": "Et parles-en aux hommes de ta famille",
+      "voice": "Le réflexe citoyen du jour : ne laisse pas la gêne décider pour toi. Va voir un médecin pour un dépistage, et parles-en aux hommes de ta famille. Un simple rendez-vous peut sauver une vie."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Novembre bleu, sensibilisation au dépistage du cancer de la prostate : https://agpgabon.ga/gabon-sante-le-centre-medical-dakebe-eugene-tcha-tcha-se-mobilise-pour-le-depistage-du-cancer-de-la-prostate/ | https://gabonmediatime.com/novembre-bleu-la-dgcpt-mobilisee-contre-le-cancer-de-la-prostate/ | https://agpgabon.ga/gabon-sante-novembre-bleu-les-aumoniers-sensibilisent-aux-cancers-masculins-a-mouila/ | https://agpgabon.ga/gabon-sante-novembre-bleu-ladministration-locale-mobilisee-pour-une-marche-de-sensibilisation-a-tchibanga/",
+    "Prospector 5, fin des recherches (communiqué du Commandement des opérations de secours, 28/11/2026) : https://www.gabonreview.com/naufrage-du-prospector-5-les-recherches-officiellement-arretees/ | https://www.union.sonapresse.com/fr/drame-de-mayumba-port-gentil-pleure-sous-la-pluie-ses-morts-revenus-de-la-mer",
+    "BUGADA, paiement des droits d'auteur 2025 dès le 30 novembre : https://gabonactu.com/blog/2026/11/27/bugada-le-paiement-des-droits-dauteur-2025-debute-le-30-novembre/ | https://gabonmediatime.com/droits-dauteur-les-artistes-a-la-caisse-des-le-30-novembre/",
+    "Présidence, nouveau cadre de rémunération des dirigeants publics (communiqué du Secrétariat général de la Présidence) : https://fr.infosgabon.com/gabon-la-presidence-convoque-les-dirigeants-publics-autour-dune-nouvelle-politique-de-remuneration/ | contexte : https://www.gabonreview.com/salaires-voitures-cumuls-letat-fixe-les-limites-aux-dirigeants-publics/",
+    "National Foot 1, Mangasport 3-1 CF Mounana : https://gabonactu.com/blog/2026/11/29/national-foot-1-las-mangasport-humilie-le-cf-mounana-pour-son-retour-dans-lelite/ | https://fr.infosgabon.com/gabon-national-foot-1-mangasport-frappe-fort-et-reussit-son-entree-face-a-mounana/ | https://www.union.sonapresse.com/fr"
+  ],
+  "credits": "Photos : Gabon Media Time (journée Novembre bleu à la DGCPT), Gabon 24 via Gabonreview (vice-amiral Bekale Meyong), L'Union (arrivée d'Oligui Nguema à Malabo), Gabonactu (AS Mangasport) ; Unsplash (Victor Eke, burak cesur)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #NovembreBleu #Prospector5 #BUGADA #NationalFoot #Mangasport"
+}

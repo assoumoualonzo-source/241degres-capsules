@@ -5,8 +5,8 @@
   "cover_pill_color": "green",
   "cover_image_scene": 1,
   "date": "29 NOV. 2026",
-  "title": "Artistes gabonais : le BUGADA paie les droits d'auteur 2025 à partir de ce lundi 30 novembre 🎨🎶📚 Ton jour, l'heure et les papiers à prendre",
-  "cover_title": "TES DROITS\nD'AUTEUR PAYÉS",
+  "title": "Artistes gabonais : le BUGADA paie les droits d'auteur 2025 à partir de ce lundi 30 novembre 🎨🎶📚 Les jours, l'heure et les papiers à prendre",
+  "cover_title": "DROITS 2025 :\nARTISTES PAYÉS",
   "voice": "fr-FR-HenriNeural",
   "rate": "+5%",
   "scenes": [
@@ -14,8 +14,8 @@
       "kind": "hook",
       "image": "https://images.unsplash.com/photo-1585619443911-c2bb23fb2a49?w=2400&q=85",
       "kicker": "CULTURE",
-      "headline": "TES DROITS\nD'AUTEUR\nPAYÉS !",
-      "voice": "Artiste du Gabon, tes droits d'auteur 2025 sont payés dès demain. On t'explique."
+      "headline": "ARTISTES :\nPAYÉS DÈS\nDEMAIN",
+      "voice": "Bonne nouvelle pour les artistes gabonais : leurs droits d'auteur 2025 sont payés dès demain."
     },
     {
       "kind": "screen",
@@ -28,7 +28,7 @@
     {
       "kind": "screen",
       "shot": "shots/02.jpg",
-      "kicker": "TON JOUR",
+      "kicker": "LE CALENDRIER",
       "headline": "3 JOURS,\n3 SECTIONS",
       "voice": "Lundi, c'est le tour des arts dramatiques et des arts figuratifs. Mardi premier décembre, la littérature. Et mercredi 2 décembre, la musique. Chacun son jour, pour éviter la foule.",
       "image": "https://images.unsplash.com/photo-1736722679797-6d6c70a87826?w=2400&q=85"
@@ -37,10 +37,10 @@
       "kind": "brief",
       "image": "https://images.unsplash.com/photo-1642543492383-8893a7d9d6b6?w=2400&q=85",
       "kicker": "PRATIQUE",
-      "headline": "QUOI\nPRENDRE ?",
-      "problem": "Tes droits 2025 t'attendent au Haut de Gué-Gué",
+      "headline": "QUOI\nAPPORTER ?",
+      "problem": "Les droits 2025 se retirent au Haut de Gué-Gué",
       "clear": "Carte de membre + pièce d'identité, de 9 h à 15 h",
-      "voice": "Pense à ta carte de membre, et à ta pièce d'identité, l'original et une copie : carte d'identité, passeport ou permis. Paiements de 9 heures à 15 heures."
+      "voice": "Les artistes doivent venir avec leur carte de membre et une pièce d'identité, l'original et une copie : carte d'identité, passeport ou permis. Paiements de 9 heures à 15 heures."
     },
     {
       "kind": "cta",

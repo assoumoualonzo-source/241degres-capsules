@@ -15,6 +15,7 @@ Démarche d'amélioration continue (PDCA) : chaque retour de Stéphane devient u
 5. **4K et luminosité** : vidéo et vignette en 2160×3840 ; fonds lumineux, voiles légers ; photos Unsplash en grande taille (w=2400).
 6. **Lisibilité** : rien ne chevauche les sous-titres ni le texte ; vérifier les images de contrôle avant chaque rendu final.
 7. **Prononciation** (champ `voice`) : Mayumba = « Mayoumba » ; Ivindo, « in » comme dans « cuisine » ; sigles écrits comme ils se prononcent.
+8. **Pas de réflexe citoyen** (depuis le 30/11/2026, demande de Stéphane) : plus aucune scène `civic` dans aucune vidéo (INFO, CULTURE, BUZZ, EXTRAIT et vidéos ponctuelles). La question aux abonnés passe par la scène cta et la légende.
 
 ## Public
 Le Gabonais moyen, pas un spécialiste. Si un élève de 3e ne comprend pas une phrase, on la réécrit.
@@ -25,8 +26,7 @@ Le Gabonais moyen, pas un spécialiste. Si un élève de 3e ne comprend pas une 
    - **Une info sur le chef de l'État chaque jour, à une place qui varie** (depuis le 28/11/2026) : activités, décisions, audiences, déplacements du président de la République. Ton factuel et neutre : ce qu'il a fait ou décidé, ce que ça change pour les gens. Pas d'éloge ni de critique de notre part. Pour ne pas donner l'image d'un média partisan, elle n'est **pas** systématiquement en premier (voir « Sélection des 5 infos »).
    - Les autres infos : les plus « chaudes » des dernières 24 à 48 h (celles dont tout le monde parle, qui touchent le quotidien).
    - Étiquette (`kicker`) et voix par thème, pas par personne : « 3 · INDUSTRIE », « Troisième info, l'industrie », plutôt que « CHEF DE L'ÉTAT » ou « Première info, le chef de l'État ».
-3. **civic** : un réflexe citoyen concret, lié à une des infos.
-4. **cta** : « Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités. »
+3. **cta** : « Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités. »
 
 ## Veille vidéos et shorts EXTRAIT — discours, entretiens, déclarations
 **Veille (chaque matin)** : les vidéos des dernières 24–48 h où un acteur politique ou une personnalité publique gabonaise (président, ministres, opposants, députés, syndicalistes, dirigeants, sportifs, artistes) dit quelque chose qui fait réagir. Sources : Gabon 24, Gabon 1ère, chaînes YouTube et pages des médias gabonais, RFI, France 24, TV5, Jeune Afrique, pages officielles, et les vidéos dont les médias parlent. Pour chaque vidéo : qui, quoi, où (lien), date, pourquoi elle fait parler (reprises dans les médias, vues si elles sont affichées), le passage à extraire avec son minutage s'il est connu, et un titre proposé. On ne présente jamais une estimation de vues comme un chiffre vérifié.

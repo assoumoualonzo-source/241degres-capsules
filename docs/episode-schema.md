@@ -17,12 +17,12 @@
 ## Types de scènes (`kind`)
 | kind | champs | usage |
 |---|---|---|
-| hook | kicker, headline | accroche, 2 lignes max |
+| hook | kicker, headline, headline_size (facultatif) | accroche, 2 lignes max ; `headline_size` (ex. 150) réduit la police pour un titre de 3 lignes |
 | brief | kicker, headline, problem, clear, cover | une info : titre + POURQUOI ÇA COMPTE + CONCRÈTEMENT (format INFO quotidien) |
 | story | kicker, headline, stat, stat_label | une actu + un chiffre |
 | split | kicker, left_title, left, right_title, right | pour vous / pour l'État |
 | alert | kicker, headline, bullets[3] (les 2 premières = interdits, la dernière = action) | arnaque, sécurité |
-| civic | kicker, headline (3 lignes courtes), question | réflexe citoyen + question |
+| civic | kicker, headline (3 lignes courtes), question | réflexe citoyen + question — **ne plus utiliser** (supprimé de toutes les vidéos depuis le 30/11/2026) |
 | cta | kicker, headline, sub | abonnement + commentaires |
 | rank | kicker, rank, headline, stat, stat_label | élément de top (culture) |
 | screen | kicker, headline, shot, source | capture d'écran créditée d'une publication (short BUZZ) ; `image` facultative (sinon fond flou tiré de la capture) |

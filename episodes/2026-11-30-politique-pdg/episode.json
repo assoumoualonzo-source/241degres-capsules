@@ -5,9 +5,9 @@
   "cover_pill_color": "blue",
   "cover_image_scene": 0,
   "cover_shot_scene": 1,
-  "cover_title": "DIALOGUE VS\nCONGRÈS PDG",
+  "cover_title": "LA MACHINE\nDU PDG SE REMET\nEN ROUTE",
   "date": "30 NOV. 2026",
-  "title": "Congrès du PDG : ce que demandait le Dialogue national, ce qui est fait. Suspension, inéligibilité, pardon : le comparatif 🇬🇦",
+  "title": "La machine du PDG se remet en route : ce que demandait le Dialogue national, ce qui est fait. Suspension, inéligibilité, pardon 🇬🇦",
   "voice": "fr-FR-HenriNeural",
   "rate": "+5%",
   "voice_ref": "assets/voix/stephane_se.json",
@@ -17,8 +17,9 @@
       "image": "shots/k2.jpg",
       "credit": "Photo : AGP Gabon · 30/11/2026",
       "kicker": "POLITIQUE",
-      "headline": "DIALOGUE\nVS PDG",
-      "voice": "Ce week-end, le PDG a tenu son congrès. Pourtant, en 2024, le Dialogue national demandait de le suspendre. Ce qui était demandé, ce qui est fait : on compare."
+      "headline": "LA MACHINE\nDU PDG SE\nREMET EN ROUTE",
+      "voice": "La machine du PDG se remet en route. Ce week-end, le parti a tenu son congrès. Pourtant, en 2024, le Dialogue national demandait de le suspendre. Ce qui était demandé, ce qui est fait : on compare.",
+      "headline_size": 150
     },
     {
       "kind": "brief",
@@ -90,15 +91,6 @@
       "voice": "Et les Gabonais ? Au congrès, Blaise Louembé a lancé : le PDG est là, il est encore là. En face, des opposants et des éditorialistes doutent de la rupture promise le 30 août 2023, surtout quand l'UDB s'affiche au congrès. Sur les réseaux, une vidéo qui compare le Dialogue et le congrès circule beaucoup."
     },
     {
-      "kind": "civic",
-      "image": "shots/k3.jpg",
-      "credit": "Photo : L'Union · 28/11/2026",
-      "kicker": "LE RÉFLEXE CITOYEN",
-      "headline": "VÉRIFIE,\nCOMPARE,\nJUGE.",
-      "question": "Dialogue national : appliquer ou tourner la page ?",
-      "voice": "Le réflexe citoyen : ne te contente pas d'une vidéo. Compare les conclusions du Dialogue avec ce qui se passe, puis fais-toi ton avis. Alors, selon toi : faut-il appliquer les recommandations du Dialogue, ou tourner la page ? Dis-le en commentaire, dans le respect."
-    },
-    {
       "kind": "cta",
       "image": "shots/k2.jpg",
       "credit": "Photo : AGP Gabon · 30/11/2026",
@@ -116,6 +108,6 @@
     "Pardon demandé par le PDG (mars 2024, mars 2025) et réactions : https://gabonmediatime.com/gabon-le-pdg-demande-pardon-au-peuple/ | https://gabonmediatime.com/angelique-ngoma-nous-demandons-encore-pardon-au-peuple-gabonais/ | https://afrique.le360.ma/politique/gabon-lex-parti-au-pouvoir-fait-son-mea-culpa_XCFS3T6VNZD3DD7WSSPOGMG7GQ/",
     "Réactions au congrès : https://www.union.sonapresse.com/fr/13e-congres-ordinaire-le-pdg-est-la | https://gabonmediatime.com/congres-du-pdg-jugglah-essone-interroge-la-realite-de-la-rupture-du-30-aout-2023/ | https://www.gabonreview.com/congres-du-pdg-devoir-dinventaire/"
   ],
-  "credits": "Photos : AGP Gabon (salle du congrès), Gabon Media Time (nouvelle direction du PDG ; Angélique Ngoma, 2024), Gabonreview (drapeaux du DNI, 2024 ; dépôt de candidature de A.-C. Bilie-By-Nze, 2025), Gabonactu (délégation de l'UDB au congrès), L'Union (ouverture du congrès)",
+  "credits": "Photos : AGP Gabon (salle du congrès), Gabon Media Time (nouvelle direction du PDG ; Angélique Ngoma, 2024), Gabonreview (drapeaux du DNI, 2024 ; dépôt de candidature de A.-C. Bilie-By-Nze, 2025), Gabonactu (délégation de l'UDB au congrès)",
   "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PDG #DialogueNational #DNI #PolitiqueGabon"
 }

@@ -443,7 +443,7 @@ class Scene:
         k = sc["kind"]
         self.kicker = pill(sc["kicker"], RED if k == "alert" else (GREEN if k in ("civic", "cta") else YELLOW),
                            WHITE if k in ("alert", "civic", "cta") else BLACK)
-        size = {"hook": 170, "cta": 170, "civic": 130, "brief": 104, "screen": 100}.get(k, 122)
+        size = sc.get("headline_size") or {"hook": 170, "cta": 170, "civic": 130, "brief": 104, "screen": 100}.get(k, 122)
         self.head = text_layer(sc.get("headline", ""), ANTON(size), WHITE, maxw=960, spacing=0.86)
         self.head_lines = [text_layer(l, ANTON(size), WHITE, maxw=960, spacing=0.86) for l in sc.get("headline", "").split("\n")]
         if "stat" in sc:

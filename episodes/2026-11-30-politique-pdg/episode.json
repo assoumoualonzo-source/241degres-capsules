@@ -1,0 +1,121 @@
+{
+  "type": "politique",
+  "cover_style": "short",
+  "cover_pill": "POLITIQUE",
+  "cover_pill_color": "blue",
+  "cover_image_scene": 0,
+  "cover_shot_scene": 1,
+  "cover_title": "DIALOGUE VS\nCONGRÈS PDG",
+  "date": "30 NOV. 2026",
+  "title": "Congrès du PDG : ce que demandait le Dialogue national, ce qui est fait. Suspension, inéligibilité, pardon : le comparatif 🇬🇦",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/k2.jpg",
+      "credit": "Photo : AGP Gabon · 30/11/2026",
+      "kicker": "POLITIQUE",
+      "headline": "DIALOGUE\nVS PDG",
+      "voice": "Ce week-end, le PDG a tenu son congrès. Pourtant, en 2024, le Dialogue national demandait de le suspendre. Ce qui était demandé, ce qui est fait : on compare."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/k1.jpg",
+      "credit": "Photo : Gabon Media Time · 30/11/2026",
+      "shot": "shots/k1.jpg",
+      "source": "Gabon Media Time · 30/11/2026",
+      "kicker": "LE CONGRÈS",
+      "headline": "PDG : UN NOUVEAU\nPRÉSIDENT",
+      "problem": "L'ancien parti au pouvoir cherche sa place depuis 2023",
+      "clear": "Soutien au chef de l'État, accord proposé avec l'UDB",
+      "voice": "D'abord, le congrès. Du 27 au 29 novembre, à Libreville, le PDG a élu Edgard Anicet Mboumbou Miyakou président, et Camélia Ntoutoume-Leclercq secrétaire générale. Le parti veut soutenir le chef de l'État. Il propose même un accord avec l'UDB, le parti présidentiel. L'idée de devenir un parti d'opposition a été écartée.",
+      "cover": "PDG : UN NOUVEAU PRÉSIDENT"
+    },
+    {
+      "kind": "split",
+      "image": "shots/k5.jpg",
+      "credit": "Photo : Gabonreview · 28/04/2024",
+      "kicker": "1 · SUSPENSION",
+      "headline": "SUSPENDRE\nLE PDG ?",
+      "left_title": "DEMANDÉ PAR LE DIALOGUE (2024)",
+      "left": "Suspendre le PDG et ses alliés pendant 3 ans",
+      "left_color": "blue",
+      "right_title": "CE QU'ON OBSERVE (2026)",
+      "right": "Pas de suspension : élections en 2025, congrès en 2026",
+      "right_color": "yellow",
+      "voice": "Premier point, la suspension. En avril 2024, le Dialogue national a recommandé de suspendre le PDG et ses alliés pendant trois ans. Ça n'a pas été appliqué. Le PDG a participé aux élections de 2025, et il vient de tenir son congrès. Son président sortant a salué le choix du chef de l'État de rassembler plutôt qu'exclure."
+    },
+    {
+      "kind": "split",
+      "image": "shots/k6.jpg",
+      "credit": "Photo : Gabonreview · 09/03/2025",
+      "kicker": "2 · INÉLIGIBILITÉ",
+      "headline": "DIRIGEANTS\nINÉLIGIBLES ?",
+      "left_title": "DEMANDÉ PAR LE DIALOGUE (2024)",
+      "left": "Interdire aux dirigeants du PDG de se présenter aux élections",
+      "left_color": "blue",
+      "right_title": "CE QU'ON OBSERVE (2026)",
+      "right": "Pas appliqué : un ex-cadre du PDG candidat à la présidentielle",
+      "right_color": "yellow",
+      "voice": "Deuxième point, l'inéligibilité. Le Dialogue voulait interdire aux dirigeants du PDG de se présenter aux prochaines élections. Là aussi, ce n'est pas appliqué. Exemple : Alain-Claude Bilie-By-Nze, ancien cadre du PDG et dernier Premier ministre d'Ali Bongo, a été candidat à la présidentielle d'avril 2025. Il est arrivé deuxième."
+    },
+    {
+      "kind": "split",
+      "image": "shots/k7.jpg",
+      "credit": "Photo : Gabon Media Time · 13/03/2024",
+      "kicker": "3 · PARDON",
+      "headline": "DEMANDER\nPARDON ?",
+      "left_title": "DEMANDÉ PAR LE DIALOGUE (2024)",
+      "left": "Que les dirigeants du PDG demandent pardon au peuple",
+      "left_color": "blue",
+      "right_title": "CE QU'ON OBSERVE (2026)",
+      "right": "Fait : pardon demandé en mars 2024, puis redit en 2025",
+      "right_color": "green",
+      "voice": "Troisième point, le pardon. Le Dialogue demandait aux dirigeants du PDG de demander pardon aux Gabonais. Ça, c'est fait. Dès mars 2024, avant même le Dialogue, Angélique Ngoma, alors secrétaire générale, a demandé pardon au nom du parti. Elle l'a redit en 2025. Mais pour certains Gabonais, ce pardon ne suffit pas."
+    },
+    {
+      "kind": "split",
+      "image": "shots/k8.jpg",
+      "credit": "Photo : Gabonactu · 27/11/2026",
+      "kicker": "ET LES GABONAIS ?",
+      "headline": "QU'EN PENSENT\nLES GABONAIS ?",
+      "left_title": "CÔTÉ PDG",
+      "left": "« Le PDG est là. Il est là. Il est encore là. » (Blaise Louembé)",
+      "left_color": "green",
+      "right_title": "CÔTÉ CRITIQUES",
+      "right": "Des opposants doutent de la rupture promise le 30 août 2023",
+      "right_color": "red",
+      "voice": "Et les Gabonais ? Au congrès, Blaise Louembé a lancé : le PDG est là, il est encore là. En face, des opposants et des éditorialistes doutent de la rupture promise le 30 août 2023, surtout quand l'UDB s'affiche au congrès. Sur les réseaux, une vidéo qui compare le Dialogue et le congrès circule beaucoup."
+    },
+    {
+      "kind": "civic",
+      "image": "shots/k3.jpg",
+      "credit": "Photo : L'Union · 28/11/2026",
+      "kicker": "LE RÉFLEXE CITOYEN",
+      "headline": "VÉRIFIE,\nCOMPARE,\nJUGE.",
+      "question": "Dialogue national : appliquer ou tourner la page ?",
+      "voice": "Le réflexe citoyen : ne te contente pas d'une vidéo. Compare les conclusions du Dialogue avec ce qui se passe, puis fais-toi ton avis. Alors, selon toi : faut-il appliquer les recommandations du Dialogue, ou tourner la page ? Dis-le en commentaire, dans le respect."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/k2.jpg",
+      "credit": "Photo : AGP Gabon · 30/11/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Congrès du PDG (27-29/11/2026), nouvelle direction et recommandations : https://gabonmediatime.com/pdg-anicet-mboumbou-miyakou-elu-president-camelia-ntoutoume-leclercq-au-secretariat-general/ | https://agpgabon.ga/gabon-13e-congres-du-pdg-plusieurs-recommandations-formulees-pour-la-restructuration-du-parti/ | https://agpgabon.ga/gabon-13e-congres-edgard-anicet-mboumbou-miyakou-elu-president-du-pdg-camelia-ntoutoume-leclercq-secretaire-general/",
+    "Dialogue national inclusif, suspension du PDG pour 3 ans et inéligibilité de ses dirigeants (avril 2024) : https://www.gabonreview.com/deux-ans-de-transition-suspension-du-pdg-regime-presidentiel-ce-qua-propose-le-dni/ | https://gabonmediatime.com/pdg-bilie-by-nze-biyoghe-mba-angelique-ngoma-et-les-cadres-frappes-dineligibilite-pour-3-ans/ | https://www.gabonreview.com/dni-les-decisions-qui-ont-ete-prises-il-faut-les-respecter-noel-bertrand-boundzanga",
+    "PDG aux élections de 2025 et choix du rassemblement salué par Blaise Louembé : https://www.union.sonapresse.com/fr/pdg-oligui-nguema-entre-rapprochement-et-critiques | https://gabonmediatime.com/congres-du-pdg-une-presence-remarquee-de-ludb-qui-interroge/",
+    "Candidature d'Alain-Claude Bilie-By-Nze à la présidentielle 2025 : https://www.gabonreview.com/de-la-primature-a-la-presidentielle-bilie-by-nze-entre-dans-la-course-electorale-davril-2025/ | https://fr.allafrica.com/stories/202504140559.html",
+    "Pardon demandé par le PDG (mars 2024, mars 2025) et réactions : https://gabonmediatime.com/gabon-le-pdg-demande-pardon-au-peuple/ | https://gabonmediatime.com/angelique-ngoma-nous-demandons-encore-pardon-au-peuple-gabonais/ | https://afrique.le360.ma/politique/gabon-lex-parti-au-pouvoir-fait-son-mea-culpa_XCFS3T6VNZD3DD7WSSPOGMG7GQ/",
+    "Réactions au congrès : https://www.union.sonapresse.com/fr/13e-congres-ordinaire-le-pdg-est-la | https://gabonmediatime.com/congres-du-pdg-jugglah-essone-interroge-la-realite-de-la-rupture-du-30-aout-2023/ | https://www.gabonreview.com/congres-du-pdg-devoir-dinventaire/"
+  ],
+  "credits": "Photos : AGP Gabon (salle du congrès), Gabon Media Time (nouvelle direction du PDG ; Angélique Ngoma, 2024), Gabonreview (drapeaux du DNI, 2024 ; dépôt de candidature de A.-C. Bilie-By-Nze, 2025), Gabonactu (délégation de l'UDB au congrès), L'Union (ouverture du congrès)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PDG #DialogueNational #DNI #PolitiqueGabon"
+}

@@ -25,6 +25,7 @@
 | civic | kicker, headline (3 lignes courtes), question | réflexe citoyen + question — **ne plus utiliser** (supprimé de toutes les vidéos depuis le 30/11/2026) |
 | cta | kicker, headline, sub | abonnement + commentaires |
 | rank | kicker, rank, headline, stat, stat_label | élément de top (culture) |
+| map | kicker, layers [{img, at}], shot (facultatif, pour la vignette) | infographie plein écran : calques 4K fixes (sans zoom) révélés à la fraction `at` de la scène ; carte du Gabon via `tools/carte_littoral.py` |
 | screen | kicker, headline, shot, source | capture d'écran créditée d'une publication (short BUZZ) ; `image` facultative (sinon fond flou tiré de la capture) |
 
 Chaque scène a `image` (URL d'une photo libre de droit, portrait de préférence) et `voice` (texte lu). La durée de la scène suit la voix.

@@ -1,0 +1,91 @@
+{
+  "type": "actu",
+  "cover_style": "short",
+  "cover_pill": "SÉCURITÉ",
+  "cover_pill_color": "red",
+  "cover_image_scene": 0,
+  "cover_shot_scene": 3,
+  "cover_title": "CAMPS DE PÊCHE\nDÉMANTELÉS",
+  "date": "30 NOV. 2026",
+  "title": "Drogue sur le littoral : les camps de pêche démantelés à Libreville et Cocobeach, et la suite annoncée sur la côte. La carte 🗺️",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/m2.jpg",
+      "credit": "Photo : Gabonreview · 19/11/2026",
+      "kicker": "SÉCURITÉ",
+      "headline": "DROGUE :\nLES CAMPS\nDÉMANTELÉS",
+      "voice": "Drogue sur le littoral : depuis la mi-novembre, les forces de sécurité démantèlent des camps de pêche. Où, et quelle suite ? On t'explique, carte à l'appui."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/m1.jpg",
+      "credit": "Photo : Gabonreview · 15/11/2026",
+      "kicker": "1 · LIBREVILLE",
+      "headline": "KINGUÉLÉ ET\nSODUCO",
+      "problem": "Des fumoirs de poisson cachaient du chanvre indien",
+      "clear": "Drogue saisie : 182 millions de FCFA, fumoirs détruits",
+      "voice": "Tout commence le 15 novembre à Libreville. À Kinguélé, puis à Soduco, une force mixte découvre du chanvre indien caché dans une zone de fumage de poisson. Valeur estimée : 182 millions de francs CFA. Des personnes sont interpellées. Quelques jours plus tard, le site de Soduco surnommé « Lagos » est entièrement rasé.",
+      "cover": "KINGUÉLÉ ET SODUCO"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/m4.jpg",
+      "credit": "Photo : Gabon Media Time · 27/11/2026",
+      "kicker": "2 · COCOBEACH",
+      "headline": "CAMP LÉMÉ\nDÉMANTELÉ",
+      "problem": "Un camp soupçonné de servir au trafic de drogue et de migrants",
+      "clear": "Camp incendié, occupants conduits à l'immigration",
+      "voice": "Le 27 novembre, cap au nord, à Cocobeach. Le camp de pêche Lémé est soupçonné de servir au trafic de drogue et à l'immigration clandestine. Pendant l'opération, des ballots de chanvre sont jetés à l'eau. Les agents trouvent aussi onze requins. Le camp est démantelé, puis incendié.",
+      "cover": "COCOBEACH : CAMP LÉMÉ"
+    },
+    {
+      "kind": "map",
+      "image": "shots/map0.jpg",
+      "shot": "shots/map_cover.jpg",
+      "kicker": "LA CARTE",
+      "layers": [
+        {"img": "shots/map0.jpg", "at": 0},
+        {"img": "shots/map1.jpg", "at": 0.2},
+        {"img": "shots/map2.jpg", "at": 0.38},
+        {"img": "shots/map3.jpg", "at": 0.55}
+      ],
+      "voice": "Sur la carte, en rouge, les zones déjà démantelées : Kinguélé et Soduco, à Libreville. Puis le camp Lémé, à Cocobeach. En orange, le reste du littoral. Selon la presse, l'opération doit s'étendre à d'autres points de la côte. Mais les autorités n'ont pas encore dit lesquels."
+    },
+    {
+      "kind": "split",
+      "image": "shots/ga_0.jpg",
+      "credit": "Photo : Gabonactu · 27/11/2026",
+      "kicker": "LES RÉACTIONS",
+      "headline": "ÇA FAIT\nRÉAGIR",
+      "left_title": "CEUX QUI SALUENT",
+      "left": "Une députée demande d'aller jusqu'au bout contre le narcotrafic",
+      "left_color": "green",
+      "right_title": "CEUX QUI S'INQUIÈTENT",
+      "right": "Le Nigeria demande des explications sur ses pêcheurs",
+      "right_color": "red",
+      "voice": "Ces opérations font réagir. La députée Justine Judith Lekogo salue la fermeté des autorités et demande d'aller jusqu'au bout. Au Nigeria, les députés réclament des explications sur le sort de pêcheurs nigérians. Le ministre de l'Intérieur répond : ces opérations ne visent aucune nationalité."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/m4.jpg",
+      "credit": "Photo : Gabon Media Time · 27/11/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Kinguélé et Soduco, chanvre indien saisi (182 millions FCFA estimés) : https://www.gabonreview.com/182-millions-fcfa-de-chanvre-indien-saisis-dans-une-zone-de-fumage-de-poisson/ (15/11/2026, images Gabon Télévision) | https://www.gabonreview.com/soduco-lagos-repaire-presume-de-trafiquants-de-drogue-rase-par-les-forces-de-securite/ (19/11/2026)",
+    "Cocobeach, camp Lémé démantelé (27/11/2026) : https://gabonactu.com/blog/2026/11/27/cocobeach-le-camp-de-peche-leme-demantele-dans-le-cadre-dune-operation-contre-les-trafics/ | https://gabonmediatime.com/cocobeach-demantelement-des-installations-de-pecheurs-etrangers/",
+    "Extension annoncée à d'autres points du littoral (lieux non précisés) : https://gabonmediatime.com/cocobeach-demantelement-des-installations-de-pecheurs-etrangers/ (d'après La Une Media Gabon)",
+    "Réactions : https://fr.allafrica.com/stories/202611210014.html (Justine Judith Lekogo, via Gabonews) | https://www.gabonreview.com/gabon-nigeria-le-demantelement-des-installations-cotieres-provoque-une-reaction-diplomatique-a-abuja/ (Nigeria, ministre de l'Intérieur)",
+    "Fond de carte : geoBoundaries (provinces du Gabon), CC BY 4.0"
+  ],
+  "credits": "Photos : Gabonreview (fumoir de Soduco en feu ; chanvre saisi), Gabon Media Time (camp de Cocobeach), Gabonactu (opération de Cocobeach) ; carte : 241degres, fond geoBoundaries",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Cocobeach #Littoral #Drogue #Sécurité"
+}

@@ -438,6 +438,10 @@ class Scene:
         self.offset, self.total = offset, total
         img = ep_dir / "img" / f"{idx:02d}.jpg"
         self.bg = prep_bg(img)
+        self.layers = None
+        if sc["kind"] == "map":   # infographie : calques 4K fixes (sans zoom ni voile) révélés au fil de la voix
+            self.layers = [(float(l.get("at", 0)), cv2.resize(cv2.cvtColor(cv2.imread(str(ep_dir / l["img"])), cv2.COLOR_BGR2RGB), (RW, RH),
+                            interpolation=cv2.INTER_AREA).astype(np.float32)) for l in sc["layers"]]
         self.dir = 1 if idx % 2 else -1
         self.chunks = chunks(words)
         k = sc["kind"]
@@ -567,6 +571,13 @@ class Scene:
         if t < 0.18 and self.idx > 0:
             fl = Image.new("RGBA", (W, H), (255, 255, 255, int(200 * (1 - t / 0.18))))
             fr.alpha_composite(fl)
+        if self.layers:
+            cur = max((j for j, (a, _) in enumerate(self.layers) if a <= p), default=0)
+            bg = self.layers[cur][1]
+            if cur > 0:
+                f = min(1.0, max(0.0, (t - self.layers[cur][0] * self.dur) / 0.3))
+                bg = self.layers[cur - 1][1] * (1 - f) + bg * f
+            return Image.fromarray(compose(bg.astype(np.uint8), fr))
         return Image.fromarray(compose(bg_frame(self.bg, p, self.dir), fr))
 
 

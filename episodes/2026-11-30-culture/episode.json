@@ -1,0 +1,63 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "30 NOV. 2026",
+  "title": "Tiss Warren Jazz en concert le samedi 12 décembre à l'Institut français du Gabon 🎷 Avec son nouveau disque « L'Humain », places dès 10 000 FCFA",
+  "cover_title": "TISS WARREN\nJAZZ EN LIVE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "LE 12 DÉC.\nIL MONTE\nSUR SCÈNE",
+      "voice": "Le 12 décembre, un artiste gabonais te promet bien plus qu'un concert."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "@IFGabon · 30/11/2026",
+      "kicker": "SAMEDI 12 DÉC.",
+      "headline": "TISS WARREN\nJAZZ EN LIVE",
+      "voice": "Tiss Warren Jazz, artiste, producteur et mentor gabonais, sera en concert le samedi 12 décembre à l'Institut français. Il promet une expérience immersive, entre musique, rituel et lien humain.",
+      "image": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?w=2400&q=85"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "source": "Star241 · 09/04/2026",
+      "kicker": "SON NOUVEAU DISQUE",
+      "headline": "« L'HUMAIN » :\n5 TITRES",
+      "voice": "Ce concert arrive avec son nouveau disque, L'Humain : cinq titres entre afro-pop et jazz. Il y parle de spiritualité, d'amour, de persévérance et de transmission.",
+      "image": "https://images.unsplash.com/photo-1563726351554-179049599895?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1762237807370-41a599e6ab86?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Sam. 12 déc. à 19 h, salle Pierre Akendengué (IFG)",
+      "clear": "Plein tarif 10 000 FCFA · Premium 15 000 FCFA",
+      "voice": "C'est samedi 12 décembre à 19 heures, salle Pierre Akendengué, à l'Institut français. La place est à 10 000 francs CFA, et 15 000 en premium."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1585619443911-c2bb23fb2a49?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Concert (date, heure, salle, tarifs, présentation) et affiche : Institut français du Gabon, « Concert live : L'humain – Tiss Warren Jazz », page consultée le 30/11/2026 : https://institutfrancais-gabon.com/evenements/concert-live-lhumain-tiss-warren-jazz/",
+    "Disque « L'humain » (5 titres, afro-pop et jazz, sorti le 3 avril) et pochette : Star241, « Le nouvel EP « L'humain » de Tiss Warren Jazz disponible », 09/04/2026 : https://star241.com/le-nouvel-ep-lhumain-de-tiss-warren-jazz-disponible-11352.html"
+  ],
+  "credits": "Affiche du concert : Institut français du Gabon. Pochette du disque : Star241. Photos d'illustration : Unsplash (Tijs van Leur, Samuel Regan-Asante, Joshua Hanson, Ani Augustine, Victor Eke).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #TissWarrenJazz #MusiqueGabonaise #InstitutFrançais #pourtoi",
+  "cover_shot_scene": 1
+}

@@ -1,0 +1,89 @@
+{
+  "type": "info",
+  "date": "30 NOV. 2026",
+  "title": "Pénurie de profs dans les lycées publics, Oligui Nguema et les salaires des dirigeants publics, nouveau président au PDG, réconciliation à l'Église évangélique, duel pour la présidence de la Fégafoot : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabonactu · 30/11/2026",
+      "kicker": "1 · L'ÉCOLE",
+      "headline": "PAS DE PROFS :\nBULLETINS VIDES",
+      "problem": "Des élèves n'ont eu aucun cours dans plusieurs matières",
+      "clear": "La ministre promet un concours pour recruter des profs en 2027",
+      "voice": "Première info, l'école. Les bulletins du premier trimestre sont tombés samedi. Dans beaucoup de lycées publics, des matières n'ont aucune note, parce qu'il n'y a pas de professeur. À Mékambo, une classe compte jusqu'à soixante-treize élèves. La ministre de l'Éducation promet un concours de recrutement en 2027. Et chez toi, ton enfant a tous ses cours ?",
+      "cover": "PÉNURIE DE PROFS AU LYCÉE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : AGP · 29/11/2026",
+      "kicker": "2 · ARGENT PUBLIC",
+      "headline": "SALAIRES DES DG :\nÇA SE DÉCIDE",
+      "problem": "Chaque entreprise publique paie ses chefs à sa façon",
+      "clear": "Réunions à la présidence mercredi 2 et jeudi 3 décembre",
+      "voice": "Deuxième info, l'argent public. Sur instruction du président Brice Clotaire Oligui Nguema, la présidence réunit mercredi et jeudi les patrons des entreprises et établissements publics. Le but : fixer de nouvelles règles pour leurs salaires, payés avec l'argent de l'État. Les montants ne sont pas encore connus. L'idée, c'est de lier la paie aux résultats.",
+      "cover": "SALAIRES DES DG : RÉUNION"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : AGP · 30/11/2026",
+      "kicker": "3 · POLITIQUE",
+      "headline": "PDG : NOUVEAU\nPRÉSIDENT",
+      "problem": "L'ancien parti au pouvoir veut se relancer",
+      "clear": "Il refuse de fusionner avec l'UDB",
+      "voice": "Troisième info, la politique. Le PDG, l'ancien parti au pouvoir, a un nouveau président : Edgard Anicet Mboumbou Miyakou. Il a été élu dimanche, à la fin du congrès du parti à Libreville. Camélia Ntoutoume Leclercq devient secrétaire générale. Le PDG refuse de fusionner avec l'UDB, le parti proche du président, mais dit vouloir soutenir le chef de l'État.",
+      "cover": "PDG : NOUVEAU PRÉSIDENT"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabonactu · 30/11/2026",
+      "kicker": "4 · LA FOI",
+      "headline": "ÉGLISE ÉVANGÉLIQUE :\nLA PAIX",
+      "problem": "Un synode contesté avait divisé l'Église depuis août",
+      "clear": "Un nouveau synode doit élire le président de l'Église",
+      "voice": "Quatrième info, la foi. Après des mois de disputes, l'Église évangélique du Gabon fait la paix. Dimanche, à la paroisse de La Peyrie, à Libreville, les différents camps ont prié ensemble pendant un culte de réconciliation. Le ministère de l'Intérieur accompagne la démarche. Prochaine étape : un synode, la grande réunion qui élira le président de l'Église pour quatre ans.",
+      "cover": "ÉGLISE ÉVANGÉLIQUE : LA PAIX"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : L'Union · 30/11/2026",
+      "kicker": "5 · SPORT",
+      "headline": "FÉGAFOOT :\nDUEL LE 19 DÉC.",
+      "problem": "Le foot gabonais va choisir ses dirigeants",
+      "clear": "Première femme candidate à la tête de la Fégafoot",
+      "voice": "Cinquième info, le foot. L'élection à la tête de la Fégafoot, la fédération de foot, aura lieu le 19 décembre. Deux listes sont validées : celle du président sortant, Pierre-Alain Mounguengui, et celle de Liliane Mayordome Robaky, première femme candidate à ce poste. Une troisième liste a été rejetée, mais elle peut encore faire recours.",
+      "cover": "FÉGAFOOT : DUEL LE 19 DÉC."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Pénurie d'enseignants et bulletins incomplets au 1er trimestre, plan de la ministre de l'Éducation nationale : https://gabonmediatime.com/fin-du-premier-trimestre-la-penurie-denseignants-setend-a-la-majorite-des-lycees-publics/ | https://gabonactu.com/blog/2026/11/30/education-nationale-5-000-enseignants-a-recruter-et-30-eleves-par-classe-vises-a-lhorizon-2030/",
+    "Présidence, nouveau cadre de rémunération des dirigeants publics, réunions des 2 et 3 décembre (sur instructions du chef de l'État) : https://gabonmediatime.com/gabon-la-presidence-reprend-la-main-sur-le-dossier-de-la-remuneration-des-dirigeants-publics/ | https://agpgabon.ga/gabon-administration-publique-les-dirigeants-des-structures-publiques-convoques-a-la-presidence-pour-la-presentation-dun-nouveau-cadre-de-remuneration/",
+    "PDG, 13e congrès : Edgard Anicet Mboumbou Miyakou élu président, refus de la fusion avec l'UDB : https://agpgabon.ga/gabon-13e-congres-edgard-anicet-mboumbou-miyakou-elu-president-du-pdg-camelia-ntoutoume-leclercq-secretaire-general/ | https://gabonactu.com/blog/2026/11/30/pdg-le-tandem-mboumbou-miyakou-ntoutoume-leclercq-a-la-tete-du-parti/ | https://www.union.sonapresse.com/fr/pdg-edgard-anicet-mboumbou-miyakou-nouveau-president",
+    "Église évangélique du Gabon, culte de réconciliation à La Peyrie : https://gabonactu.com/blog/2026/11/30/eglise-evangelique-un-culte-pour-recoller-les-morceaux/ | https://agpgabon.ga/gabon-religion-leglise-evangelique-du-gabon-eeg-scelle-sa-reconciliation/",
+    "Fégafoot, deux listes validées pour l'élection du 19 décembre : https://gabonactu.com/blog/2026/11/30/fegafoot-election-pierre-alain-mounguengui-vs-liliane-emilienne-nadia-mayordome/ | https://www.union.sonapresse.com/fr/election-fegafoot-vers-un-duel-mounguengui-robaky"
+  ],
+  "credits": "Photos : Gabonactu (rencontre dans une cour d'école ; culte de réconciliation de l'EEG), AGP (secrétaire générale de la présidence), AGP (Edgard Anicet Mboumbou Miyakou), L'Union (Pierre-Alain Mounguengui et Liliane Mayordome Robaky) ; Unsplash (hook, cta)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Education #PDG #EEG #Fegafoot"
+}

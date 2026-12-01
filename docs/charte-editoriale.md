@@ -14,7 +14,7 @@ Démarche d'amélioration continue (PDCA) : chaque retour de Stéphane devient u
 4. **Vignette** : un sujet fort et lisible dans la grille du profil, avec l'image de la personne ou du sujet principal (champ `cover_shot_scene` pour les shorts ; pour la capsule INFO, l'image de l'info n°1, quelle qu'elle soit, doit être parlante et lumineuse).
 5. **4K et luminosité** : vidéo et vignette en 2160×3840 ; fonds lumineux, voiles légers ; photos Unsplash en grande taille (w=2400).
 6. **Lisibilité** : rien ne chevauche les sous-titres ni le texte ; vérifier les images de contrôle avant chaque rendu final.
-7. **Prononciation** (champ `voice`) : Mayumba = « Mayoumba » ; Ivindo, « in » comme dans « cuisine » ; sigles écrits comme ils se prononcent.
+7. **Prononciation** (champ `voice`) : sigles épelés lettre par lettre quand ils se disent ainsi, CIA = « C I A » (jamais « la cia ») ; Mayumba = « Mayoumba » ; Ivindo, « in » comme dans « cuisine » ; sigles écrits comme ils se prononcent.
 8. **Pas de réflexe citoyen** (depuis le 30/11/2026, demande de Stéphane) : plus aucune scène `civic` dans aucune vidéo (INFO, CULTURE, BUZZ, EXTRAIT et vidéos ponctuelles). La question aux abonnés passe par la scène cta et la légende.
 
 ## Public
@@ -40,13 +40,13 @@ Le Gabonais moyen, pas un spécialiste. Si un élève de 3e ne comprend pas une 
 - Interdits : particuliers filmés à leur insu, mineurs, propos haineux relayés sans recul, vidéos manipulées ou dont l'authenticité est douteuse (dans le doute, on écarte et on le signale à Stéphane), affaires judiciaires sans décision.
 - Droits : courte citation à but d'information, source toujours citée. Si un média ou un auteur demande le retrait, on retire.
 
-## Short BUZZ (format capture d'écran, à la demande)
-Un seul sujet, celui dont tout le monde parle au Gabon depuis 24 h : annonce qui touche le quotidien, publication virale, polémique, exploit, rumeur à vérifier.
-1. **hook** : étiquette « ÇA BUZZE », titre choc en question ou en constat (3 lignes de 10 caractères max), voix de 10 à 15 mots.
+## Short ACTU (sujet unique, format capture d'écran, à la demande ; dossiers `*-buzz*`, `"type": "buzz"`)
+Un seul sujet, celui dont tout le monde parle au Gabon depuis 24 h : annonce qui touche le quotidien, publication virale, polémique, exploit, rumeur à vérifier. **On fait de l'info, pas du sensationnel** (demande de Stéphane, 01/12/2026) : jamais d'étiquette « ÇA BUZZE » ni de hashtag #ÇaBuzze, pas de titre choc ; ton factuel, conditionnel pour tout ce qui n'est pas confirmé.
+1. **hook** : étiquette « ACTU GABON », titre factuel (3 lignes de 10 caractères max), voix de 10 à 15 mots qui cite la source.
 2. **screen** : la capture d'écran de la publication d'origine, avec « Photo : média ou compte · date » en très petit en haut à droite. La voix dit ce qui est publié ou annoncé (25 à 35 mots).
 3. **brief** : « VRAI OU FAUX ? » / « CE QU'ON SAIT VRAIMENT » : ce qui est confirmé, ce qui ne l'est pas, ce que ça change pour toi (25 à 35 mots).
 4. **cta** court : « Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater ! »
-- Vignette : grand titre (`cover_title`), pastille ÇA BUZZE, la capture et sa source.
+- Vignette : grand titre (`cover_title`), pastille ACTU GABON (`cover_pill`), la capture et sa source.
 - Vérification : le buzz est confirmé par **deux sources** (dont la publication d'origine) ou par une source officielle. Si c'est une rumeur, on le dit clairement (« FAUX » ou « PAS CONFIRMÉ ») : on ne relaie jamais une rumeur comme un fait.
 - Captures d'écran (`tools/capture.py`) : uniquement des publications de **médias, d'institutions, de personnalités publiques ou d'entreprises** (articles, communiqués, posts publics). Jamais la publication d'un particulier, jamais un mineur, jamais de contenu choquant. Le nom du média ou du compte et la date sont **toujours** à l'écran et dans la légende.
 - On ne retélécharge jamais la vidéo d'un autre compte. Pour une vidéo virale, on montre une capture créditée du post et on donne son lien dans la légende ; Stéphane peut aussi faire un Stitch ou un Duo TikTok, qui crédite l'auteur automatiquement.

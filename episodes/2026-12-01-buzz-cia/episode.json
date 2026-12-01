@@ -1,8 +1,8 @@
 {
   "type": "buzz",
   "date": "1 DÉC. 2026",
-  "title": "La CIA aurait envoyé une équipe à Libreville pour enquêter sur le faux programme de son ancien cadre David Rush #ÇaBuzze",
-  "cover_title": "LA CIA\nAU GABON ?",
+  "title": "Affaire Rush : la C.I.A. aurait envoyé une équipe à Libreville, selon Africa Intelligence",
+  "cover_title": "AFFAIRE RUSH\nET LE GABON",
   "voice": "fr-FR-HenriNeural",
   "rate": "+5%",
   "voice_ref": "assets/voix/stephane_se.json",
@@ -10,9 +10,9 @@
     {
       "kind": "hook",
       "image": "https://images.unsplash.com/photo-1612529784443-40a86b856d14?w=2400&q=85",
-      "kicker": "ÇA BUZZE",
-      "headline": "LA CIA\nAU GABON ?",
-      "voice": "La CIA aurait envoyé une équipe à Libreville. Tout le monde en parle."
+      "kicker": "ACTU GABON",
+      "headline": "AFFAIRE RUSH\nET LE GABON",
+      "voice": "Selon Africa Intelligence, la C I A enquêterait à Libreville. On fait le point."
     },
     {
       "kind": "screen",
@@ -20,17 +20,17 @@
       "source": "Africa Intelligence · 01/12/2026",
       "kicker": "CE QUI EST PUBLIÉ",
       "headline": "UNE ÉQUIPE\nÀ LIBREVILLE ?",
-      "voice": "Selon le journal Africa Intelligence, la CIA aurait envoyé des agents à Libreville. Ils enquêteraient sur un faux programme secret monté par un de ses anciens cadres, David Rush, et sur l'argent qui aurait été détourné.",
+      "voice": "Selon le journal Africa Intelligence, la C I A aurait envoyé des agents à Libreville. Ils enquêteraient sur un faux programme secret monté par un de ses anciens cadres, David Rush, et sur l'argent qui aurait été détourné.",
       "image": "https://images.unsplash.com/photo-1470311500468-0179201f7499?w=2400&q=85"
     },
     {
       "kind": "brief",
       "image": "https://images.unsplash.com/photo-1610375461369-d613b564f4c4?w=2400&q=85",
-      "kicker": "VRAI OU FAUX ?",
-      "headline": "CE QU'ON SAIT\nVRAIMENT",
-      "problem": "Aux États-Unis, Rush a plaidé coupable d'une énorme fraude",
+      "kicker": "CE QU'ON SAIT",
+      "headline": "CONFIRMÉ OU\nPAS CONFIRMÉ",
+      "problem": "Aux États-Unis, Rush a plaidé coupable d'une fraude de 194 M$",
       "clear": "Le volet gabonais n'est pas confirmé officiellement",
-      "voice": "Ce qui est sûr : aux États-Unis, David Rush a plaidé coupable d'une énorme fraude. Le volet gabonais, lui, n'est pas confirmé. D'anciens responsables du renseignement gabonais seraient concernés. Aucune enquête officielle n'a été annoncée ici."
+      "voice": "Ce qui est sûr : aux États-Unis, David Rush a plaidé coupable d'une fraude de cent quatre-vingt-quatorze millions de dollars. Le volet gabonais, lui, n'est pas confirmé. D'anciens responsables du renseignement gabonais seraient concernés. Aucune enquête officielle n'a été annoncée ici."
     },
     {
       "kind": "cta",
@@ -38,7 +38,7 @@
       "kicker": "ABONNE-TOI",
       "headline": "@241degres",
       "sub": "Ton avis en commentaire !",
-      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+      "voice": "Et toi, qu'en penses-tu ? Dis-le en commentaire, et abonne-toi pour suivre l'actualité du Gabon."
     }
   ],
   "sources": [
@@ -47,5 +47,7 @@
     "Affaire Rush aux États-Unis (arrestation, plaidoyer de culpabilité) : https://www.nbcnews.com/politics/national-security/cia-officer-arrested-gold-bars-accused-making-top-secret-program-sourc-rcna349032 | https://www.military.com/former-cia-officer-accused-of-hiding-40-million-in-gold-through-fake-secret-program"
   ],
   "credits": "Photos : Unsplash (Julian Steenbergen, Stellan Johansson, Jingming Pan, burak cesur). Capture d'écran : Africa Intelligence.",
-  "hashtags": "#Gabon #Libreville #241degres #ÇaBuzze #ActuGabon #pourtoi #CIA #Renseignement"
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CIA #Renseignement",
+  "cover_pill": "ACTU GABON",
+  "cover_pill_color": "blue"
 }

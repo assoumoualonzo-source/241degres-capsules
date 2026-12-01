@@ -724,7 +724,7 @@ def make_cover(ep_dir, scenes):
 
 def make_cover_buzz(ep_dir, scenes):
     """Vignette d'un short à sujet unique (BUZZ, CULTURE…) : logo, date, pastille, gros titre, capture ou photo créditée.
-    La pastille vient de `cover_pill` (défaut « ÇA BUZZE ») ; le fond, de `cover_image_scene` (index) sinon de la scène screen."""
+    La pastille vient de `cover_pill` (défaut « ACTU GABON ») ; le fond, de `cover_image_scene` (index) sinon de la scène screen."""
     import datetime
     scr = next((s_ for s_ in scenes if s_["kind"] == "screen"), None)
     if "cover_shot_scene" in EP:   # scène dont la photo est mise en avant sur la vignette
@@ -750,14 +750,14 @@ def make_cover_buzz(ep_dir, scenes):
     except ValueError:
         date_txt = EP["date"]
     pc = {"red": RED, "green": GREEN, "blue": BLUE}.get(EP.get("cover_pill_color", "red"), RED)
-    row = [pill(EP.get("cover_pill", "ÇA BUZZE"), pc, WHITE, 46), pill(date_txt, YELLOW, BLACK, 46)]
+    row = [pill(EP.get("cover_pill", "ACTU GABON"), pc, WHITE, 46), pill(date_txt, YELLOW, BLACK, 46)]
     tw = sum(r.width for r in row) + 20
     x = (W - tw) // 2
     for r in row:
         img.alpha_composite(r, (x, y))
         x += r.width + 20
     y += row[0].height + 24
-    t = text_layer(EP.get("cover_title", "ÇA BUZZE"), ANTON(150), WHITE, maxw=1000, spacing=0.86, align="center")
+    t = text_layer(EP.get("cover_title", "ACTU GABON"), ANTON(150), WHITE, maxw=1000, spacing=0.86, align="center")
     img.alpha_composite(t, ((W - t.width) // 2, y))
     y += t.height + 30
     if scr:

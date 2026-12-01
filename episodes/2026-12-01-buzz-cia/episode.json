@@ -1,0 +1,51 @@
+{
+  "type": "buzz",
+  "date": "1 DÉC. 2026",
+  "title": "La CIA aurait envoyé une équipe à Libreville pour enquêter sur le faux programme de son ancien cadre David Rush #ÇaBuzze",
+  "cover_title": "LA CIA\nAU GABON ?",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1612529784443-40a86b856d14?w=2400&q=85",
+      "kicker": "ÇA BUZZE",
+      "headline": "LA CIA\nAU GABON ?",
+      "voice": "La CIA aurait envoyé une équipe à Libreville. Tout le monde en parle."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Africa Intelligence · 01/12/2026",
+      "kicker": "CE QUI EST PUBLIÉ",
+      "headline": "UNE ÉQUIPE\nÀ LIBREVILLE ?",
+      "voice": "Selon le journal Africa Intelligence, la CIA aurait envoyé des agents à Libreville. Ils enquêteraient sur un faux programme secret monté par un de ses anciens cadres, David Rush, et sur l'argent qui aurait été détourné.",
+      "image": "https://images.unsplash.com/photo-1470311500468-0179201f7499?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1610375461369-d613b564f4c4?w=2400&q=85",
+      "kicker": "VRAI OU FAUX ?",
+      "headline": "CE QU'ON SAIT\nVRAIMENT",
+      "problem": "Aux États-Unis, Rush a plaidé coupable d'une énorme fraude",
+      "clear": "Le volet gabonais n'est pas confirmé officiellement",
+      "voice": "Ce qui est sûr : aux États-Unis, David Rush a plaidé coupable d'une énorme fraude. Le volet gabonais, lui, n'est pas confirmé. D'anciens responsables du renseignement gabonais seraient concernés. Aucune enquête officielle n'a été annoncée ici."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Capture : Africa Intelligence, « La CIA poursuit son enquête sur la connexion gabonaise de son renégat », 01/12/2026 (article réservé aux abonnés, capture fournie par Stéphane)",
+    "Volet gabonais (reprise d'Africa Intelligence, non confirmé officiellement) : https://directinfosgabon.com/gabon-une-fraude-de-111-milliards-de-fcfa-a-la-cia-eclabousse-le-renseignement | https://www.vudailleurs.com/enquete-cia-gabon-affaire-rush/",
+    "Affaire Rush aux États-Unis (arrestation, plaidoyer de culpabilité) : https://www.nbcnews.com/politics/national-security/cia-officer-arrested-gold-bars-accused-making-top-secret-program-sourc-rcna349032 | https://www.military.com/former-cia-officer-accused-of-hiding-40-million-in-gold-through-fake-secret-program"
+  ],
+  "credits": "Photos : Unsplash (Julian Steenbergen, Stellan Johansson, Jingming Pan, burak cesur). Capture d'écran : Africa Intelligence.",
+  "hashtags": "#Gabon #Libreville #241degres #ÇaBuzze #ActuGabon #pourtoi #CIA #Renseignement"
+}

@@ -1,0 +1,59 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "2 DÉC. 2026",
+  "title": "Veston d'or pour le Gabon 🇬🇦👩🏾‍🍳 Eunice Sharon Minkuè Ndong remporte un concours panafricain de cuisine au Bénin",
+  "cover_title": "VESTON D'OR\nPOUR LE GABON",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1577219492769-b63a779fac28?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "VESTON\nD'OR POUR\nLE GABON",
+      "voice": "Une Gabonaise vient de remporter un grand concours de cuisine africaine. Et c'est une première !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabonreview · 01/12/2026",
+      "kicker": "VESTON D'OR",
+      "headline": "EUNICE SHARON\nMINKUÈ NDONG",
+      "voice": "Elle s'appelle Eunice Sharon Minkoué Ndong. Le 28 novembre au Bénin, elle a gagné le Veston d'or, le grand prix d'un nouveau concours panafricain de cuisine."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "kicker": "LE DÉFI",
+      "headline": "UN PLAT\nEN 30 MINUTES",
+      "voice": "Face à des candidats du Bénin, du Cameroun, de Côte d'Ivoire, du Togo, du Burkina Faso et du Niger, elle a misé sur les saveurs gabonaises. Une épreuve : un plat gabonais en 30 minutes !"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1624957389019-0c814505746d?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "À RETENIR",
+      "problem": "Du 21 au 28 nov. au Bénin : 7 pays en compétition",
+      "clear": "Le Gabon gagne le Veston d'or de la 1re édition",
+      "voice": "Retiens bien : du 21 au 28 novembre, sept pays en compétition. Et c'est le Gabon qui repart avec le Veston d'or. Une première pour notre cuisine !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1574803636191-b2bbb307e9c6?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Fier d'elle ? Dis-le en commentaire !",
+      "voice": "Et toi, tu es fier d'elle ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos : Gabonreview (Thécia Nyomba), « Master cuisine Africa : Eunice Sharon Minkuè Ndong offre au Gabon son premier Veston d'or au Bénin », 01/12/2026 : https://www.gabonreview.com/master-cuisine-africa-eunice-sharon-minkue-ndong-offre-au-gabon-son-premier-veston-dor-au-benin/"
+  ],
+  "credits": "Photo de l'article : Gabonreview (Eunice Sharon Minkuè Ndong, © D.R.). Photos d'illustration : Unsplash (Louis Hansel, Morgan Nott, Takashi Miyazaki, Ronise daluz).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #CuisineGabonaise #Gastronomie #VestonDor #FiertéGabonaise #pourtoi",
+  "cover_shot_scene": 1
+}

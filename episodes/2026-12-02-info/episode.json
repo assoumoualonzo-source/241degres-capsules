@@ -1,0 +1,89 @@
+{
+  "type": "info",
+  "date": "02 DÉC. 2026",
+  "title": "7 nouvelles routes à Libreville, déguerpis : réclamations avant vendredi, Oligui Nguema instaure un point mensuel sur le budget, 800 clôtures contre les éléphants, agrément PME : 34 dossiers retenus : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabon Media Time · 02/12/2026",
+      "kicker": "1 · LES ROUTES",
+      "headline": "7 NOUVELLES ROUTES\nÀ LIBREVILLE",
+      "problem": "Moins d'embouteillages : 7 routes reliées à un grand contournement",
+      "clear": "Sur le tracé ? Ne lance aucune nouvelle construction",
+      "voice": "Première info, les routes. Le gouvernement prépare sept nouvelles routes à deux fois deux voies dans le Grand Libreville. Elles seront reliées à une grande route de contournement, des Neuf Provinces jusqu'à Owendo. Objectif : moins d'embouteillages. Les travaux sont annoncés pour bientôt. Si tu habites sur le tracé, ne lance aucune nouvelle construction en attendant les plans définitifs.",
+      "cover": "7 NOUVELLES ROUTES À LIBREVILLE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabonactu · 01/11/2026",
+      "kicker": "2 · TON QUARTIER",
+      "headline": "DÉGUERPIS :\nAVANT VENDREDI",
+      "problem": "Des maisons démolies pour élargir les routes du Grand Libreville",
+      "clear": "Une réclamation ? Dépose-la avant ce vendredi 4 décembre",
+      "voice": "Deuxième info, ton quartier. Tu as été déguerpi pour les travaux de routes du Grand Libreville ? Le gouvernement dit avoir payé presque toutes les personnes recensées. Une réclamation ? Tu as jusqu'à ce vendredi 4 décembre. Le site de Malibé est prêt à accueillir les déguerpis. Prochaines zones : le Ciciba et la Cité de la Démocratie.",
+      "cover": "DÉGUERPIS : AVANT VENDREDI"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabonactu · 01/12/2026",
+      "kicker": "3 · L'ARGENT DE L'ÉTAT",
+      "headline": "BUDGET : CONTRÔLE\nCHAQUE MOIS",
+      "problem": "L'État doit mieux encaisser ses recettes et moins dépenser",
+      "clear": "Dès janvier 2027, une réunion chaque mois chez le président",
+      "voice": "Troisième info, l'argent de l'État. Mardi, le président Brice Clotaire Oligui Nguema a réuni le ministre de l'Économie et les chefs des régies financières, qui collectent l'argent de l'État. Sa décision : dès janvier 2027, une réunion chaque mois pour suivre les recettes et les dépenses. Un plan pour réduire le train de vie de l'État est aussi annoncé.",
+      "cover": "BUDGET : UN POINT CHAQUE MOIS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "kicker": "4 · TES CHAMPS",
+      "headline": "ÉLÉPHANTS : 800\nCLÔTURES DE PLUS",
+      "problem": "Les éléphants détruisent les plantations dans les villages",
+      "clear": "800 clôtures électriques en plus d'ici mars 2027",
+      "voice": "Quatrième info, tes champs. Dans les villages, les éléphants détruisent souvent les plantations. Le ministre des Eaux et Forêts annonce huit cents nouvelles clôtures électriques d'ici mars 2027. Mais beaucoup de villages attendent encore la leur. Le gouvernement veut aussi lancer l'indemnisation des victimes. Une bonne nouvelle pour les planteurs, si les délais sont tenus.",
+      "cover": "ÉLÉPHANTS : 800 CLÔTURES DE PLUS",
+      "credit": "Photo : Gabon Media Time · 09/11/2025"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Direct Infos · 02/12/2026",
+      "kicker": "5 · TON ENTREPRISE",
+      "headline": "AGRÉMENT PME :\n34 RETENUS",
+      "problem": "Sur une centaine de dossiers, beaucoup étaient incomplets",
+      "clear": "La commission nationale tranche les 18 et 19 décembre",
+      "voice": "Cinquième info, ton entreprise. La ministre des PME, Zenaba Gninga Chaning, a fait le point : sur une centaine de demandes d'agrément PME, seules 34 passent le premier examen. Beaucoup de dossiers étaient incomplets. La commission nationale décidera les 18 et 19 décembre. Tu as une petite entreprise ? Mets tes papiers en règle pour la prochaine fois.",
+      "cover": "PME : 34 DOSSIERS RETENUS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Grand Libreville, 7 voies pénétrantes (2x2 voies, environ 37 km) raccordées à la voie de contournement ; riverains invités à suspendre toute nouvelle construction (descente de terrain du 28/11/2026) : https://gabonmediatime.com/grand-libreville-7-voies-penetrantes-de-37-km-pour-fluidifier-la-circulation/ | https://www.gabonreview.com/mobilite-urbaine-lambert-mouvinde-balise-pres-de-100-km-de-nouvelles-routes-dans-le-grand-libreville/",
+    "Libération des emprises du Grand Libreville, 395 personnes payées sur 424 recensées, réclamations jusqu'au vendredi 4 décembre 2026, Malibé prêt (Point du porte-parole du gouvernement, 01/12/2026) : https://www.gabonreview.com/grand-libreville-malibe-pret-a-accueillir-les-deguerpis-le-ciciba-et-la-cite-de-la-democratie-dans-le-viseur/ | https://7joursinfo.com/actualites/grand-libreville-nouvelles-operations-de-liberation-annoncees-au-ciciba-et-a-la-cite-de-la-democratie/ | photo du site de Malibé : https://gabonactu.com/blog/2026/11/01/malibe-2-le-gouvernement-prepare-100-parcelles-pour-reloger-les-populations-impactees-par-les-travaux-routiers/",
+    "Présidence, conseil de cabinet mensuel sur l'exécution budgétaire dès janvier 2027 (01/12/2026) : https://gabonactu.com/blog/2026/12/01/finances-publiques-oligui-nguema-instaure-un-conseil-de-cabinet-mensuel-des-janvier-2027/ | https://gabonmediatime.com/gabon-oligui-nguema-instaure-un-conseil-de-cabinet-mensuel-pour-accompagner-la-reduction-du-train-de-vie-de-letat/ | https://www.gabonreview.com/regies-financieres-oligui-nguema-instaure-un-conseil-de-cabinet-mensuel-pour-muscler-les-recettes-de-letat/",
+    "Conflit homme-faune, 800 nouvelles clôtures électriques d'ici mars 2027 (ministre des Eaux et Forêts, 30/11/2026) : https://gabonmediatime.com/conflit-homme-faune-800-nouvelles-clotures-electriques-attendues-dici-mars-2027/ | https://www.union.sonapresse.com/fr/cohabitation-homme-faune-les-clotures-electriques-en-renfort | https://www.gabonreview.com/conflit-homme-faune-formation-et-nouvelles-clotures-pour-endiguer-les-degats-agricoles/ | photo d'éléphants : https://gabonmediatime.com/conflit-homme-faune-deja-1863-barrieres-electriques-installees/",
+    "Agrément PME, 34 dossiers retenus sur une centaine, commission les 18 et 19 décembre 2026 : https://www.gabonreview.com/agrement-pme-seuls-34-dossiers-sur-une-centaine-franchissent-le-premier-examen/ | https://directinfosgabon.com/agrement-pme-34-entreprises-preselectionnees-sur-100-candidatures/"
+  ],
+  "credits": "Photos : Gabon Media Time (descente de terrain sur le tracé des routes ; éléphants de forêt, 09/11/2025), Gabonactu (site de Malibé ; conseil de cabinet, Communication présidentielle), Direct Infos Gabon (ministre des PME) ; Unsplash (burak cesur)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #GrandLibreville #Routes #Déguerpis #Budget #Éléphants #PME"
+}

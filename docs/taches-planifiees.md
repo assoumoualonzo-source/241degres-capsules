@@ -7,6 +7,7 @@
 4. Images selon les « Principes communs » de la charte : pertinence (on montre la personne, le lieu ou l'objet dont on parle), photos d'articles dans `shots/` (`"image": "shots/NN.jpg"` et `"credit": "Photo : Média · JJ/MM/AAAA"`), sinon Unsplash lumineux et lié au sujet (w=2400). Rendu 4K automatique.
 5. Écrire `episodes/AAAA-MM-JJ-info/episode.json` (hook, 5 scènes brief, cta ; voix clonée via voice_ref ; pas de scène civic depuis le 30/11/2026).
 6. `python3 pipeline/make.py <dossier> --preview` : contrôler les images et la vignette out/cover.jpg (date, logo, 5 infos lisibles, rien de coupé ; champ `cover` de chaque brief), corriger, puis rendu final.
+   **Rendu final : ne jamais terminer la session pendant le rendu** (environ 15 à 20 min). Un rendu lancé avec nohup est tué dès que la session se termine : c'est ce qui a empêché la livraison du 2 décembre. Après l'avoir lancé, attendre au premier plan avec des commandes Bash de moins de 10 min (`for i in $(seq 1 18); do pgrep -f pipeline/make.py >/dev/null || break; sleep 30; done; ls -la <dossier>/out/video.mp4`), jusqu'à ce que `out/video.mp4` existe.
 7. Envoyer `video.mp4`, `cover.jpg` et le texte de `post.txt` à l'utilisateur. Commit et push du JSON et de `post.txt`.
 
 ## VEILLE VIDÉOS (tous les jours, ~8 h 40 Libreville)

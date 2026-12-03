@@ -1,0 +1,100 @@
+{
+  "type": "info",
+  "date": "03 DÉC. 2026",
+  "title": "Droits d'auteur : les 27 500 F du Bugada font scandale, salaires des DG du public plafonnés, Belinga double ses foreuses, Oligui Nguema reçoit des investisseurs pour l'aéroport d'Andem, journée des personnes handicapées : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : L'Union · 03/12/2026",
+      "kicker": "1 · LES ARTISTES",
+      "headline": "DROITS D'AUTEUR :\n27 500 F, COLÈRE",
+      "problem": "Des artistes jugent ridicule la somme reçue pour leurs œuvres de 2025",
+      "clear": "Le Bugada dit que la somme dépend du type d’œuvre",
+      "voice": "Première info, les artistes. Au Bugada, le bureau qui paie les droits d'auteur, la colère monte. Mercredi, l'artiste Ndong Mboula a refusé les vingt-sept mille cinq cents francs qu'on lui proposait pour l'année 2025. Pour lui, c'est une humiliation. Le directeur du Bugada répond que les montants dépendent du type d'œuvre et du nombre d'artistes à payer.",
+      "cover": "BUGADA : 27 500 F, LA COLÈRE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : AGP · 03/12/2026",
+      "kicker": "2 · L'ARGENT PUBLIC",
+      "headline": "SALAIRES DES DG :\nPLAFONNÉS",
+      "problem": "Les patrons du public sont payés avec l'argent de l'État",
+      "clear": "Les nouvelles règles sur leurs salaires s'appliquent maintenant",
+      "voice": "Deuxième info, l'argent public. Mercredi, au palais présidentiel, les patrons des entreprises et établissements publics ont reçu le mode d'emploi de leurs nouveaux salaires. Deux décrets, pris en septembre et en octobre, plafonnent leurs rémunérations. Le but annoncé : faire des économies et payer selon les résultats. Ces salaires sont payés avec l'argent de l'État.",
+      "cover": "SALAIRES DES DG : PLAFONNÉS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabonactu · 03/12/2026",
+      "kicker": "3 · L'EMPLOI",
+      "headline": "BELINGA :\n10 FOREUSES",
+      "problem": "Le grand projet minier de Belinga accélère ses recherches",
+      "clear": "Promesse : former des Gabonais aux métiers du forage",
+      "voice": "Troisième info, l'emploi. À Belinga, la société minière Fortescue double ses machines de forage : on passe de cinq à dix. Deux sont déjà arrivées sur le site, trois sont en route. Ces forages servent à mieux connaître les minerais cachés dans le sol. L'entreprise promet aussi de former des Gabonais, hommes et femmes, aux métiers du forage.",
+      "cover": "BELINGA : 10 FOREUSES"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabonreview · 03/12/2026",
+      "kicker": "4 · LES TRANSPORTS",
+      "headline": "AÉROPORT D'ANDEM :\nDES TCHÈQUES",
+      "problem": "Un nouvel aéroport est prévu à Andem, à 60 km de Libreville",
+      "clear": "Pas de contrat signé : juste une présentation au président",
+      "voice": "Quatrième info, les transports. Mercredi, le président Brice Clotaire Oligui Nguema a reçu des investisseurs tchèques. Ils veulent participer à la construction du futur aéroport international d'Andem, à une soixantaine de kilomètres de Libreville. Attention : aucun contrat n'est signé et aucun montant n'est annoncé. S'ils sont retenus, ils disent vouloir embaucher surtout des Gabonais.",
+      "cover": "AÉROPORT D'ANDEM : DES TCHÈQUES",
+      "lower_third": {
+        "name": "Thomas Borecky",
+        "role": "KOMA Modular, investisseurs tchèques",
+        "at": 5.0
+      }
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : AGP · 03/12/2026",
+      "kicker": "5 · L'INCLUSION",
+      "headline": "HANDICAP :\nDES DROITS",
+      "problem": "École, travail, bâtiments : l'accès reste difficile",
+      "clear": "Un projet de loi sur leurs droits a été validé en octobre",
+      "lower_third": {
+        "name": "Raïssa Nana Ghogho",
+        "role": "Ministre des Affaires sociales",
+        "at": 4.0
+      },
+      "voice": "Cinquième info, l'inclusion. Ce jeudi, c'est la Journée des personnes handicapées. La ministre des Affaires sociales, Raïssa Nana Ghogho, demande qu'on les voie comme des citoyens à part entière, pas seulement comme des gens à aider. Un projet de loi sur leurs droits a été validé en octobre. Le défi : l'accès à l'école, au travail et aux services publics.",
+      "cover": "HANDICAP : DES DROITS À PROTÉGER"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Bugada, droits d'auteur 2025 : Ndong Mboula refuse 27 500 FCFA, le DG défend une répartition semi-forfaitaire (15 000 à 250 000 FCFA) : https://www.union.sonapresse.com/fr/droits-dauteur-les-27-500-fcfa-de-ndong-mboula-font-debat-au-bugada | https://www.gabonreview.com/bugada-27-000-fcfa-pour-les-artistes-la-remuneration-qui-fait-scandale/ | https://gabonactu.com/blog/2026/12/03/droits-dauteur-ndong-mboula-rejette-les-27-500-fcfa-proposes-par-le-bugada/",
+    "Présidence, application des décrets du 14 septembre et du 2 octobre 2026 sur la rémunération des PCA et DG (séance de travail du 02/12/2026, communication présidentielle) : https://agpgabon.ga/gabon-gouvernance-publique-la-presidence-de-la-republique-precise-les-modalites-dapplication-des-nouvelles-regles-de-remuneration-des-pca-et-dg/ | https://www.gabonreview.com/pca-et-dg-du-public-la-presidence-accelere-lapplication-du-plafonnement-des-remunerations/ | https://gabonmediatime.com/entites-publiques-lexecutif-met-de-lordre-dans-les-remunerations/",
+    "Fortescue Belinga passe de 5 à 10 foreuses (Capital Drilling) et forme du personnel gabonais : https://gabonactu.com/blog/2026/12/03/projet-belinga-fortescue-augmente-sa-flotte-de-forage-avec-a-la-cle-le-transfert-progressif-des-competences/ | https://www.union.sonapresse.com/fr/belinga-dix-foreuses-pour-accelerer-les-operations-minieres | https://directinfosgabon.com/belinga-fortescue-double-son-parc-de-foreuses-et-investit-dans-les-competences-gabonaises/",
+    "Oligui Nguema reçoit des investisseurs tchèques (KOMA Modular) pour l'aéroport international d'Andem, 02/12/2026 : https://gabonmediatime.com/aeroport-international-dandem-des-investisseurs-tcheques-presentent-leurs-solutions-a-oligui-nguema/ | https://www.gabonreview.com/aeroport-international-dandem-des-investisseurs-tcheques-se-positionnent-sur-le-projet/",
+    "Journée internationale des personnes handicapées, discours de la ministre Raïssa Nana Ghogho (03/12/2026) : https://agpgabon.ga/gabon-journee-internationale-des-personnes-handicapees-libreville-veut-transformer-ses-engagements-en-actes/ | https://www.gabonreview.com/journee-des-personnes-handicapees-le-gabon-veut-traduire-ses-engagements-en-actes/"
+  ],
+  "credits": "Photos : L'Union (artistes au siège du Bugada), AGP (séance de travail au Palais présidentiel, Communication présidentielle ; ministre des Affaires sociales), Gabonactu (foreuse à Belinga), Gabonreview (Thomas Borecky, KOMA Modular, capture Gabon 1ère) ; Unsplash (burak cesur)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Bugada #DroitsDAuteur #Belinga #Andem #Handicap"
+}

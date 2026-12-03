@@ -1,0 +1,57 @@
+{
+  "type": "short",
+  "date": "3 DÉC. 2026",
+  "title": "Oligui Nguema instaure un conseil de cabinet mensuel sur l'argent de l'État dès janvier 2027",
+  "cover_style": "portrait",
+  "cover_title": "CHAQUE MOIS,\nIL CONTRÔLERA\nLES CAISSES",
+  "cover_name": "Brice Clotaire Oligui Nguema",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : L'Union · 01/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "LES CAISSES\nDE L'ÉTAT",
+      "headline_size": 140,
+      "voice": "Le président Oligui Nguema va suivre l'argent de l'État chaque mois. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 01/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "UN CONSEIL\nCHAQUE MOIS",
+      "voice": "Mardi, Brice Clotaire Oligui Nguema a réuni le ministre de l'Économie, Thierry Minko, et les chefs des régies financières, qui collectent les impôts et les taxes. Sa décision : dès janvier 2027, un conseil chaque mois pour suivre les recettes et les dépenses de l'État."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/conseil.jpg",
+      "credit": "Photo : Gabonactu · 01/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "MOINS DE\nGASPILLAGE ?",
+      "problem": "L'État doit mieux encaisser ses recettes et dépenser moins",
+      "clear": "Un plan pour réduire le train de vie de l'État en 2027",
+      "voice": "Le but : que l'argent prévu rentre vraiment dans les caisses, et que l'État dépense moins. Le ministre de l'Économie a présenté un plan pour réduire le train de vie de l'État en 2027. Les détails seront précisés plus tard."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Présidence, conseil de cabinet mensuel sur l'exécution budgétaire dès janvier 2027, plan de réduction du train de vie de l'État (01/12/2026) : https://gabonactu.com/blog/2026/12/01/finances-publiques-oligui-nguema-instaure-un-conseil-de-cabinet-mensuel-des-janvier-2027/ | https://gabonmediatime.com/gabon-oligui-nguema-instaure-un-conseil-de-cabinet-mensuel-pour-accompagner-la-reduction-du-train-de-vie-de-letat/ | https://www.gabonreview.com/regies-financieres-oligui-nguema-instaure-un-conseil-de-cabinet-mensuel-pour-muscler-les-recettes-de-letat/",
+    "Photo du président : https://www.union.sonapresse.com/fr/dubai-brice-clotaire-oligui-nguema-distingue-par-laebs-2026"
+  ],
+  "credits": "Photos : L'Union (Brice Clotaire Oligui Nguema), Gabonactu / Communication présidentielle (conseil de cabinet). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #OliguiNguema #Budget #FinancesPubliques"
+}

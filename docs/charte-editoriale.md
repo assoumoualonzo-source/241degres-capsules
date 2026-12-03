@@ -2,6 +2,7 @@
 
 ## Calendrier
 - **Tous les jours** : une capsule INFO de 5 infos (90–110 s), prête à 18 h, diffusée à 19 h (heure de Libreville).
+- **Tous les jours** : deux shorts « UNE PERSONNE, UNE ACTU » (25–40 s) sur l'actualité politique, économique ou sociale (depuis le 03/12/2026).
 - **Tous les jours** : un short CULTURE (30–45 s) sur **une seule** actu culturelle (depuis le 27/11/2026, remplace la capsule culture « un jour sur deux »).
 - **Tous les matins** : la VEILLE VIDÉOS, liste des vidéos de personnalités publiques qui font parler (discours, entretiens, déclarations), envoyée à Stéphane.
 - **Dès que Stéphane dépose un extrait** dans le dossier Drive « 241degres - Clips à traiter » : un short EXTRAIT (20–60 s).
@@ -51,6 +52,14 @@ Un seul sujet, celui dont tout le monde parle au Gabon depuis 24 h : annonce qui
 - Captures d'écran (`tools/capture.py`) : uniquement des publications de **médias, d'institutions, de personnalités publiques ou d'entreprises** (articles, communiqués, posts publics). Jamais la publication d'un particulier, jamais un mineur, jamais de contenu choquant. Le nom du média ou du compte et la date sont **toujours** à l'écran et dans la légende.
 - On ne retélécharge jamais la vidéo d'un autre compte. Pour une vidéo virale, on montre une capture créditée du post et on donne son lien dans la légende ; Stéphane peut aussi faire un Stitch ou un Duo TikTok, qui crédite l'auteur automatiquement.
 - Mêmes interdits que la capsule INFO : pas de fait divers sordide, pas d'affaire judiciaire sans décision, pas d'attaque contre une personne.
+
+## Short « UNE PERSONNE, UNE ACTU » (2 par jour, depuis le 03/12/2026 ; dossiers `*-short-*`, `"type": "short"`, `"cover_style": "portrait"`)
+Pourquoi : sur le profil, les vidéos qui montrent **une personnalité en très grand avec un titre évocateur** font de 30 000 à 600 000 vues (Ali Bongo, Bilie By Nze, Oligui Nguema, Boupendza), contre quelques centaines pour les capsules multi-infos. Modèles : `episodes/2026-12-03-short-deguerpis/` et `episodes/2026-12-03-short-budget/`.
+- **Sujet** : une actu politique, économique ou sociale des dernières 24–48 h portée par **une personne identifiable** (président, ministre, porte-parole, opposant, dirigeant d'entreprise publique, syndicaliste). Priorité : ce qui touche le portefeuille, une échéance proche, une décision, une promesse, une confrontation. Les deux shorts du jour portent sur deux personnes et deux thèmes différents, et pas sur la même personne que la veille. Équilibre sur la semaine : majorité, opposition, société civile, institutions.
+- **La personne en très grand** : photo d'article où on la reconnaît, recadrée en portrait avec `tools/portrait.py` (visage à environ 60 % de la hauteur, sous le titre et au-dessus des sous-titres). Photo d'archive d'un média acceptée si elle montre la personne, créditée avec sa date. Jamais une photo générique à la place de la personne.
+- **Titre évocateur** (`cover_title`, 3 lignes de 13 caractères max, en bandeaux noirs, la dernière en rouge) : une question, un défi, un enjeu (« CHAQUE MOIS, IL CONTRÔLERA LES CAISSES », « DÉGUERPIS : DERNIER DÉLAI CE VENDREDI ! », « … AVEZ-VOUS REÇU CES 100 MILLIONS ? »). Il doit être **vrai et vérifiable** : une question oui, une accusation ou une rumeur présentée comme un fait non. `cover_name` : nom et fonction sous le visage.
+- **Structure** : hook (photo portrait, titre court, voix de 10 à 15 mots qui finit par « On t'explique. ») → screen (capture de l'article ou du communiqué, source à l'écran, la personne en fond ; voix de 30 à 45 mots : ce qu'elle a dit ou décidé) → brief « CE QUE ÇA CHANGE » (voix de 30 à 45 mots, concret pour les gens) → cta (« Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater ! », la personne en fond).
+- **Règles** : celles du Short ACTU et des Principes communs (deux sources ou source officielle, pas de rumeur, pas d'affaire judiciaire sans décision, pas de vie privée, pas de moquerie ni d'emoji qui juge la personne, conditionnel pour ce qui n'est pas confirmé). Ton factuel : on peut interpeller (« Promesse tenable ? »), on ne prend pas parti.
 
 ## Ton
 - Tutoiement, phrases de moins de 15 mots, vocabulaire de la rue et du marché.

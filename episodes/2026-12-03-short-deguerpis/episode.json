@@ -1,0 +1,57 @@
+{
+  "type": "short",
+  "date": "3 DÉC. 2026",
+  "title": "Déguerpis du Grand Libreville : les réclamations ferment ce vendredi 4 décembre",
+  "cover_style": "portrait",
+  "cover_title": "DÉGUERPIS :\nDERNIER DÉLAI\nCE VENDREDI !",
+  "cover_name": "Emmanuel Eyeghe Nzé · Porte-parole",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 21/11/2026",
+      "kicker": "ACTU GABON",
+      "headline": "DÉGUERPIS :\nDERNIER DÉLAI",
+      "headline_size": 130,
+      "voice": "Déguerpi du Grand Libreville ? Il te reste jusqu'à ce vendredi pour réclamer. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "7 jours info · 02/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A ANNONCÉ",
+      "headline": "395 PAYÉS\nSUR 424",
+      "voice": "Mardi, le porte-parole du gouvernement, Emmanuel Eyeghe Nzé, a fait le point. Sur les quatre cent vingt-quatre personnes recensées, trois cent quatre-vingt-quinze ont déjà été payées. Plus de sept milliards de francs CFA au total."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/malibe.jpg",
+      "credit": "Photo : Gabonactu · 01/11/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TU AS UNE\nRÉCLAMATION ?",
+      "problem": "Pas encore payé ? Réclame avant ce vendredi 4 décembre",
+      "clear": "Prochaines zones : Ciciba, Cité de la Démocratie",
+      "voice": "Tu as été recensé et tu n'as pas encore été payé ? Les réclamations ferment ce vendredi 4 décembre. Le site de Malibé est prêt à accueillir les déguerpis. Prochaines zones visées : le Ciciba et la Cité de la Démocratie."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Point du porte-parole du gouvernement (01/12/2026) : 395 personnes payées sur 424 recensées, plus de 7 milliards de FCFA, réclamations jusqu'au vendredi 4 décembre 2026 : https://www.gabonreview.com/grand-libreville-malibe-pret-a-accueillir-les-deguerpis-le-ciciba-et-la-cite-de-la-democratie-dans-le-viseur/ | https://7joursinfo.com/actualites/grand-libreville-nouvelles-operations-de-liberation-annoncees-au-ciciba-et-a-la-cite-de-la-democratie/",
+    "Photos : Emmanuel Eyeghe Nzé en conférence de presse : https://gabonactu.com/blog/2026/11/21/demolitions-et-deguerpissements-395-familles-dedommagees/ | site de Malibé : https://gabonactu.com/blog/2026/11/01/malibe-2-le-gouvernement-prepare-100-parcelles-pour-reloger-les-populations-impactees-par-les-travaux-routiers/"
+  ],
+  "credits": "Photos : Gabonactu (Emmanuel Eyeghe Nzé, site de Malibé). Capture d'écran : 7 jours info.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Déguerpis #GrandLibreville #Malibé"
+}

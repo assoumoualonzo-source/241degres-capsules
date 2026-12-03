@@ -771,6 +771,61 @@ def make_cover_buzz(ep_dir, scenes):
     Image.fromarray(compose(base, img)).save(ep_dir / "out" / "cover.jpg", quality=93)
 
 
+def title_bands(lines, size=118, colors=None):
+    """Titre en bandeaux (une boîte par ligne, texte blanc), style des vignettes qui marchent le mieux."""
+    out = []
+    for j, l in enumerate(lines):
+        t = text_layer(l, ANTON(size), WHITE, maxw=1000, spacing=0.86, shadow=False)
+        c = (colors[j] if colors and j < len(colors) else (RED if j == len(lines) - 1 else (10, 14, 22)))
+        box = Image.new("RGBA", (t.width + 56, t.height + 18), (0, 0, 0, 0))
+        ImageDraw.Draw(box).rounded_rectangle((0, 0, box.width - 1, box.height - 1), radius=14, fill=tuple(c[:3]) + (240,))
+        box.alpha_composite(t, (28, 4))
+        out.append(box)
+    return out
+
+
+def make_cover_portrait(ep_dir, scenes):
+    """Vignette « une personne, une actu » : la personne en très grand (photo portrait de la scène
+    `cover_image_scene`, 0 par défaut), logo et date en haut, titre évocateur en bandeaux, crédit en bas à droite."""
+    import datetime
+    idx = EP.get("cover_image_scene", 0)
+    base = cover_base(ep_dir / "img" / f"{idx:02d}.jpg")
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    for i, c in enumerate((GREEN, YELLOW, BLUE)):
+        d.rectangle((i * W / 3, 0, (i + 1) * W / 3, 22), fill=c)
+        d.rectangle((i * W / 3, H - 22, (i + 1) * W / 3, H), fill=c)
+    logo = logo_layer(120)
+    plate = Image.new("RGBA", (logo.width + 28, logo.height + 28), (0, 0, 0, 0))
+    ImageDraw.Draw(plate).rounded_rectangle((0, 0, plate.width - 1, plate.height - 1), radius=36, fill=(255, 255, 255, 235))
+    plate.alpha_composite(logo, (14, 14))
+    img.alpha_composite(plate, (40, 60))
+    try:
+        dt = datetime.date.fromisoformat(ep_dir.name[:10])
+        mois = ["JANV.", "FÉVR.", "MARS", "AVRIL", "MAI", "JUIN", "JUIL.", "AOÛT", "SEPT.", "OCT.", "NOV.", "DÉC."]
+        date_txt = f"{dt.day} {mois[dt.month - 1]} {dt.year}"
+    except ValueError:
+        date_txt = EP["date"]
+    pc = {"red": RED, "green": GREEN, "blue": BLUE}.get(EP.get("cover_pill_color", "red"), RED)
+    p1, p2 = pill(EP.get("cover_pill", "ACTU GABON"), pc, WHITE, 40), pill(date_txt, YELLOW, BLACK, 40)
+    img.alpha_composite(p1, (W - p1.width - 40, 70))
+    img.alpha_composite(p2, (W - p2.width - 40, 70 + p1.height + 14))
+    y = 300
+    for b in title_bands(EP.get("cover_title", "ACTU GABON").split("\n"), EP.get("cover_title_size", 118)):
+        img.alpha_composite(b, ((W - b.width) // 2, y))
+        y += b.height + 12
+    if EP.get("cover_name"):   # nom et fonction de la personne, sous le visage
+        nm = pill(EP["cover_name"], WHITE, BLACK, 40)
+        img.alpha_composite(nm, ((W - nm.width) // 2, 1640))
+    cr = scenes[idx].get("credit")
+    if cr:
+        sp = text_layer(cr, MONT(22, "SemiBold"), WHITE, maxw=700)
+        img.alpha_composite(sp, (W - sp.width - 24, H - 22 - sp.height - 8))
+    hd = text_layer("@241degres", MONT(46, "Black"), WHITE, maxw=900, align="center")
+    img.alpha_composite(hd, ((W - hd.width) // 2, 1745))
+    Image.fromarray(compose(base, img)).save(ep_dir / "out" / "cover.jpg", quality=93)
+
+
 LEAD, TAIL = 0.15, 0.30
 COVER_DUR = 1.0
 EP = {}
@@ -811,7 +866,10 @@ def main(ep_dir):
     total = sum(durs)
     print(f"Durée totale : {total:.1f} s")
     single = EP.get("type") == "buzz" or EP.get("cover_style") == "short"
-    (make_cover_buzz if single else make_cover)(ep_dir, scenes)
+    if EP.get("cover_style") == "portrait":
+        make_cover_portrait(ep_dir, scenes)
+    else:
+        (make_cover_buzz if single else make_cover)(ep_dir, scenes)
     # 2. vidéo, une scène = un fichier
     offset, files = 0.0, []
     for i, sc in enumerate(scenes):

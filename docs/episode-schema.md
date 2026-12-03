@@ -81,3 +81,8 @@ Dossier `episodes/AAAA-MM-JJ-clip-<nom>/` contenant `clip.json` (la vidéo sourc
 - problem / clear : 70 caractères max ; titres brief : 2 lignes de 18 caractères max.
 - split accepte left_color et right_color (red, green, blue, yellow).
 - Écrire les sigles comme ils se prononcent dans `voice` (« F M I », « CCC moins ») et normalement à l'écran.
+
+## Short « une personne, une actu » (`"type": "short"`, `"cover_style": "portrait"`)
+- `cover_title` : 3 lignes de 13 caractères max, affichées en bandeaux (noir, noir, rouge) ; `cover_title_size` facultatif (118 par défaut).
+- `cover_name` : nom et fonction sous le visage (40 caractères max) ; `cover_image_scene` : scène dont la photo sert de vignette (0 = hook).
+- Photo portrait : `python3 tools/portrait.py shots/source.jpg shots/portrait.jpg --cx 0.49 --cy 0.29 --fw 0.10 --size 0.36 --y 0.60` (cx, cy = centre du visage dans la source ; fw = largeur du visage / largeur de la source). Si tu refais un portrait, supprime `img/NN.jpg` des scènes qui l'utilisent.

@@ -22,3 +22,10 @@
 
 ## CULTURE (tous les jours, ~11 h 10 Libreville)
 Un short sur une seule actu culturelle (section « Short CULTURE quotidien » de la charte), dossier `episodes/AAAA-MM-JJ-culture/`, modèle `episodes/2026-11-27-culture/episode.json`. Ne pas reprendre un sujet déjà traité dans les 7 derniers jours (regarder les dossiers `*-culture`). Photos d'articles dans `shots/` avec la source à l'écran. Rendu 4K. Envoyer vidéo, vignette, légende ; commit et push de `episode.json` et `out/post.txt`.
+
+## SHORTS « UNE PERSONNE, UNE ACTU » (tous les jours, lancement ~8 h 45 Libreville, 2 shorts prêts vers 10 h)
+1. Cloner le dépôt, lire la section du même nom dans la charte et les modèles `episodes/2026-12-03-short-deguerpis/` et `episodes/2026-12-03-short-budget/`.
+2. Veille 24–48 h ; choisir 2 sujets portés par 2 personnes différentes (pas celles des shorts de la veille, pas le sujet n°1 de la capsule INFO de la veille s'il a déjà été traité en short).
+3. Pour chacun : photos d'articles dans `shots/`, portrait avec `python3 tools/portrait.py SRC shots/portrait.jpg --cx --cy --fw [--size 0.36 --y 0.60]` (regarder le résultat), capture avec `tools/capture.py`.
+4. `episodes/AAAA-MM-JJ-short-<mot>/episode.json`, `--preview`, contrôle (vignette : visage net et grand, titre lisible, rien ne touche les sous-titres), rendu final **au premier plan** (environ 7 min par short ; un rendu lancé en arrière-plan s'arrête quand la session se termine).
+5. Envoyer vidéo, vignette, `post.txt` et la légende ; commit et push de `episode.json` et `out/post.txt` uniquement.

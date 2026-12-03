@@ -14,3 +14,4 @@ episodes/*/work/
 episodes/*/src.*
 episodes/*/out/transcript.txt
 episodes/*/out/subtitles.txt
+episodes/*/render.log

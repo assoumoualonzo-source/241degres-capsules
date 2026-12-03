@@ -1,0 +1,52 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "3 DÉC. 2026",
+  "title": "Tayc le 23 décembre, Fally Ipupa le 30 : deux concerts au Palais des Congrès de Libreville pour les fêtes 🎤🎶",
+  "cover_title": "TAYC & FALLY\nÀ LIBREVILLE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1577648884063-1d3d1477b8a7?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "2 STARS\nPOUR LES\nFÊTES",
+      "voice": "Deux stars de la musique africaine arrivent à Libreville pour les fêtes. On t'explique !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabon Media Time · 02/12/2026",
+      "kicker": "23 ET 30 DÉC.",
+      "headline": "TAYC ET\nFALLY IPUPA",
+      "voice": "Le mercredi 23 décembre, c'est Tayc, figure de l'Afrolove, avec Le Temps et N'y pense plus. Et le mercredi 30, Fally Ipupa vient finir l'année avec ses plus grands succès de rumba."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Tayc le mercredi 23 déc., Fally Ipupa le mercredi 30",
+      "clear": "Palais des Congrès Omar Bongo Ondimba · Events.ga",
+      "voice": "Les deux concerts ont lieu au Palais des Congrès Omar Bongo Ondimba, à Libreville. Les places sont en vente sur le site Events point g a."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tayc ou Fally ? Dis-le en commentaire !",
+      "voice": "Et toi, tu vas voir Tayc ou Fally ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (dates, lieu, billetterie) : Gabon Media Time (Blandine Biloghe), « Libreville : Tayc et Fally Ipupa, deux dates à retenir pour les fêtes de fin d'année », 02/12/2026 : https://gabonmediatime.com/libreville-tayc-et-fally-ipupa-deux-dates-a-retenir-pour-les-fetes-de-fin-dannee/"
+  ],
+  "credits": "Photo de l'article : Gabon Media Time (Tayc et Fally Ipupa, © D.R.). Photos d'illustration : Unsplash (A J., eldhose kuriyan, Samuel Regan-Asante).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #Tayc #FallyIpupa #Concert #Afrolove #Rumba #pourtoi",
+  "cover_shot_scene": 1
+}

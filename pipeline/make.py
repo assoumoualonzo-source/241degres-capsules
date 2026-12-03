@@ -134,6 +134,47 @@ def card(title, body, color, w=920):
     return img
 
 
+def lower_third(name, role):
+    """Bandeau nom et fonction façon télévision : trait jaune, nom sur fond blanc, fonction sur fond rouge."""
+    fn, fr_ = MONT(46, "Black"), MONT(32, "Bold")
+    tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    w1 = int(tmp.textlength(name, font=fn)) + 60
+    w2 = int(tmp.textlength(role, font=fr_)) + 60 if role else 0
+    w = max(w1, w2) + 22
+    img = Image.new("RGBA", (w, 150 if role else 90), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, 0, 13, img.height - 1), fill=YELLOW)
+    d.rectangle((22, 0, 22 + w1, 86), fill=(255, 255, 255, 245))
+    d.text((52, 14), name, font=fn, fill=(10, 14, 22))
+    if role:
+        d.rectangle((22, 92, 22 + w2, 148), fill=RED)
+        d.text((52, 98), role, font=fr_, fill=WHITE)
+    return img
+
+
+def fmt_num(v):
+    return f"{int(round(v)):,}".replace(",", " ")
+
+
+def brand_wipe(fr, u, entering):
+    """Transition de marque : trois bandes obliques vert, jaune, bleu qui balaient l'écran.
+    entering=True : les bandes arrivent et couvrent l'écran (u de 0 à 1) ; False : elles repartent (u de 0 à 1)."""
+    d = ImageDraw.Draw(fr)
+    sk = 420   # inclinaison des bandes
+    for j, c in enumerate((GREEN, YELLOW, BLUE)):
+        uj = min(1.0, max(0.0, (u - 0.12 * j) / 0.76)) if entering else min(1.0, max(0.0, (u - 0.12 * (2 - j)) / 0.76))
+        e = ease_out(uj) if entering else uj ** 2
+        if entering:
+            x1 = -W - sk + (W + sk) * e            # bord droit des bandes, de la gauche vers la droite
+            x0 = -2 * W
+        else:
+            x0 = -sk + (W + 2 * sk) * e            # bord gauche qui part vers la droite
+            x1 = W + 2 * sk
+        if x1 <= x0:
+            continue
+        d.polygon([(x0, 0), (x1 + sk, 0), (x1, H), (x0 - sk, H)], fill=c)
+
+
 def paste(frame, layer, x, y, alpha=1.0, scale=1.0):
     if alpha <= 0.01:
         return
@@ -411,8 +452,8 @@ def cover_base(path):
     return brighten(np.ascontiguousarray(src[y0:y0 + RH, x0:x0 + RW]))
 
 
-def bg_frame(bg, t, direction):
-    z = 1.0 + 0.07 * t
+def bg_frame(bg, t, direction, zoom=0.07):
+    z = 1.0 + zoom * t
     bh, bw = bg.shape[:2]
     cx, cy = bw / 2 + direction * 30 * S * (t - 0.5), bh / 2
     M = np.float32([[z, 0, RW / 2 - z * cx], [0, z, RH / 2 - z * cy]])
@@ -491,6 +532,21 @@ class Scene:
             self.logo = logo_layer(400)
             self.btn = pill("  ABONNE-TOI  ", RED, WHITE, 64)
             self.sub = text_layer(sc.get("sub", ""), MONT(46, "Bold"), YELLOW, maxw=960, align="center")
+        # motion design : titre en bandeaux qui claquent, compteur, bandeau nom/fonction, frise, zoom
+        self.zoom = float(sc.get("zoom", 0.18 if sc.get("bands") else 0.07))
+        self.bands = title_bands(sc.get("headline", "").split("\n"), sc.get("headline_size", 118)) if sc.get("bands") else None
+        lt = sc.get("lower_third")
+        self.lt = lower_third(lt["name"], lt.get("role", "")) if lt else None
+        if k == "counter":
+            self.c_of = text_layer(f"SUR {fmt_num(sc['of'])}", ANTON(90), WHITE, maxw=900) if sc.get("of") else None
+            self.c_lbl = text_layer(sc.get("label", ""), MONT(42, "Black"), WHITE, maxw=920)
+        if k == "timeline":
+            self.steps = []
+            for st in sc["steps"]:
+                dp = pill(st["date"], YELLOW, BLACK, 40)
+                tx = text_layer(st["text"], MONT(40, "Bold"), WHITE, maxw=780)
+                self.steps.append((dp, tx))
+        self.n_scenes = len(EP["scenes"])
         self.brand = logo_layer(124)
         self.date = text_layer(EP["date"], MONT(36, "Bold"), WHITE, maxw=500)
         # crédit photo à l'écran (photos d'articles : « PHOTO : MÉDIA »)
@@ -518,9 +574,53 @@ class Scene:
         top = {"hook": 470, "split": 300, "alert": 330, "cta": 330}.get(k, 330)
         if k != "cta":
             paste(fr, self.kicker, kx, top, a_in)
-        if k == "hook":
+        if k == "hook" and self.bands:
+            y = top + 100
+            for j, b in enumerate(self.bands):   # chaque bandeau claque l'un après l'autre
+                tj = 0.12 + 0.3 * j
+                sc_ = 1.45 - 0.45 * back_out((t - tj) / 0.32)
+                paste(fr, b, 60 - 120 * (1 - ease_out((t - tj) / 0.25)), y, ease_out((t - tj) / 0.12), sc_)
+                y += b.height + 12
+        elif k == "hook":
             s = 1.35 - 0.35 * back_out(max(0, t - 0.1) / 0.35)
             paste(fr, self.head, 60, top + 110, ease_out((t - 0.1) / 0.2), s)
+        elif k == "counter":   # chiffre qui défile + jauge qui se remplit
+            paste(fr, self.head, 60, top + 90, ease_out((t - 0.1) / 0.3))
+            y = top + 120 + (self.head.height if sc.get("headline") else 0)
+            ta, tb = 0.35, 0.35 + float(sc.get("count_dur", 1.6))
+            v = sc["to"] * ease_out((t - ta) / (tb - ta))
+            num = text_layer(fmt_num(v) + sc.get("suffix", ""), ANTON(230), YELLOW, maxw=1000)
+            paste(fr, num, 60, y, ease_out((t - ta) / 0.15), 1.0 + 0.08 * (1 - ease_out((t - tb) / 0.3)) * (t > tb))
+            y += num.height - 40
+            if self.c_of:
+                paste(fr, self.c_of, 70, y, ease_out((t - 0.5) / 0.3))
+                y += self.c_of.height + 10
+                gw = 940
+                d.rounded_rectangle((70, y, 70 + gw, y + 54), radius=27, fill=(255, 255, 255, 70))
+                fw = int(gw * min(1.0, v / sc["of"]))
+                if fw > 54:
+                    d.rounded_rectangle((70, y, 70 + fw, y + 54), radius=27, fill=GREEN)
+                y += 74
+            paste(fr, self.c_lbl, 70, y, ease_out((t - tb) / 0.3))
+        elif k == "timeline":   # frise : les étapes apparaissent une à une le long d'un trait
+            paste(fr, self.head, 60, top + 90 + 60 * (1 - ease_out((t - 0.1) / 0.4)), ease_out((t - 0.1) / 0.3))
+            y0 = top + 150 + self.head.height
+            step_h = [dp.height + tx.height + 26 for dp, tx in self.steps]
+            y_end = y0 + sum(step_h) - 26
+            lp = ease_out((t - 0.3) / (self.dur * 0.6))
+            pa = int(185 * ease_out((t - 0.2) / 0.3))   # fond sombre derrière la frise : lisible sur photo claire
+            d.rounded_rectangle((50, y0 - 25, 1030, y_end + 25), radius=32, fill=(8, 12, 20, pa))
+            d.rectangle((92, y0 + 20, 100, y0 + 20 + int((y_end - y0) * lp)), fill=YELLOW)
+            y = y0
+            for j, (dp, tx) in enumerate(self.steps):
+                tj = 0.3 + self.dur * 0.6 * j / max(1, len(self.steps))
+                a = ease_out((t - tj) / 0.3)
+                if a > 0:
+                    r = 22 * (0.6 + 0.4 * back_out((t - tj) / 0.35))
+                    d.ellipse((96 - r, y + 26 - r, 96 + r, y + 26 + r), fill=YELLOW, outline=WHITE, width=5)
+                paste(fr, dp, 150 + 80 * (1 - a), y, a)
+                paste(fr, tx, 155 + 80 * (1 - a), y + dp.height + 8, a)
+                y += dp.height + tx.height + 26
         elif k == "brief":
             paste(fr, self.head, 60, top + 90 + 80 * (1 - ease_out((t - 0.1) / 0.4)), ease_out((t - 0.1) / 0.3))
             y = top + 140 + self.head.height
@@ -583,10 +683,17 @@ class Scene:
             cl = caption_layer(cur, now)
             sc_ = min(1.0, 0.85 + (now - cur[0]["t"]) * 2)
             paste(fr, cl, (W - cl.width) / 2, 1390, 1.0, sc_)
-        # flash de transition
-        if t < 0.18 and self.idx > 0:
-            fl = Image.new("RGBA", (W, H), (255, 255, 255, int(200 * (1 - t / 0.18))))
-            fr.alpha_composite(fl)
+        # bandeau nom et fonction (glisse depuis la gauche, repart avant la fin de la scène)
+        if self.lt is not None:
+            ti, to = float(self.sc.get("lower_third", {}).get("at", 0.9)), self.dur - 0.45
+            a = ease_out((t - ti) / 0.35) * (1 - ease_out((t - to) / 0.3))
+            paste(fr, self.lt, 40 - 500 * (1 - ease_out((t - ti) / 0.35)) - 600 * ease_out((t - to) / 0.3), int(self.sc["lower_third"].get("y", 1530)), a)
+        # transition de marque : bandes vert, jaune, bleu entre deux scènes
+        WD = 0.28
+        if t < WD and self.idx > 0:
+            brand_wipe(fr, t / WD, entering=False)
+        if t > self.dur - WD and self.idx < self.n_scenes - 1:
+            brand_wipe(fr, (t - (self.dur - WD)) / WD, entering=True)
         if self.layers:
             cur = max((j for j, (a, _) in enumerate(self.layers) if a <= p), default=0)
             bg = self.layers[cur][1]
@@ -594,7 +701,7 @@ class Scene:
                 f = min(1.0, max(0.0, (t - self.layers[cur][0] * self.dur) / 0.3))
                 bg = self.layers[cur - 1][1] * (1 - f) + bg * f
             return Image.fromarray(compose(bg.astype(np.uint8), fr))
-        return Image.fromarray(compose(bg_frame(self.bg, p, self.dir), fr))
+        return Image.fromarray(compose(bg_frame(self.bg, p, self.dir, self.zoom), fr))
 
 
 def shot_layer(path, maxw, maxh):

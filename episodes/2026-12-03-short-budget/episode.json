@@ -16,9 +16,15 @@
       "image": "shots/portrait.jpg",
       "credit": "Photo : L'Union · 01/12/2026",
       "kicker": "ACTU GABON",
-      "headline": "LES CAISSES\nDE L'ÉTAT",
-      "headline_size": 140,
-      "voice": "Le président Oligui Nguema va suivre l'argent de l'État chaque mois. On t'explique."
+      "headline": "CHAQUE MOIS,\nIL CONTRÔLERA\nLES CAISSES",
+      "headline_size": 118,
+      "voice": "Le président Oligui Nguema va suivre l'argent de l'État chaque mois. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.3
+      }
     },
     {
       "kind": "screen",
@@ -30,14 +36,36 @@
       "voice": "Mardi, Brice Clotaire Oligui Nguema a réuni le ministre de l'Économie, Thierry Minko, et les chefs des régies financières, qui collectent les impôts et les taxes. Sa décision : dès janvier 2027, un conseil chaque mois pour suivre les recettes et les dépenses de l'État."
     },
     {
-      "kind": "brief",
+      "kind": "timeline",
       "image": "shots/conseil.jpg",
       "credit": "Photo : Gabonactu · 01/12/2026",
+      "kicker": "LE CALENDRIER",
+      "headline": "CE QUI ARRIVE",
+      "steps": [
+        {
+          "date": "MARDI 1ER DÉC.",
+          "text": "Réunion avec les chefs des régies financières"
+        },
+        {
+          "date": "JANVIER 2027",
+          "text": "Premier conseil de cabinet mensuel sur le budget"
+        },
+        {
+          "date": "EN 2027",
+          "text": "Un plan pour réduire le train de vie de l'État"
+        }
+      ],
+      "voice": "Le calendrier : mardi, la réunion avec les régies financières. En janvier 2027, le premier conseil mensuel. Et pour 2027, un plan pour réduire le train de vie de l'État, dont les détails restent à préciser."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : L'Union · 01/12/2026",
       "kicker": "CE QUE ÇA CHANGE",
       "headline": "MOINS DE\nGASPILLAGE ?",
       "problem": "L'État doit mieux encaisser ses recettes et dépenser moins",
       "clear": "Un plan pour réduire le train de vie de l'État en 2027",
-      "voice": "Le but : que l'argent prévu rentre vraiment dans les caisses, et que l'État dépense moins. Le ministre de l'Économie a présenté un plan pour réduire le train de vie de l'État en 2027. Les détails seront précisés plus tard."
+      "voice": "Le but : que l'argent prévu rentre vraiment dans les caisses de l'État, et que l'État dépense moins. Les recettes, ce sont notamment les impôts et les taxes que collectent les régies financières."
     },
     {
       "kind": "cta",

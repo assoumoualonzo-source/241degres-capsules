@@ -86,3 +86,11 @@ Dossier `episodes/AAAA-MM-JJ-clip-<nom>/` contenant `clip.json` (la vidéo sourc
 - `cover_title` : 3 lignes de 13 caractères max, affichées en bandeaux (noir, noir, rouge) ; `cover_title_size` facultatif (118 par défaut).
 - `cover_name` : nom et fonction sous le visage (40 caractères max) ; `cover_image_scene` : scène dont la photo sert de vignette (0 = hook).
 - Photo portrait : `python3 tools/portrait.py shots/source.jpg shots/portrait.jpg --cx 0.49 --cy 0.29 --fw 0.10 --size 0.36 --y 0.60` (cx, cy = centre du visage dans la source ; fw = largeur du visage / largeur de la source). Si tu refais un portrait, supprime `img/NN.jpg` des scènes qui l'utilisent.
+
+## Motion design (depuis le 03/12/2026, pour tous les formats)
+- **Titre qui claque** : `"bands": true` sur une scène hook → chaque ligne de `headline` arrive en bandeau (noir, noir, rouge) avec un effet de choc, l'une après l'autre ; le fond zoome plus fort (`"zoom"`, 0.18 par défaut avec bands, 0.07 sinon).
+- **Bandeau nom et fonction** : `"lower_third": {"name": "…", "role": "…", "at": 1.3, "y": 1530}` sur n'importe quelle scène où la personne est à l'écran ; il glisse depuis la gauche à `at` secondes et repart avant la fin de la scène.
+- **Chiffre animé** : scène `"kind": "counter"` avec `kicker`, `headline` court, `to` (valeur finale), `of` (total, facultatif : affiche « SUR … » et une jauge qui se remplit), `label`, `suffix` (ex. " %"), `count_dur` (1.6 s par défaut). Le chiffre vient toujours d'une source lue le jour même.
+- **Frise ou schéma** : scène `"kind": "timeline"` avec `kicker`, `headline`, `steps` : [{"date": "JANVIER 2027", "text": "…"}] (3 étapes max, textes courts), révélées une à une sur un fond sombre.
+- **Transitions de marque** : automatiques, des bandes vert, jaune et bleu balaient l'écran entre deux scènes.
+- Cartes : pour une carte du Gabon, la scène `map` avec `tools/carte_littoral.py` reste disponible. Il n'y a pas encore de fond de carte de Libreville.

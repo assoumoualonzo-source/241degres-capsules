@@ -16,18 +16,35 @@
       "image": "shots/portrait.jpg",
       "credit": "Photo : Gabonactu · 21/11/2026",
       "kicker": "ACTU GABON",
-      "headline": "DÉGUERPIS :\nDERNIER DÉLAI",
-      "headline_size": 130,
-      "voice": "Déguerpi du Grand Libreville ? Il te reste jusqu'à ce vendredi pour réclamer. On t'explique."
+      "headline": "DÉGUERPIS :\nDERNIER DÉLAI\nCE VENDREDI !",
+      "headline_size": 118,
+      "voice": "Déguerpi du Grand Libreville ? Il te reste jusqu'à ce vendredi pour réclamer. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Emmanuel Eyeghe Nzé",
+        "role": "Porte-parole du gouvernement",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "counter",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 21/11/2026",
+      "kicker": "CE QU'IL A ANNONCÉ",
+      "headline": "DÉJÀ PAYÉS",
+      "to": 395,
+      "of": 424,
+      "label": "personnes recensées déjà indemnisées",
+      "voice": "Sur les quatre cent vingt-quatre personnes recensées, trois cent quatre-vingt-quinze ont déjà été payées. Plus de sept milliards de francs CFA au total."
     },
     {
       "kind": "screen",
       "shot": "shots/01.png",
       "source": "7 jours info · 02/12/2026",
       "image": "shots/portrait.jpg",
-      "kicker": "CE QU'IL A ANNONCÉ",
-      "headline": "395 PAYÉS\nSUR 424",
-      "voice": "Mardi, le porte-parole du gouvernement, Emmanuel Eyeghe Nzé, a fait le point. Sur les quatre cent vingt-quatre personnes recensées, trois cent quatre-vingt-quinze ont déjà été payées. Plus de sept milliards de francs CFA au total."
+      "kicker": "LA DATE LIMITE",
+      "headline": "RÉCLAMATIONS :\nVENDREDI 4 DÉC.",
+      "voice": "C'est le porte-parole du gouvernement, Emmanuel Eyeghe Nzé, qui l'a annoncé mardi. Et il a fixé une date : les réclamations ferment ce vendredi 4 décembre."
     },
     {
       "kind": "brief",
@@ -37,7 +54,7 @@
       "headline": "TU AS UNE\nRÉCLAMATION ?",
       "problem": "Pas encore payé ? Réclame avant ce vendredi 4 décembre",
       "clear": "Prochaines zones : Ciciba, Cité de la Démocratie",
-      "voice": "Tu as été recensé et tu n'as pas encore été payé ? Les réclamations ferment ce vendredi 4 décembre. Le site de Malibé est prêt à accueillir les déguerpis. Prochaines zones visées : le Ciciba et la Cité de la Démocratie."
+      "voice": "Tu as été recensé et tu n'as pas encore été payé ? Dépose ta réclamation avant vendredi. Le site de Malibé est prêt à accueillir les déguerpis. Prochaines zones : le Ciciba et la Cité de la Démocratie."
     },
     {
       "kind": "cta",

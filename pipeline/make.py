@@ -385,9 +385,25 @@ def compose(base, overlay):
     return np.clip(out, 0, 255).astype(np.uint8)
 
 
+def hd_upscale(rgb, target):
+    """Agrandissement soigné des petites photos d'articles pour la vignette 4K : paliers x2 en Lanczos,
+    débruitage léger, puis renforcement des détails (visages et textes plus nets qu'un simple agrandissement)."""
+    h, w = rgb.shape[:2]
+    if max(h, w) >= target * 0.9:
+        return rgb
+    rgb = cv2.fastNlMeansDenoisingColored(rgb, None, 3, 3, 7, 21)   # enlève les artefacts JPEG avant agrandissement
+    while max(rgb.shape[:2]) < target * 0.9:
+        f = min(2.0, target / max(rgb.shape[:2]))
+        rgb = cv2.resize(rgb, None, fx=f, fy=f, interpolation=cv2.INTER_LANCZOS4)
+        bl = cv2.GaussianBlur(rgb, (0, 0), 1.2)
+        rgb = cv2.addWeighted(rgb, 1.25, bl, -0.25, 0)
+    return rgb
+
+
 def cover_base(path):
     """Photo de vignette recadrée en RWxRH, éclaircie."""
     src = cv2.cvtColor(cv2.imread(str(path)), cv2.COLOR_BGR2RGB)
+    src = hd_upscale(src, max(RW, RH))
     h0, w0 = src.shape[:2]
     sc_ = max(RW / w0, RH / h0)
     src = cv2.resize(src, (int(w0 * sc_) + 1, int(h0 * sc_) + 1), interpolation=cv2.INTER_AREA if sc_ < 1 else cv2.INTER_LANCZOS4)
@@ -719,7 +735,7 @@ def make_cover(ep_dir, scenes):
         d.text((tx, ry + 58), label, font=f, fill=INK_DARK)
     hd = text_layer("@241degres", MONT(50, "Black"), WHITE, maxw=900, align="center")
     img.alpha_composite(hd, ((W - hd.width) // 2, y + 5 * row_h + 5))
-    Image.fromarray(compose(base, img)).save(ep_dir / "out" / "cover.jpg", quality=93)
+    Image.fromarray(compose(base, img)).save(ep_dir / "out" / "cover.jpg", quality=98, subsampling=0)
 
 
 def make_cover_buzz(ep_dir, scenes):
@@ -768,7 +784,7 @@ def make_cover_buzz(ep_dir, scenes):
             img.alpha_composite(sp, (W - sp.width - 24, H - 22 - sp.height - 8))
     hd = text_layer("@241degres", MONT(50, "Black"), WHITE, maxw=900, align="center")
     img.alpha_composite(hd, ((W - hd.width) // 2, 1720))
-    Image.fromarray(compose(base, img)).save(ep_dir / "out" / "cover.jpg", quality=93)
+    Image.fromarray(compose(base, img)).save(ep_dir / "out" / "cover.jpg", quality=98, subsampling=0)
 
 
 def title_bands(lines, size=118, colors=None):
@@ -823,7 +839,7 @@ def make_cover_portrait(ep_dir, scenes):
         img.alpha_composite(sp, (W - sp.width - 24, H - 22 - sp.height - 8))
     hd = text_layer("@241degres", MONT(46, "Black"), WHITE, maxw=900, align="center")
     img.alpha_composite(hd, ((W - hd.width) // 2, 1745))
-    Image.fromarray(compose(base, img)).save(ep_dir / "out" / "cover.jpg", quality=93)
+    Image.fromarray(compose(base, img)).save(ep_dir / "out" / "cover.jpg", quality=98, subsampling=0)
 
 
 LEAD, TAIL = 0.15, 0.30

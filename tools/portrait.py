@@ -18,6 +18,21 @@ import numpy as np
 OW, OH = 2160, 3840
 
 
+def hd_upscale(bgr, scale):
+    """Agrandit d'un facteur `scale` par paliers x2 en Lanczos, après débruitage des artefacts JPEG,
+    avec renforcement de netteté à chaque palier puis des détails fins."""
+    h, w = bgr.shape[:2]
+    tw, th = int(w * scale), int(h * scale)
+    img = cv2.fastNlMeansDenoisingColored(bgr, None, 3, 3, 7, 21)
+    while img.shape[1] < tw:
+        f = min(2.0, tw / img.shape[1])
+        img = cv2.resize(img, None, fx=f, fy=f, interpolation=cv2.INTER_LANCZOS4)
+        bl = cv2.GaussianBlur(img, (0, 0), 1.2)
+        img = cv2.addWeighted(img, 1.25, bl, -0.25, 0)
+    img = cv2.resize(img, (tw, th), interpolation=cv2.INTER_AREA)
+    return img
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src")
@@ -40,10 +55,10 @@ def main():
     bg = cv2.GaussianBlur(bg[y0:y0 + OH, x0:x0 + OW], (0, 0), 60) * 0.75
     # premier plan : la photo à l'échelle voulue, le visage placé en (0.5, y)
     s = a.size * OW / (a.fw * w)
-    fg = cv2.resize(src, (int(w * s), int(h * s)), interpolation=cv2.INTER_CUBIC if s > 1 else cv2.INTER_AREA)
-    if s > 1.5:   # netteté pour compenser l'agrandissement
-        bl = cv2.GaussianBlur(fg, (0, 0), 2.0 * s / 4)
-        fg = cv2.addWeighted(fg, 1.5, bl, -0.5, 0)
+    if s > 1:   # agrandissement soigné (paliers x2 Lanczos, débruitage, détails) : vignette 4K nette
+        fg = hd_upscale(src, s)
+    else:
+        fg = cv2.resize(src, (int(w * s), int(h * s)), interpolation=cv2.INTER_AREA)
     ox = int(OW * 0.5 - a.cx * fg.shape[1])
     oy = int(OH * a.y - a.cy * fg.shape[0])
     # masque aux bords adoucis (fondu dans le fond flou)

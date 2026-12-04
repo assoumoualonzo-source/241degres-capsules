@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "4 DÉC. 2026",
+  "title": "Carburant : la fin de la subvention à la pompe prévue au 1er janvier 2027, présentée par Hermann Immongault",
+  "cover_style": "portrait",
+  "cover_title": "CARBURANT :\nFIN DE L'AIDE\nEN JANVIER ?",
+  "cover_name": "Hermann Immongault · Vice-président",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 17/10/2026",
+      "kicker": "ACTU GABON",
+      "headline": "CARBURANT :\nFIN DE L'AIDE\nEN JANVIER ?",
+      "headline_size": 132,
+      "voice": "Le prix de l'essence et du gasoil pourrait bouger dès le premier janvier. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Hermann Immongault",
+        "role": "Vice-président du gouvernement",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 26/11/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A PRÉSENTÉ",
+      "headline": "FIN DE L'AIDE\nÀ LA POMPE",
+      "voice": "Le vingt-cinq novembre, le vice-président du gouvernement, Hermann Immongault, a présenté la réforme au chef de l'État. L'aide de l'État sur les prix à la pompe pourrait s'arrêter dès le premier janvier 2027. Elle coûte trente-cinq milliards de francs CFA par mois."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/station2.jpg",
+      "credit": "Photo : Gabon Media Time · 26/11/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "ET TON\nPORTE-MONNAIE ?",
+      "problem": "Sans l'aide, le prix à la pompe pourrait augmenter",
+      "clear": "Prévu : tarifs réduits à la CNT et aide aux vivres",
+      "voice": "Sans cette aide, le prix à la pompe pourrait augmenter, et avec lui le transport et les prix au marché. Pour amortir le choc, le gouvernement prévoit des tarifs réduits à la Compagnie nationale des transports, et une aide pour acheminer les produits de première nécessité."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Audience présidentielle du 25/11/2026 : Hermann Immongault présente la suppression de la subvention aux carburants dès le 1er janvier 2027 (35 milliards de FCFA par mois), tarifs réduits à la Compagnie nationale des transports, soutien à l'acheminement des produits de première nécessité : https://gabonmediatime.com/reformes-prioritaires-et-grands-chantiers-oligui-nguema-fait-le-point-avec-herman-immongault-et-linarch/ | https://www.gabonreview.com/gabon-la-fin-des-subventions-aux-carburants-programmee-au-1er-janvier-2027/ | https://gabonmediatime.com/gabon-vers-la-suppression-des-subventions-aux-carburants-des-le-1er-janvier-2027/",
+    "Le débat relancé le 02/12/2026 : https://gabonactu.com/blog/2026/12/02/hausse-du-carburant-franck-nguema-alerte-sur-le-sort-des-plus-pauvres/ | https://www.gabonreview.com/subventions-des-carburants-franck-nguema-avait-il-vu-venir-le-virage-gouvernemental/ ; orthographe du nom vérifiée sur gouvernement.ga",
+    "Photos : Hermann Immongault : https://gabonmediatime.com/hermann-immongault-le-gouvernement-vise-lacceleration-et-les-resultats/ | station Petro Gabon : https://gabonmediatime.com/gabon-vers-la-suppression-des-subventions-aux-carburants-des-le-1er-janvier-2027/"
+  ],
+  "credits": "Photos : Gabon Media Time (Hermann Immongault, station Petro Gabon). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #Subventions #PrixALaPompe #Immongault"
+}

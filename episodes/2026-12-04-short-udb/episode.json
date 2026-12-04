@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "4 DÉC. 2026",
+  "title": "Gérard Ella Nguema : le FPG approuve sa fusion-absorption par l'UDB, le parti du président",
+  "cover_style": "portrait",
+  "cover_title": "IL REJOINT\nLE PARTI DU\nPRÉSIDENT",
+  "cover_name": "Gérard Ella Nguema · Président du FPG",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 22/03/2026",
+      "kicker": "ACTU GABON",
+      "headline": "IL REJOINT\nLE PARTI DU\nPRÉSIDENT",
+      "headline_size": 136,
+      "voice": "Gérard Ella Nguema fait entrer son parti dans celui du président. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Gérard Ella Nguema",
+        "role": "Président du Front patriotique gabonais",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "L'Union · 03/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "LE FPG\nVERS L'UDB",
+      "voice": "Mercredi, à Libreville, les militants du Front patriotique gabonais ont approuvé la fusion avec l'U D B, le parti de Brice Clotaire Oligui Nguema. Leur président, Gérard Ella Nguema, l'assure : c'est par conviction, et non par opportunisme."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/ella_gr.jpg",
+      "credit": "Photo : Gabonreview · 03/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "ET\nMAINTENANT ?",
+      "problem": "Le FPG existe encore jusqu'au protocole final",
+      "clear": "Congrès de l'UDB ce samedi 5 décembre à Libreville",
+      "voice": "Ce n'est pas encore fini : le F P G existe jusqu'à la signature d'un protocole avec l'U D B. Ses élus, un maire et trois conseillers municipaux, veulent garder leurs mandats. Et l'U D B tient son premier congrès ce samedi."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Congrès du FPG (02/12/2026) : fusion-absorption par l'UDB approuvée, sous réserve d'un protocole définitif ; « par conviction et non par opportunisme » ; maintien des mandats du maire et des trois conseillers municipaux demandé : https://www.union.sonapresse.com/fr/fpg-udb-la-fusion-approuvee-sous-reserve-dun-protocole-definitif | https://www.gabonreview.com/gabon-le-fpg-de-gerard-ella-nguema-opte-pour-une-fusion-absorption-par-ludb/",
+    "Premier congrès ordinaire de l'UDB le 5 décembre 2026 : https://www.union.sonapresse.com/fr/fpg-udb-la-fusion-approuvee-sous-reserve-dun-protocole-definitif | https://gabonmediatime.com/fusion-absorption-le-rnr-de-ping-et-le-pds-de-ndaot-dans-le-viseur-de-ludb-a-48-heures-du-congres/",
+    "Photos : Gérard Ella Nguema (archive) : https://www.gabonreview.com/gerard-ella-nguema-eloges-a-oligui-nguema-bilie-by-nze-a-lindex/ | au congrès du FPG : https://www.gabonreview.com/gabon-le-fpg-de-gerard-ella-nguema-opte-pour-une-fusion-absorption-par-ludb/"
+  ],
+  "credits": "Photos : Gabonreview (Gérard Ella Nguema, archive du 22/03/2026 et congrès du 02/12/2026). Capture d'écran : L'Union.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #UDB #FPG #PolitiqueGabon #EllaNguema"
+}

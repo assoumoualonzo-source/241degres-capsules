@@ -1,0 +1,54 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "4 DÉC. 2026",
+  "title": "Ce soir à Libreville : le Fashion Show Chou de Chouchou Lazare célèbre la mode gabonaise 👗✨ Dress code : tenue traditionnelle gabonaise",
+  "cover_title": "CE SOIR :\nMODE GABONAISE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1733322991133-2de13aa12c57?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "CE SOIR :\nLA MODE\nGABONAISE",
+      "voice": "Ce soir à Libreville, la mode gabonaise monte sur le podium. On t'explique !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabon Media Time · 03/12/2026",
+      "kicker": "CE SOIR 19 H",
+      "headline": "FASHION\nSHOW CHOU",
+      "voice": "Ce vendredi à 19 heures, le styliste modéliste Chouchou Lazare présente son Fashion Show Chou, avec la remise des prix de la mode gabonaise. Un styliste indonésien de renom est aussi invité.",
+      "image": "https://images.unsplash.com/photo-1733322991133-2de13aa12c57?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1790943780822-9918073fe9f1?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Le grand défilé de Chouchou Lazare, ce vendredi soir",
+      "clear": "19 h, hôtel Hibiscus de Louis. Tenue traditionnelle !",
+      "voice": "Rendez-vous à 19 heures à l'hôtel Hibiscus de Louis, à Libreville. Le code vestimentaire : une tenue traditionnelle gabonaise. Alors sors ton plus beau look !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1790862303813-8fdee084284d?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Infos et affiche : Gabon Media Time, « Fashion Show Chou : l'univers de la mode gabonaise célébrée ce 4 décembre », 03/12/2026 : https://gabonmediatime.com/fashion-show-chou-lunivers-de-la-mode-gabonaise-celebree-ce-4-decembre/",
+    "Lieu (éditions précédentes, même hôtel) : L'Union, « Défilé de mode : La Fashion Show Chou : une alliance du chic et du glamour », 09/07/2024 : https://www.union.sonapresse.com/fr/defile-de-mode-la-fashion-show-chou-une-alliance-du-chic-et-du-glamour"
+  ],
+  "credits": "Affiche de l'événement publiée par Gabon Media Time (D.R.). Photos d'illustration : Unsplash (Ben Iwara, Unavailable Photographer, John Ekow).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #ModeGabonaise #FashionShowChou #Défilé #pourtoi",
+  "cover_shot_scene": 1
+}

@@ -1,0 +1,90 @@
+{
+  "type": "info",
+  "date": "04 DÉC. 2026",
+  "title": "Maladies des reins et projet de greffe à Franceville, nouvel oral d'anglais au BEPC 2027, Oligui Nguema reçoit des investisseurs chinois pour l'élevage de poulets, le Gabon 4e d'Afrique pour la qualité de vie, sécurité en mer : 11 pays réunis à Libreville : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabonreview · 04/12/2026",
+      "kicker": "1 · TA SANTÉ",
+      "headline": "REINS : BIENTÔT\nDES GREFFES ?",
+      "problem": "Tension et diabète abîment les reins sans faire de bruit",
+      "clear": "Un projet de greffe de rein se prépare à Franceville",
+      "voice": "Première info, ta santé. Pour la première fois, les médecins des reins du Gabon tiennent leur congrès national, à Libreville. Leur alerte : la maladie des reins avance sans bruit, poussée par la tension et le diabète. Les autorités veulent préparer les greffes de rein à Franceville. Ton réflexe : fais contrôler ta tension et ton sucre.",
+      "cover": "REINS : DES GREFFES EN VUE"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1543109740-4bdb38fda756?w=2400&q=85",
+      "kicker": "2 · L'ÉCOLE",
+      "headline": "BEPC 2027 : L'ORAL\nD'ANGLAIS CHANGE",
+      "problem": "Réciter par cœur ne suffira plus à l'oral d'anglais",
+      "clear": "Moitié compréhension du texte, moitié expression en anglais",
+      "voice": "Deuxième info, l'école. Ton enfant passe le BEPC en 2027 ? L'oral d'anglais change. La note sera coupée en deux : une moitié pour comprendre le texte, l'autre pour parler et se servir de son anglais. Le but : ne plus réciter par cœur. Plus de deux cents profs d'anglais de l'Estuaire sont déjà en formation à Libreville.",
+      "cover": "BEPC : L'ORAL D'ANGLAIS CHANGE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : AGP · 01/12/2026",
+      "kicker": "3 · TON ASSIETTE",
+      "headline": "PLUS DE POULET\nMADE IN GABON ?",
+      "problem": "Le Gabon achète encore beaucoup de poulet à l'étranger",
+      "clear": "Des projets présentés au président, pas encore lancés",
+      "lower_third": {"name": "Brice Clotaire Oligui Nguema", "role": "Président de la République", "at": 3.0},
+      "voice": "Troisième info, ton assiette. Le président Brice Clotaire Oligui Nguema a reçu l'ambassadeur de Chine et des investisseurs chinois. Sur la table : des élevages de poulets de chair, des usines pour transformer les produits locaux, et une formation aux métiers de l'agriculture à l'université Omar Bongo. Le but : moins de poulet importé. Pour l'instant, ce sont des projets.",
+      "cover": "POULET : DES PROJETS CHINOIS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabonactu · 04/12/2026",
+      "kicker": "4 · LA QUALITÉ DE VIE",
+      "headline": "QUALITÉ DE VIE :\n4E EN AFRIQUE",
+      "problem": "Les richesses restent mal partagées entre les Gabonais",
+      "clear": "106e pays du monde et premier de la zone franc, selon l'ONU",
+      "voice": "Quatrième info, la qualité de vie. Le classement de l'ONU sur la santé, l'école et les revenus place le Gabon quatrième en Afrique, à égalité avec la Tunisie. C'est aussi le premier des pays du franc CFA. Mais attention : les plus riches gardent une grosse part du gâteau. Le défi, c'est que tout le monde en profite.",
+      "cover": "QUALITÉ DE VIE : 4E EN AFRIQUE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonreview · 01/12/2026",
+      "kicker": "5 · LA SÉCURITÉ",
+      "headline": "SÉCURITÉ EN MER :\n11 PAYS RÉUNIS",
+      "problem": "Piraterie et trafics menacent le golfe de Guinée",
+      "clear": "Les 11 pays d'Afrique centrale veulent agir ensemble",
+      "voice": "Cinquième info, la sécurité. Cette semaine, Libreville accueille une grande réunion de l'ONU sur la sécurité en Afrique centrale. Les onze pays de la région ont parlé de la mer et des fleuves : piraterie dans le golfe de Guinée, trafics d'armes, enfants dans les conflits. Le gouvernement appelle à agir ensemble, car aucun pays ne s'en sort seul.",
+      "cover": "SÉCURITÉ EN MER : 11 PAYS RÉUNIS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "1er congrès national de néphrologie, dialyse et transplantation rénale (Libreville, 2-3/12/2026), projet de greffe rénale à Franceville : https://www.gabonreview.com/insuffisance-renale-le-gabon-prepare-les-bases-de-la-transplantation-renale/ | https://www.union.sonapresse.com/fr/sante-libreville-reunit-des-experts-pour-renforcer-la-prise-en-charge-des-maladies-renales",
+    "BEPC 2027, nouvelle formule de l'oral d'anglais (50 % compréhension, 50 % expression), formation de plus de 200 enseignants de l'Estuaire au lycée Léon-Mba : https://gabonmediatime.com/bepc-2027-la-comprehension-et-lexpression-au-coeur-de-loral-danglais/ | https://gabonactu.com/blog/2026/12/03/bac-2027-une-nouvelle-formule-de-lepreuve-danglais/",
+    "Oligui Nguema reçoit l'ambassadeur de Chine Zhou Ping et des investisseurs chinois (agriculture, élevage de poulets de chair, filière à l'UOB), 01/12/2026, communiqué de la présidence : https://agpgabon.ga/cooperation-sino-gabonaise-des-investisseurs-chinois-proposent-des-projets-pour-dynamiser-lagriculture-et-lelevage/ | https://gabonmediatime.com/gabon-des-investisseurs-chinois-presentent-des-projets-concrets-dans-lagriculture-a-oligui-nguema/ | https://fr.infosgabon.com/gabon-chine-lagriculture-au-coeur-dun-nouveau-partenariat-tourne-vers-la-production-locale/",
+    "Indice de développement humain du PNUD : Gabon 106e mondial (0,746), 4e en Afrique avec la Tunisie, 1er de la zone franc : https://gabonactu.com/blog/2026/12/04/qualite-de-vie-le-gabon-dans-le-peloton-de-tete-en-afrique-mais-il-faut-plus-dequite-selon-le-pnud/ | https://directinfosgabon.com/indice-de-developpement-humain-2026-le-gabon-en-tete-de-la-zone-franc/",
+    "62e réunion de l'UNSAC à Libreville (30/11-04/12/2026), sécurité maritime et des eaux partagées : https://gabonmediatime.com/62e-session-de-lunsac-le-gouvernement-appelle-a-une-reponse-collective-face-aux-defis-securitaires-en-afrique-centrale/ | https://www.gabonreview.com/62e-reunion-de-lunsac-les-experts-ouvrent-le-bal-avant-les-ministres-des-affaires-etrangeres-a-libreville/"
+  ],
+  "credits": "Photos : Gabonreview (ouverture du congrès de néphrologie ; réunion de l'UNSAC), AGP / Communication présidentielle (audience des investisseurs chinois), Gabonactu (vue aérienne de Libreville) ; Unsplash (burak cesur, Ivan Shilov)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #SantéRénale #BEPC2027 #Agriculture #IDH #UNSAC"
+}

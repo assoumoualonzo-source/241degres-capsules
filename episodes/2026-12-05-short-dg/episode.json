@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "5 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Salaires des PCA et DG du public : Murielle Minkoué Mezui presse les dirigeants d'appliquer les plafonds",
+  "cover_title": "DG PUBLICS :\nFIN DES GROS\nSALAIRES ?",
+  "cover_name": "Murielle Minkoué Mezui · SG Présidence",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 29/05/2026",
+      "kicker": "ACTU GABON",
+      "headline": "SALAIRES DES\nDG PLAFONNÉS",
+      "headline_size": 130,
+      "voice": "Les salaires des patrons du public sont plafonnés. Au-delà, il faudra rembourser. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Murielle Minkoué Mezui ép. Mintsa",
+        "role": "Secrétaire générale de la Présidence",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonreview · 03/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'ELLE A DIT",
+      "headline": "APPLIQUEZ\nLES PLAFONDS",
+      "voice": "Cette semaine, au Palais, la secrétaire générale de la Présidence, Murielle Minkoué Mezui, a réuni les présidents de conseil et les directeurs généraux du public. Son message : les plafonds de salaire, fixés par décret en septembre, doivent s'appliquer sans délai."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/e2_01.jpg",
+      "credit": "Photo : Gabonreview · 03/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "COMBIEN AU\nMAXIMUM ?",
+      "problem": "Grandes sociétés : 4 millions max de salaire de base",
+      "clear": "Au-delà du plafond, l'argent doit être rendu",
+      "voice": "Dans les plus grosses sociétés publiques, le salaire de base d'un directeur général ne peut plus dépasser quatre millions de francs C F A par mois. Ce qui dépasse doit être rendu. Le but : que l'État dépense moins."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Séance de travail du secrétariat général de la Présidence avec les PCA et DG des entités publiques (2-3/12/2026) sur l'application des décrets n°0390/PR/MEFDPLVC du 14/09/2026 et n°0415 du 02/10/2026 : https://www.gabonreview.com/pca-et-dg-du-public-la-presidence-accelere-lapplication-du-plafonnement-des-remunerations/ (Gabonreview, 03/12/2026) | https://gabonmediatime.com/entites-publiques-lexecutif-met-de-lordre-dans-les-remunerations/ (Gabon Media Time, 03/12/2026)",
+    "Plafonds (catégorie A, plus de 10 milliards de FCFA de ressources : PCA 5 millions, salaire de base du DG 4 millions par mois ; sommes au-delà à restituer) : https://directinfosgabon.com/remuneration-des-dirigeants-publics-un-ultimatum-de-6-mois-pour-appliquer-les-nouveaux-plafonds/ (Direct Infos Gabon, 04/12/2026) | https://www.gabonreview.com/salaires-voitures-cumuls-letat-fixe-les-limites-aux-dirigeants-publics/ (Gabonreview, 22/09/2026)",
+    "Photo de Murielle Minkoué Mezui : https://gabonmediatime.com/manganese-murielle-minkoue-fait-son-entree-au-conseil-dadministration-deramet/ (Gabon Media Time, 29/05/2026)"
+  ],
+  "credits": "Photos : Gabon Media Time (Murielle Minkoué Mezui), Gabonreview / Communication présidentielle (séance au Palais). Capture d'écran : Gabonreview.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Salaires #DG #Gouvernance #FinancesPubliques"
+}

@@ -1,0 +1,63 @@
+{
+  "type": "short",
+  "date": "5 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Scission de la SEEG : pour Olivier Mouckocko, le 31 décembre 2026 reste un repère, pas une date ferme",
+  "cover_title": "SEEG EN 2 :\nPRÊTE POUR\nLE 31 DÉC. ?",
+  "cover_name": "Olivier Mouckocko · Ministre Eau-Énergie",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 04/11/2026",
+      "kicker": "ACTU GABON",
+      "headline": "SEEG EN 2 :\nLE 31 DÉC. ?",
+      "headline_size": 130,
+      "voice": "La S E E G coupée en deux au 31 décembre ? Pas encore sûr. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Olivier Mouckocko",
+        "role": "Ministre de l'Eau et de l'Énergie",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonreview · 04/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "DEUX SOCIÉTÉS\nÀ LA PLACE",
+      "voice": "Le ministre de l'Eau et de l'Énergie, Olivier Mouckocko, a présenté la réforme devant le Conseil économique et social. La S E E G sera remplacée par deux sociétés : la Gabonaise des Eaux et Électricité du Gabon. Mais les deux lois doivent être votées par le Parlement."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/d2_11.jpg",
+      "credit": "Photo : Gabonreview · 20/11/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "ET POUR\nTOI ?",
+      "problem": "Le 31 décembre est un repère, pas une date ferme",
+      "clear": "Le but : une société pour l'eau, une pour le courant",
+      "voice": "Le 31 décembre reste un repère, pas une date ferme. Il faut d'abord le vote des lois et un comité de pilotage. Le but annoncé : une société pour l'eau, une pour le courant, et un meilleur service chez toi."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Olivier Mouckocko devant le CESEC (jeudi 03/12/2026) : scission de la SEEG en « Gabonaise des Eaux » et « Électricité du Gabon », deux projets de loi adoptés en Conseil des ministres le 25/06/2026 encore à voter au Parlement, 31 décembre 2026 = jalon et non échéance ferme : https://www.gabonreview.com/scission-de-la-seeg-le-31-decembre-2026-une-echeance-encore-loin-detre-acquise/ (Gabonreview, 04/12/2026) | https://agpgabon.ga/gabon-energie-la-scission-de-la-seeg-presentee-au-cesec/ (AGP, 04/12/2026)",
+    "Photos : Olivier Mouckocko à l'Assemblée nationale : https://www.gabonreview.com/barrage-hydroelectrique-de-booue-un-investissement-de-754-milliards-de-fcfa-encore-a-letude/ (Gabonreview, 04/11/2026) | siège de la SEEG : https://www.gabonreview.com/scission-de-la-seeg-aucun-gabonais-ne-perdra-son-emploi-assure-le-gouvernement/ (Gabonreview, 20/11/2026)"
+  ],
+  "credits": "Photos : Gabonreview / Presse Assemblée nationale (Olivier Mouckocko), Gabonreview (siège de la SEEG). Capture d'écran : Gabonreview.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #SEEG #Electricite #Eau #Mouckocko"
+}

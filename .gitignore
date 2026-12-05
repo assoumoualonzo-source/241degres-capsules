@@ -15,3 +15,4 @@ episodes/*/src.*
 episodes/*/out/transcript.txt
 episodes/*/out/subtitles.txt
 episodes/*/render.log
+episodes/*/out/zones_tiktok.png

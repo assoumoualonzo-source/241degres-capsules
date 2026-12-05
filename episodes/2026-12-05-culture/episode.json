@@ -1,0 +1,62 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 0,
+  "date": "5 DÉC. 2026",
+  "title": "Samedi 12 décembre à l'Institut français : le tout premier festival des jeux de société du Gabon 🎲♟️ Entrée libre et gratuite",
+  "cover_title": "1ER FESTIVAL\nDES JEUX",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1783274188787-ffb984c9e1b9?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "SAMEDI 12\nON JOUE\nÀ L'IFG",
+      "voice": "Samedi prochain, Libreville accueille un tout premier festival. Et on vient pour jouer !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/u_1632501641765-e568d28b0015.jpg",
+      "image": "https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?w=2400&q=85",
+      "kicker": "SAMEDI 12 DÉC.",
+      "headline": "1ER FESTIVAL\nDES JEUX",
+      "voice": "C'est le FIJEG, le premier Festival international des jeux de société du Gabon. Au programme : une trentaine d'exposants, des jeux de stratégie, des quiz, des jeux en bois, des jeux géants et des concours."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/ed1.jpg",
+      "source": "Les Échos d'Elle · 21/11/2026",
+      "kicker": "MADE IN GABON",
+      "headline": "LE JEU\nQUI ÉDUQUE",
+      "lower_third": {"name": "Géraldine Estelle Ewomba", "role": "Autrice de jeux et de livres pour enfants", "at": 1.3, "y": 1660},
+      "voice": "Pour Géraldine Estelle Ewomba, autrice de jeux et de livres pour enfants, le jeu est un outil d'éducation. Et sur place, tu pourras découvrir et acheter des jeux conçus au Gabon et en Afrique."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "1er festival des jeux de société du Gabon",
+      "clear": "Sam. 12/12, 10 h-18 h, Institut français · Gratuit",
+      "voice": "Rendez-vous samedi 12 décembre, de 10 heures à 18 heures, à l'Institut français, à Libreville. L'entrée est libre et gratuite, avec des ateliers pour les enfants dès 7 ans."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1762277755109-6bfbaa23e0ab?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu viens jouer ? Dis-le en commentaire !",
+      "voice": "Et toi, tu viens jouer ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Infos (date, horaires, lieu, programme, exposants, ateliers dès 7 ans) et affiche « Entrée libre et gratuite » : Gabonreview, « FIJEG 2026 : Libreville accueille son premier festival international des jeux de société », 04/12/2026 : https://www.gabonreview.com/fijeg-2026-libreville-accueille-son-premier-festival-international-des-jeux-de-societe/",
+    "Photo et infos (Géraldine Estelle Ewomba, le jeu comme outil d'éducation, date et lieu) : Les Échos d'Elle, « FIJEG 2026 : avec Géraldine Estelle Ewomba, le jeu comme outil d'éducation », 21/11/2026 : https://lesechosdelle.com/articles/fijeg-2026-avec-geraldine-estelle-ewomba-le-jeu-comme-outil-d-education"
+  ],
+  "credits": "Photo de l'article : Les Échos d'Elle (Géraldine Estelle Ewomba). Photos d'illustration : Unsplash (Sebastian Schuster, Thomas Buchholz, Nik Korba, malwina nogaj).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #FIJEG #JeuxDeSociété #InstitutFrançais #pourtoi",
+  "cover_shot_scene": 2
+}

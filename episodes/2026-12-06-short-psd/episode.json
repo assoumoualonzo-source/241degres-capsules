@@ -1,0 +1,63 @@
+{
+  "type": "short",
+  "date": "6 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Fusion-absorption : le PSD de Maganga Moussavou refuse de rejoindre l'UDB",
+  "cover_title": "FUSION AVEC\nL'UDB ? LUI\nDIT NON !",
+  "cover_name": "Maganga Moussavou · Président du PSD",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : 7 jours info · 05/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "FUSION AVEC\nL'UDB ? LUI\nDIT NON !",
+      "headline_size": 134,
+      "voice": "Le P S D de Maganga Moussavou refuse de se fondre dans l'U D B. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Maganga Moussavou",
+        "role": "Président du PSD, ancien vice-président",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "L'Union · 04/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "PAS DE\nFUSION",
+      "voice": "Dans un entretien à L'Union, publié vendredi, l'ancien vice-président de la République a été clair. Son parti ne veut pas fusionner avec l'U D B. Sa phrase : une maison, si petite soit-elle, ne peut pas entrer dans une plus grande."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/udb.jpg",
+      "credit": "Photo : Gabonreview · 05/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "SOUTIEN, MAIS\nINDÉPENDANT",
+      "problem": "RPM, FPG, FDR : plusieurs partis ont rejoint l'UDB",
+      "clear": "Le PSD soutient Oligui Nguema mais garde son parti",
+      "voice": "Plusieurs partis de la majorité ont choisi de rejoindre l'U D B, comme le R P M ou le F P G. Le P S D, lui, reste soutien du président Oligui Nguema, mais garde son propre parti. Il a quand même annoncé sa présence au congrès de l'U D B."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Entretien de Pierre-Claver Maganga Moussavou, président du PSD, à L'Union (04/12/2026) : refus de toute fusion-absorption avec l'UDB, soutien maintenu au président Oligui Nguema : https://www.union.sonapresse.com/fr/fusions-absorptions-le-psd-ferme-la-porte-toute-eventualite | https://7joursinfo.com/actualites/politique-fusion-absorption-le-psd-de-maganga-moussavou-ferme-la-porte-a-ludb/",
+    "Partis ayant choisi la fusion avec l'UDB (RPM, FPG, FDR…) : https://7joursinfo.com/actualites/politique-fusion-absorption-le-psd-de-maganga-moussavou-ferme-la-porte-a-ludb/ | https://www.gabonreview.com/fusion-absorption-le-fdr-choisit-lui-aussi-ludb-et-tourne-la-page/"
+  ],
+  "credits": "Photos : 7 jours info (Pierre-Claver Maganga Moussavou, photo d'archive publiée le 05/12/2026), Gabonreview (congrès de l'UDB, 05/12/2026). Capture d'écran : L'Union.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PSD #UDB #PolitiqueGabon"
+}

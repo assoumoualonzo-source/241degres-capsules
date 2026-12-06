@@ -1,0 +1,63 @@
+{
+  "type": "short",
+  "date": "6 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Droit de grève : Adrien Nguema Mba consulte syndicats et patronat sur son projet de loi",
+  "cover_title": "GRÈVE :\nMAX 3 JOURS\nPAR MOIS ?",
+  "cover_name": "Adrien Nguema Mba · Ministre du Travail",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : 7 jours info · 05/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "GRÈVE :\nMAX 3 JOURS\nPAR MOIS ?",
+      "headline_size": 134,
+      "voice": "Bientôt, la grève limitée à trois jours par mois au Gabon ? On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Adrien Nguema Mba",
+        "role": "Ministre du Travail et du Dialogue social",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "7 jours info · 05/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A FAIT",
+      "headline": "CONCERTATION\nVENDREDI",
+      "voice": "Vendredi, le ministre du Travail, Adrien Nguema Mba, a réuni les huit confédérations de syndicats et de patrons. Il leur a expliqué son projet de loi sur la grève. Les confédérations lui ont remis leurs propositions pour modifier le texte."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/foiee_gr.jpg",
+      "credit": "Photo : Gabonreview · 23/11/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "SI LE TEXTE\nPASSE",
+      "problem": "Préavis de 10 jours, 3 jours de grève par mois maximum",
+      "clear": "Au moins 70 % de service minimum, public et privé",
+      "voice": "Dans le projet présenté en novembre : un préavis de dix jours, trois jours de grève par mois au maximum, et au moins soixante-dix pour cent du personnel au travail. Des syndicats demandent son retrait. Le texte peut encore changer."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Réunion de concertation du ministre du Travail Adrien Nguema Mba avec les huit confédérations syndicales de travailleurs et d'employeurs (vendredi 04/12/2026) : https://7joursinfo.com/actualites/deroit-de-greve-le-ministre-du-travail-renforce-la-concertation-avec-les-partenaires-sociaux-autour-du-projet-de-loi/ | https://www.agencequateur.com/?p=16596",
+    "Contenu de l'avant-projet (préavis de 10 jours, 3 jours par mois, 7 par semestre, 10 par an, service minimum d'au moins 70 %) et demande de retrait par la FOIEE : https://www.union.sonapresse.com/fr/droit-de-greve-au-gabon-lavant-projet-de-loi-met-les-syndicats-en-ebullition | https://www.gabonreview.com/droit-de-greve-la-foiee-denonce-un-projet-de-loi-liberticide-et-menace-de-paralyser-les-secteurs-strategiques/"
+  ],
+  "credits": "Photos : 7 jours info (Adrien Nguema Mba, 05/12/2026), Gabonreview (responsables de la FOIEE, 23/11/2026). Capture d'écran : 7 jours info.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #DroitDeGrève #Syndicats #Travail"
+}

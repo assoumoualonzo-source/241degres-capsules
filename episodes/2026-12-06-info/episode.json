@@ -1,0 +1,94 @@
+{
+  "type": "info",
+  "date": "06 DÉC. 2026",
+  "title": "Cataracte : opérations gratuites à Libreville, droit de grève : le projet de loi discuté, Oligui Nguema ouvre le 1er congrès de l'UDB, la SEEG bientôt séparée en deux, Forum des créateurs d'avenir les 11 et 12 décembre : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabon Media Time · 05/12/2026",
+      "kicker": "1 · TA SANTÉ",
+      "headline": "CATARACTE :\nOPÉRATION GRATUITE",
+      "problem": "La cataracte rend la vue floue et peut rendre aveugle",
+      "clear": "Tout décembre, à l'hôpital sino-gabonais de Libreville",
+      "voice": "Première info, ta santé. Tu vois flou ? C'est peut-être la cataracte. À l'hôpital de la Coopération sino-gabonaise, à Libreville, des médecins chinois et gabonais opèrent gratuitement pendant tout le mois de décembre. Objectif : cinq cents patients. Déjà quatre cent trente-neuf personnes ont été retenues. Si un proche âgé voit mal, parle-lui de cette campagne.",
+      "cover": "CATARACTE : OPÉRATION GRATUITE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : 7 jours info · 05/12/2026",
+      "kicker": "2 · TON TRAVAIL",
+      "headline": "DROIT DE GRÈVE :\nLE PROJET DISCUTÉ",
+      "problem": "Le projet limiterait la grève à trois jours par mois",
+      "clear": "Syndicats et patrons ont remis leurs propositions au ministre",
+      "voice": "Deuxième info, ton travail. Vendredi, le ministre du Travail, Adrien Nguema Mba, a réuni les syndicats et le patronat autour de son projet de loi sur la grève. Le texte présenté en novembre prévoit un préavis de dix jours et trois jours de grève par mois au maximum. Des syndicats demandent son retrait. Le texte peut encore changer.",
+      "cover": "GRÈVE : 3 JOURS PAR MOIS ?"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabonreview · 05/12/2026",
+      "kicker": "3 · LA POLITIQUE",
+      "headline": "CONGRÈS DE L'UDB\nÀ LIBREVILLE",
+      "problem": "L'UDB, le parti du président, est majoritaire au Parlement",
+      "clear": "Une campagne d'adhésion est annoncée pour début 2027",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Troisième info, la politique. Samedi, l'UDB, le parti au pouvoir, a ouvert son premier congrès. Son président fondateur, le chef de l'État Brice Clotaire Oligui Nguema, veut un parti présent dans chaque village et chaque quartier, pas seulement pendant les élections. Et un parti qui ne dépend pas de lui. Une campagne d'adhésion est annoncée pour début 2027.",
+      "cover": "UDB : 1ER CONGRÈS À LIBREVILLE"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1534592953981-72dc7163dd51?w=2400&q=85",
+      "kicker": "4 · EAU ET ÉLECTRICITÉ",
+      "headline": "SEEG : BIENTÔT\nDEUX SOCIÉTÉS",
+      "problem": "Coupures d'eau et de courant : la SEEG doit être réformée",
+      "clear": "Une société pour l'eau, une autre pour l'électricité",
+      "voice": "Quatrième info, l'eau et l'électricité. La SEEG doit être séparée en deux : la Gabonaise des eaux d'un côté, Électricité du Gabon de l'autre. Le but : des responsabilités plus claires et un meilleur service. L'État vise le 31 décembre. Mais selon Gabonreview, cette date est loin d'être acquise : les lois attendent encore le vote du Parlement.",
+      "cover": "SEEG : BIENTÔT DEUX SOCIÉTÉS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonreview · 04/12/2026",
+      "kicker": "5 · ENTREPRENDRE",
+      "headline": "ENTREPRENEURS :\nFORUM LE 11 DÉC.",
+      "problem": "Créer une entreprise, c'est bien. La faire durer, c'est mieux",
+      "clear": "Les 11 et 12 décembre : ateliers, conseils et rencontres",
+      "voice": "Cinquième info, entreprendre. Tu as une petite entreprise ou un projet ? Le Forum des créateurs d'avenir revient les 11 et 12 décembre. Le thème : entreprendre pour durer. Au programme : des ateliers, des conseils pour trouver des financements, et des rencontres entre entrepreneurs. Trois cents à cinq cents participants sont attendus.",
+      "cover": "FORUM ENTREPRENEURS : 11-12 DÉC."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Cataracte, caravane « Action Lumière » à l'Hôpital de la Coopération sino-gabonaise (opérations gratuites, 500 patients visés, 439 retenus) : https://gabonmediatime.com/hopital-de-la-cooperation-sino-gabonaise-la-caravane-action-lumiere-deja-operationnelle/ | https://www.gabonreview.com/sante-oculaire-une-campagne-gratuite-de-depistage-de-la-cataracte-a-libreville/ | https://gabonmediatime.com/gabon-500-operations-de-la-cataracte-prevues-en-decembre/",
+    "Droit de grève, concertation du ministre du Travail Adrien Nguema Mba avec les confédérations (04/12/2026) et contenu de l'avant-projet : https://7joursinfo.com/actualites/deroit-de-greve-le-ministre-du-travail-renforce-la-concertation-avec-les-partenaires-sociaux-autour-du-projet-de-loi/ | https://www.union.sonapresse.com/fr/droit-de-greve-au-gabon-lavant-projet-de-loi-met-les-syndicats-en-ebullition | https://www.gabonreview.com/droit-de-greve-la-foiee-denonce-un-projet-de-loi-liberticide-et-menace-de-paralyser-les-secteurs-strategiques/",
+    "1er congrès ordinaire de l'UDB, discours d'Oligui Nguema (05/12/2026) : https://www.gabonreview.com/1er-congres-de-ludb-je-ne-veux-pas-dun-parti-qui-depend-de-moi-martele-oligui-nguema/ | https://gabonactu.com/blog/2026/12/05/1er-congres-de-ludb-lenracinement-du-parti-doit-etre-une-realite-apres-des-victoires-martele-oligui-nguema-president-fondateur/ | RFI via allAfrica : https://fr.allafrica.com/stories/202612060042.html",
+    "Scission de la SEEG en Gabonaise des eaux et Électricité du Gabon, échéance du 31 décembre 2026 : https://www.gabonreview.com/scission-de-la-seeg-le-31-decembre-2026-une-echeance-encore-loin-detre-acquise/ | https://ecomatin.net/gabon-la-seeg-bientot-scindee-en-deux-societes-dediees-a-leau-et-a-lelectricite",
+    "Forum des créateurs d'avenir, 2e édition les 11 et 12 décembre 2026 : https://gabonmediatime.com/forum-createurs-davenir-la-2e-edition-prevue-les-11-et-12-decembre/ | https://www.gabonreview.com/entreprendre-ne-suffit-plus-le-forum-des-createurs-davenir-mise-sur-la-perennite-des-entreprises-gabonaises/"
+  ],
+  "credits": "Photos : Gabon Media Time (équipe de la caravane Action Lumière), 7 jours info (concertation au ministère du Travail), Gabonreview (Oligui Nguema au congrès de l'UDB ; visuel du Forum des créateurs d'avenir) ; Unsplash (David Levêque, Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Cataracte #Santé #DroitDeGrève #UDB #SEEG #Entrepreneuriat"
+}

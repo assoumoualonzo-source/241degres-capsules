@@ -85,6 +85,7 @@ Dossier `episodes/AAAA-MM-JJ-clip-<nom>/` contenant `clip.json` (la vidéo sourc
 ## Short « une personne, une actu » (`"type": "short"`, `"cover_style": "portrait"`)
 - `cover_title` : 3 lignes de 13 caractères max, affichées en bandeaux (noir, noir, rouge) ; `cover_title_size` facultatif (118 par défaut).
 - `cover_name` : nom et fonction sous le visage (40 caractères max) ; `cover_image_scene` : scène dont la photo sert de vignette (0 = hook).
+- `cover_logos` (facultatif) : jusqu'à 2 logos sur pastille blanche ronde, à gauche puis à droite du visage, ex. `[{"image": "shots/logo_udb.png", "y": 1290}, {"image": "shots/logo_psd.png", "y": 1290}]` (`size` 250 par défaut). `cover_title_y` (300 par défaut) remonte le titre quand il a 4 lignes ; `cover_title_size` le réduit (94 pour 4 lignes de 17 caractères).
 - Photo portrait : `python3 tools/portrait.py shots/source.jpg shots/portrait.jpg --cx 0.49 --cy 0.29 --fw 0.10 --size 0.36 --y 0.60` (cx, cy = centre du visage dans la source ; fw = largeur du visage / largeur de la source). Si tu refais un portrait, supprime `img/NN.jpg` des scènes qui l'utilisent.
 
 ## Motion design (depuis le 03/12/2026, pour tous les formats)

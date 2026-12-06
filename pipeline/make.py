@@ -933,10 +933,20 @@ def make_cover_portrait(ep_dir, scenes):
     p1, p2 = pill(EP.get("cover_pill", "ACTU GABON"), pc, WHITE, 40), pill(date_txt, YELLOW, BLACK, 40)
     img.alpha_composite(p1, (W - p1.width - 40, 70))
     img.alpha_composite(p2, (W - p2.width - 40, 70 + p1.height + 14))
-    y = 300
+    y = EP.get("cover_title_y", 300)
     for b in title_bands(EP.get("cover_title", "ACTU GABON").split("\n"), EP.get("cover_title_size", 118)):
         img.alpha_composite(b, ((W - b.width) // 2, y))
         y += b.height + 12
+    logos = EP.get("cover_logos") or []   # logos (partis, institutions) de part et d'autre du visage
+    for j, lg in enumerate(logos[:2]):
+        src = Image.open(ep_dir / lg["image"]).convert("RGBA")
+        sz = lg.get("size", 250)
+        src.thumbnail((sz - 36, sz - 36), Image.LANCZOS)
+        plate = Image.new("RGBA", (sz, sz), (0, 0, 0, 0))
+        ImageDraw.Draw(plate).ellipse((0, 0, sz - 1, sz - 1), fill=(255, 255, 255, 245))
+        plate.alpha_composite(src, ((sz - src.width) // 2, (sz - src.height) // 2))
+        x = 36 if j == 0 else W - sz - 36
+        img.alpha_composite(plate, (x, lg.get("y", 1320)))
     if EP.get("cover_name"):   # nom et fonction de la personne, sous le visage
         nm = pill(EP["cover_name"], WHITE, BLACK, 40)
         img.alpha_composite(nm, ((W - nm.width) // 2, 1640))

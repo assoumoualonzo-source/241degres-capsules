@@ -7,21 +7,21 @@
   "voice": "fr-FR-HenriNeural",
   "rate": "+5%",
   "voice_ref": "assets/voix/stephane_se.json",
-  "title": "Fusion-absorption : le PSD de Maganga Moussavou refuse de rejoindre l'UDB",
-  "cover_title": "FUSION AVEC\nL'UDB ? LUI\nDIT NON !",
-  "cover_name": "Maganga Moussavou · Président du PSD",
+  "title": "Fusion avec l'UDB : le PSD de Maganga Moussavou dit niet",
+  "cover_title": "FUSION AVEC L'UDB ?\nLE PSD DE MAGANGA\nMOUSSAVOU\nDIT NIET !",
+  "cover_name": "Ancien vice-président · Président du PSD",
   "scenes": [
     {
       "kind": "hook",
       "image": "shots/portrait.jpg",
-      "credit": "Photo : 7 jours info · 05/12/2026",
+      "credit": "Photo : Gabon Media Time · 04/12/2026",
       "kicker": "ACTU GABON",
-      "headline": "FUSION AVEC\nL'UDB ? LUI\nDIT NON !",
-      "headline_size": 134,
+      "headline": "FUSION UDB ?\nLE PSD\nDIT NIET !",
+      "headline_size": 104,
       "voice": "Le P S D de Maganga Moussavou refuse de se fondre dans l'U D B. On t'explique.",
       "bands": true,
       "lower_third": {
-        "name": "Maganga Moussavou",
+        "name": "Pierre-Claver Maganga Moussavou",
         "role": "Président du PSD, ancien vice-président",
         "at": 1.3
       }
@@ -55,9 +55,21 @@
     }
   ],
   "sources": [
-    "Entretien de Pierre-Claver Maganga Moussavou, président du PSD, à L'Union (04/12/2026) : refus de toute fusion-absorption avec l'UDB, soutien maintenu au président Oligui Nguema : https://www.union.sonapresse.com/fr/fusions-absorptions-le-psd-ferme-la-porte-toute-eventualite | https://7joursinfo.com/actualites/politique-fusion-absorption-le-psd-de-maganga-moussavou-ferme-la-porte-a-ludb/",
+    "Entretien de Pierre-Claver Maganga Moussavou, président du PSD, à L'Union (04/12/2026) : refus de toute fusion-absorption avec l'UDB, soutien maintenu au président Oligui Nguema : https://www.union.sonapresse.com/fr/fusions-absorptions-le-psd-ferme-la-porte-toute-eventualite | https://7joursinfo.com/actualites/politique-fusion-absorption-le-psd-de-maganga-moussavou-ferme-la-porte-a-ludb/ | https://gabonmediatime.com/fusion-absorption-pierre-claver-maganga-moussavou-exclut-tout-ralliement-du-psd-a-ludb/",
     "Partis ayant choisi la fusion avec l'UDB (RPM, FPG, FDR…) : https://7joursinfo.com/actualites/politique-fusion-absorption-le-psd-de-maganga-moussavou-ferme-la-porte-a-ludb/ | https://www.gabonreview.com/fusion-absorption-le-fdr-choisit-lui-aussi-ludb-et-tourne-la-page/"
   ],
-  "credits": "Photos : 7 jours info (Pierre-Claver Maganga Moussavou, photo d'archive publiée le 05/12/2026), Gabonreview (congrès de l'UDB, 05/12/2026). Capture d'écran : L'Union.",
-  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PSD #UDB #PolitiqueGabon"
+  "credits": "Photos : Gabon Media Time (Pierre-Claver Maganga Moussavou, photo d'archive publiée le 04/12/2026), Gabonreview (congrès de l'UDB, 05/12/2026). Logo de l'UDB : Wikipédia. Badge P.S.D réalisé par 241degres (logo officiel du PSD introuvable en qualité suffisante). Capture d'écran : L'Union.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PSD #UDB #PolitiqueGabon",
+  "cover_title_size": 94,
+  "cover_title_y": 250,
+  "cover_logos": [
+    {
+      "image": "shots/logo_udb.png",
+      "y": 1290
+    },
+    {
+      "image": "shots/logo_psd.png",
+      "y": 1290
+    }
+  ]
 }

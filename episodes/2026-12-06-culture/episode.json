@@ -1,0 +1,53 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "6 DÉC. 2026",
+  "title": "À Port-Gentil, l'association Inongô Goré fait apprendre l'Omyènè aux enfants pendant les vacances 🗣️🇬🇦 Des cours ouverts à toutes les communautés",
+  "cover_title": "L'OMYÈNÈ\nÀ L'ÉCOLE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1517971071642-34a2d3ecc9cd?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "SAUVER\nNOTRE\nLANGUE",
+      "voice": "À Port-Gentil, des enfants passent leurs vacances à apprendre la langue de leurs ancêtres."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabonreview · 04/12/2026",
+      "kicker": "PORT-GENTIL",
+      "headline": "COURS\nD'OMYÈNÈ",
+      "voice": "Depuis le 30 novembre, l'association Inongo Goré réunit les enfants pour une semaine de cours d'omyènè. Nouveaux mots, expressions, petites phrases : objectif, comprendre et parler la langue."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1654124803453-5bb8819e1524?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "QUI PEUT\nAPPRENDRE ?",
+      "problem": "Trop d'enfants ne parlent plus la langue des parents",
+      "clear": "Cours ouverts à tous les enfants, Omyènè ou non",
+      "voice": "Les premiers cours datent de juillet. Ils sont ouverts aussi aux enfants des autres communautés. Le défi : continuer à parler la langue en famille."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1768212566108-4ce4f329e4d2?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu parles ta langue ? Dis-le !",
+      "voice": "Et toi, tu parles la langue de tes parents ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos : Gabonreview, « Port-Gentil : Inongô Goré mobilise les enfants pour sauver la langue Omyènè », 04/12/2026 : https://www.gabonreview.com/port-gentil-inongo-gore-mobilise-les-enfants-pour-sauver-la-langue-omyene/",
+    "Infos : Gabonactu, « Port-Gentil : l'Omyènè à l'école des plus jeunes », 02/12/2026 : https://gabonactu.com/blog/2026/12/02/port-gentil-lomyene-a-lecole-des-plus-jeunes/"
+  ],
+  "credits": "Photo de l'article : Gabonreview (cours d'Omyènè, recadrée sans visage). Photos d'illustration : Unsplash (Hannah Olinger, Kelly Sikkema, WyteShot).",
+  "hashtags": "#Gabon #PortGentil #241degres #CultureGabon #Omyènè #LanguesGabonaises #Patrimoine #pourtoi",
+  "cover_shot_scene": 1
+}

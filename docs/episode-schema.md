@@ -88,6 +88,14 @@ Dossier `episodes/AAAA-MM-JJ-clip-<nom>/` contenant `clip.json` (la vidéo sourc
 - `cover_logos` (facultatif) : jusqu'à 2 logos sur pastille blanche ronde, à gauche puis à droite du visage, ex. `[{"image": "shots/logo_udb.png", "y": 1290}, {"image": "shots/logo_psd.png", "y": 1290}]` (`size` 250 par défaut). `cover_title_y` (300 par défaut) remonte le titre quand il a 4 lignes ; `cover_title_size` le réduit (94 pour 4 lignes de 17 caractères).
 - Photo portrait : `python3 tools/portrait.py shots/source.jpg shots/portrait.jpg --cx 0.49 --cy 0.29 --fw 0.10 --size 0.36 --y 0.60` (cx, cy = centre du visage dans la source ; fw = largeur du visage / largeur de la source). Si tu refais un portrait, supprime `img/NN.jpg` des scènes qui l'utilisent.
 
+## Montage dynamique (depuis le 07/12/2026, par défaut pour tous les formats)
+- Scènes concernées : brief, screen, story, split, alert, rank, counter, timeline (pas hook ni cta). Coupe à chaque début de phrase des sous-titres s'il s'est écoulé au moins 2,4 s depuis la précédente, jamais dans la dernière 1,6 s de la scène.
+- Plans alternés : large (zoom 1,00 → 1,08 avec glissement) et serré (zoom 1,22 → 1,29 sur le point `focus`). Coupe en whip : flou horizontal sur 0,10 s avant et 0,14 s après, éclair blanc de 2 images, whoosh discret.
+- `"images": ["shots/01b.jpg", "…"]` : photos supplémentaires de la scène (même sujet), affichées à tour de rôle après la photo `image`. `"image_credits": ["Photo : Média · JJ/MM/AAAA", ""]` : crédit de chacune (vide pour Unsplash), affiché quand elle est à l'écran.
+- `"focus": [x, y]` : point du sujet dans la photo `image` (fractions de la largeur et de la hauteur, 0.5/0.42 par défaut) ; `"image_focus": [[x, y], …]` : idem pour chaque photo de `images`. Indispensable pour une photo horizontale dont le sujet n'est pas au centre (la photo entière est gardée et cadrée sur ce point).
+- Aperçu : `--preview` produit aussi `out/prev_NN_coupe.jpg` (image juste après la première coupe de la scène).
+- `"montage": "classique"` au niveau de l'épisode : une seule photo par scène, zoom lent (ancien rendu).
+
 ## Motion design (depuis le 03/12/2026, pour tous les formats)
 - **Titre qui claque** : `"bands": true` sur une scène hook → chaque ligne de `headline` arrive en bandeau (noir, noir, rouge) avec un effet de choc, l'une après l'autre ; le fond zoome plus fort (`"zoom"`, 0.18 par défaut avec bands, 0.07 sinon).
 - **Bandeau nom et fonction** : `"lower_third": {"name": "…", "role": "…", "at": 1.3, "y": 1530}` sur n'importe quelle scène où la personne est à l'écran ; il glisse depuis la gauche à `at` secondes et repart avant la fin de la scène.

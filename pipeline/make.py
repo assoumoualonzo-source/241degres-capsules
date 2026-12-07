@@ -387,14 +387,17 @@ def whoosh():
 
 
 # ---------- rendu ----------
-def prep_bg(path):
+def prep_bg(path, keep=False):
+    """keep=True (montage dynamique) : garde toute la largeur d'une photo horizontale (max 3 écrans) pour pouvoir
+    cadrer sur le sujet même s'il n'est pas au centre."""
     img = cv2.imread(str(path))
     h, w = img.shape[:2]
     s = max(RW * 1.12 / w, RH * 1.12 / h)
     img = cv2.resize(img, (int(w * s), int(h * s)), interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_LANCZOS4)
     h, w = img.shape[:2]
-    y0, x0 = (h - int(RH * 1.12)) // 2, (w - int(RW * 1.12)) // 2
-    img = img[y0:y0 + int(RH * 1.12), x0:x0 + int(RW * 1.12)]
+    cw = min(w, 3 * RW) if keep else int(RW * 1.12)
+    y0, x0 = (h - int(RH * 1.12)) // 2, (w - cw) // 2
+    img = img[y0:y0 + int(RH * 1.12), x0:x0 + cw]
     img = brighten(cv2.cvtColor(img, cv2.COLOR_BGR2RGB)).astype(np.float32)
     # voile léger, plus marqué seulement dans la zone des titres (l'image reste lumineuse)
     yy = np.linspace(0, 1, img.shape[0])[:, None, None]
@@ -460,6 +463,39 @@ def bg_frame(bg, t, direction, zoom=0.07):
     return cv2.warpAffine(bg, M, (RW, RH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
 
+# ---------- montage dynamique (depuis le 07/12/2026, inspiré des vidéos d'analyse « SW Décrypte ») ----------
+# Un plan toutes les 2,5 à 3,5 s environ, calé sur le début d'une phrase des sous-titres ; alternance plan large / plan serré
+# (recadrage qui « saute » comme une coupe franche), mouvement permanent, et coupe en « whip » : flou de mouvement
+# horizontal + éclair blanc bref. L'habillage (titres, cartes, sous-titres) reste net et immobile pendant la coupe.
+CUT_MIN, CUT_END = 2.4, 1.6      # écart minimal entre deux coupes ; pas de coupe dans la dernière 1,6 s de la scène
+WHIP_OUT, WHIP_IN = 0.10, 0.14   # durée du flou avant et après la coupe (s)
+
+
+def bg_view(bg, z, fx, fy, drift=0.0):
+    """Cadre RWxRH dans la photo préparée : zoom z autour du point (fx, fy) en fraction de l'image, dérive horizontale."""
+    bh, bw = bg.shape[:2]
+    hw, hh = RW / (2 * z), RH / (2 * z)
+    cx = min(max(bw * fx + drift * S, hw), bw - hw)
+    cy = min(max(bh * fy, hh), bh - hh)
+    M = np.float32([[z, 0, RW / 2 - z * cx], [0, z, RH / 2 - z * cy]])
+    return cv2.warpAffine(bg, M, (RW, RH), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+
+
+def whip_blur(img, a, direction):
+    """Flou de mouvement horizontal (a de 0 à 1), calculé en basse définition puis agrandi : rapide même en 4K."""
+    if a <= 0.02:
+        return img
+    small = cv2.resize(img, (RW // 4, RH // 4), interpolation=cv2.INTER_AREA)
+    k = max(3, int(4 + 70 * a))
+    ker = np.zeros((1, k), np.float32)
+    ker[0, :] = 1.0 / k
+    small = cv2.filter2D(small, -1, ker)
+    shift = int(direction * 40 * a)
+    small = np.roll(small, shift, axis=1)
+    big = cv2.resize(small, (RW, RH), interpolation=cv2.INTER_LINEAR)
+    return cv2.addWeighted(img, 1 - min(1.0, a * 1.4), big, min(1.0, a * 1.4), 0)
+
+
 def chunks(words, maxc=16):
     out, cur = [], []
     for w in words:
@@ -502,6 +538,17 @@ class Scene:
         self.dir = 1 if idx % 2 else -1
         self.chunks = chunks(words)
         k = sc["kind"]
+        # montage dynamique : plusieurs photos possibles (champ "images"), coupes calées sur les sous-titres
+        self.focus = sc.get("focus", [0.5, 0.42])
+        self.cuts = []
+        if EP.get("montage", "dynamique") == "dynamique" and k in ("brief", "screen", "story", "split", "alert", "rank", "counter", "timeline"):
+            self.bgs = [prep_bg(img, keep=True)] + [prep_bg(f, keep=True) for f in sorted((ep_dir / "img").glob(f"{idx:02d}_*.jpg"))]
+            last = 0.0
+            for c in self.chunks:
+                s0 = LEAD + c[0]["t"]
+                if s0 - last >= CUT_MIN and dur - s0 >= CUT_END:
+                    self.cuts.append(round(s0 * FPS) / FPS)
+                    last = s0
         self.kicker = pill(sc["kicker"], RED if k == "alert" else (GREEN if k in ("civic", "cta") else YELLOW),
                            WHITE if k in ("alert", "civic", "cta") else BLACK)
         size = sc.get("headline_size") or {"hook": 170, "cta": 170, "civic": 130, "brief": 104, "screen": 100}.get(k, 122)
@@ -553,14 +600,21 @@ class Scene:
         # source en très petit dans le coin (seulement pour une image de média : champ source ou credit)
         txt = sc.get("credit") or (f"Photo : {sc['source']}" if sc.get("source") else "")
         self.credit = text_layer(txt, MONT(22, "SemiBold"), WHITE, maxw=700) if txt else None
+        # crédits des photos supplémentaires (champ "image_credits", même ordre que "images" ; "" pour une photo Unsplash)
+        self.credits = [self.credit] + [text_layer(c, MONT(22, "SemiBold"), WHITE, maxw=700) if c else None
+                                        for c in sc.get("image_credits", [])]
 
     def frame(self, i):
         sc, k = self.sc, self.sc["kind"]
         t = i / FPS
         p = t / self.dur
         fr = Image.new("RGBA", (W, H), (0, 0, 0, 0))   # habillage en 1080x1920, composé en 4K à la fin
-        if self.credit is not None:
-            paste(fr, self.credit, W - self.credit.width - 24, 150)
+        cred = self.credit
+        if self.cuts and len(self.bgs) > 1:   # le crédit suit la photo affichée
+            j = sum(1 for c in self.cuts if c <= t) % len(self.bgs)
+            cred = self.credits[j] if j < len(self.credits) else self.credit
+        if cred is not None:
+            paste(fr, cred, W - cred.width - 24, 150)
         # habillage permanent
         paste(fr, self.brand, 36, 50)
         paste(fr, self.date, W - self.date.width - 30, 95)
@@ -701,7 +755,40 @@ class Scene:
                 f = min(1.0, max(0.0, (t - self.layers[cur][0] * self.dur) / 0.3))
                 bg = self.layers[cur - 1][1] * (1 - f) + bg * f
             return Image.fromarray(compose(bg.astype(np.uint8), fr))
+        if self.cuts:
+            return Image.fromarray(compose(self.dyn_bg(t), fr))
         return Image.fromarray(compose(bg_frame(self.bg, p, self.dir, self.zoom), fr))
+
+    def dyn_bg(self, t):
+        """Fond du montage dynamique : plan j entre deux coupes, cadrage large ou serré, coupe en whip."""
+        bounds = [0.0] + self.cuts + [self.dur]
+        j = max(i for i, b in enumerate(bounds[:-1]) if b <= t)
+        t0, t1 = bounds[j], bounds[j + 1]
+        u = (t - t0) / max(0.01, t1 - t0)
+        n = len(self.bgs)
+        bg = self.bgs[j % n]
+        tight = (j % 2 == 1) if n == 1 else ((j // n) % 2 == 1)
+        d = self.dir * (1 if j % 2 == 0 else -1)
+        fx, fy = self.focus
+        foc = self.sc.get("image_focus", [])   # point de cadrage propre à chaque photo supplémentaire
+        if j % n > 0 and j % n - 1 < len(foc):
+            fx, fy = foc[j % n - 1]
+        if tight:   # plan serré sur le sujet, léger zoom avant
+            z, ffx, ffy, drift = 1.22 + 0.07 * u, fx, fy, d * 25 * (u - 0.5)
+        else:       # plan large qui avance et glisse
+            z, ffx, ffy, drift = 1.0 + 0.08 * u, fx, 0.5, d * 45 * (u - 0.5)   # même axe que le sujet
+        a, wdir = 0.0, (1 if j % 2 == 0 else -1)
+        if j < len(self.cuts) and t > t1 - WHIP_OUT:          # fin du plan : le flou monte
+            a = (t - (t1 - WHIP_OUT)) / WHIP_OUT
+            z *= 1 + 0.05 * a
+        elif j > 0 and t < t0 + WHIP_IN:                     # début du plan : le flou retombe
+            a = 1 - (t - t0) / WHIP_IN
+            z *= 1 + 0.07 * a
+            wdir = -wdir
+        img = whip_blur(bg_view(bg, z, ffx, ffy, drift), ease_out(a) if a else 0, wdir)
+        if j > 0 and t - t0 < 2.0 / FPS:                    # éclair blanc très bref sur la coupe
+            img = cv2.addWeighted(img, 0.7, np.full_like(img, 255), 0.3, 0)
+        return img
 
 
 def shot_layer(path, maxw, maxh):
@@ -978,6 +1065,8 @@ def main(ep_dir):
             download(sc["image"], ep_dir / "img" / f"{i:02d}.jpg", ep_dir)
         else:   # scène screen sans photo : fond flou tiré de la capture
             shot_background(ep_dir / sc["shot"], ep_dir / "img" / f"{i:02d}.jpg")
+        for j, extra in enumerate(sc.get("images", [])):   # photos supplémentaires pour le montage dynamique
+            download(extra, ep_dir / "img" / f"{i:02d}_{j + 1}.jpg", ep_dir)
         mp3, wj = ep_dir / "audio" / f"{i:02d}.mp3", ep_dir / "audio" / f"{i:02d}.json"
         if not mp3.exists() or mp3.stat().st_size < 1000:
             asyncio.run(_tts(sc["voice"], EP.get("voice", "fr-FR-HenriNeural"), EP.get("rate", "+0%"), mp3, wj))
@@ -1004,14 +1093,17 @@ def main(ep_dir):
     else:
         (make_cover_buzz if single else make_cover)(ep_dir, scenes)
     # 2. vidéo, une scène = un fichier
-    offset, files = 0.0, []
+    offset, files, cut_times = 0.0, [], []
     for i, sc in enumerate(scenes):
         out = ep_dir / "scenes" / f"{i:02d}.mp4"
         files.append(out)
         S = Scene(sc, i, ep_dir, words_all[i], durs[i], offset, total)
+        cut_times.extend(offset + c for c in S.cuts)
         if PREVIEW:
             for q in (0.15, 0.5, 0.85):
                 S.frame(int(q * durs[i] * FPS)).save(ep_dir / "out" / f"prev_{i:02d}_{int(q*100)}.jpg", quality=80)
+            if S.cuts:   # contrôle du whip : juste après la première coupe
+                S.frame(int(S.cuts[0] * FPS) + 1).save(ep_dir / "out" / f"prev_{i:02d}_coupe.jpg", quality=80)
             offset += durs[i]
             continue
         tmp = out.with_suffix(".tmp.mp4")
@@ -1056,6 +1148,9 @@ def main(ep_dir):
             ws = max(0, int(pos * SR) - len(wh) // 2)
             sfx[ws:ws + len(wh)] += wh[: n - ws]
         pos += durs[i]
+    for c in cut_times:   # whoosh plus discret sur les coupes du montage dynamique
+        ws = max(0, int((COVER_DUR + c) * SR) - len(wh) // 2)
+        sfx[ws:ws + len(wh)] += 0.45 * wh[: n - ws]
     env = np.convolve(np.abs(voice), np.ones(SR // 5) / (SR // 5), mode="same")
     duck = 1 - 0.65 * np.clip(env / (env.max() * 0.25 + 1e-6), 0, 1)
     mix = voice * 1.0 + birds_bed(n) * 0.04 + sfx * 0.35

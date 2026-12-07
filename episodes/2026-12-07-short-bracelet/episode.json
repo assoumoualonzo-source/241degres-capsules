@@ -1,0 +1,63 @@
+{
+  "type": "short",
+  "date": "7 DÉC. 2026",
+  "title": "Bracelet électronique : le ministère de la Justice d'Augustin Emane prépare la loi pour purger certaines peines hors de prison",
+  "cover_style": "portrait",
+  "cover_title": "BRACELET :\nLA PEINE\nÀ LA MAISON ?",
+  "cover_name": "Augustin Emane · Ministre de la Justice",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 01/01/2026",
+      "kicker": "ACTU GABON",
+      "headline": "BRACELET :\nLA PEINE\nÀ LA MAISON ?",
+      "headline_size": 130,
+      "voice": "Faire sa peine hors de prison, avec un bracelet électronique ? On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Augustin Emane",
+        "role": "Ministre de la Justice",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 04/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QUI SE PRÉPARE",
+      "headline": "UNE LOI\nEN CHANTIER",
+      "voice": "Vendredi, le ministre de la Justice, Augustin Emane, a reçu les responsables du projet de bracelet électronique. Une commission écrit la loi. Le but : que certains condamnés fassent leur peine hors de prison, surveillés à distance par la justice, jour et nuit."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/agp.jpg",
+      "credit": "Photo : AGP · 04/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "MOINS DE\nDÉTENUS ?",
+      "problem": "Beaucoup de prisons du pays sont surpeuplées",
+      "clear": "Bracelet : 3 milliards annoncés, Libreville d'abord",
+      "voice": "Beaucoup de prisons du pays sont surpeuplées. Avec le bracelet, le juge pourra laisser certains condamnés chez eux, sous surveillance. Investissement annoncé : trois milliards de francs C F A. Libreville sera la ville pilote. Mais la loi doit encore être finalisée."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Présentation du dispositif national de bracelet électronique au ministre de la Justice Augustin Emane et aux magistrats (vendredi 04/12/2026) ; commission chargée du projet de loi sur le placement sous surveillance électronique ; investissement annoncé de 3 milliards de FCFA, Libreville ville pilote : https://agpgabon.ga/gabon-justice-le-dispositif-national-de-surveillance-electronique-presente-aux-magistrats/ (AGP, 04/12/2026) | https://www.gabonreview.com/surpopulation-carcerale-et-bracelet-electronique-le-gabon-prepare-lexecution-des-peines-hors-de-prison/ (Gabonreview, 06/12/2026)",
+    "Surpopulation carcérale constatée lors des visites du ministre : https://www.gabonreview.com/surpopulation-manque-dequipements-et-detention-sous-tension-augustin-emaneau-fait-des-realites-de-la-prison-de-lambarene/ | https://www.gabonreview.com/systeme-judiciaire-a-tchibanga-sous-effectifs-infrastructures-degradees-et-surpopulation-carcerale/ ; photo du ministre (archive) : https://gabonmediatime.com/gabon-le-dr-augustin-emane-nomme-ministre-de-la-justice/ (Gabon Media Time, 01/01/2026)"
+  ],
+  "credits": "Photos : Gabon Media Time (Augustin Emane, archive du 01/01/2026), AGP (séance de présentation du 04/12/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Justice #BraceletÉlectronique #Prison #AugustinEmane"
+}

@@ -1,0 +1,61 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "7 DÉC. 2026",
+  "title": "Jusqu'au 10 décembre, le Festival du film de Masuku fait son cinéma dans 5 villes du Gabon 🎬🌳 Et c'est gratuit !",
+  "cover_title": "CINÉMA GRATUIT\nDANS 5 VILLES",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1512149177596-f817c7ef5d4c?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "CINÉMA\nGRATUIT\nAU GABON",
+      "voice": "Cette semaine, le cinéma s'installe dans cinq villes du Gabon. Et c'est gratuit !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "kicker": "JUSQU'AU 10",
+      "headline": "FESTIVAL\nDE MASUKU",
+      "voice": "Jusqu'au 10 décembre, c'est la quatorzième édition du Festival du film de Masuku. Plus de 200 films reçus, 10 en compétition, venus de six pays, dont le Gabon.",
+      "image": "https://images.unsplash.com/photo-1675419941589-b78380f724f8?w=2400&q=85"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "kicker": "LE THÈME",
+      "headline": "HABITER\nDEMAIN",
+      "voice": "Le thème cette année : Habiter demain. Le cinéma pour parler d'écologie et de notre façon d'occuper le territoire. Il y a aussi du théâtre et une expo photo.",
+      "image": "https://images.unsplash.com/photo-1694614360387-269a5b572d58?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1694614360387-269a5b572d58?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Franceville, Moanda, Lambaréné, Port-Gentil, Libreville",
+      "clear": "Gratuit. À Libreville : Baie des Rois",
+      "voice": "C'est gratuit, dans cinq villes : Franceville, Moanda, Lambaréné, Port-Gentil et Libreville. À Libreville, les projections ont lieu à la Baie des Rois."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1675419941589-b78380f724f8?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Infos (14e édition, 3-10 décembre, thème, 200+ films, 10 en compétition, 6 pays, 5 villes, théâtre, expo photo) : Gabon Media Time, « Festival du film de Masuku : c'est parti pour une 14e édition sous le signe de l'avenir », 23/11/2026 : https://gabonmediatime.com/festival-du-film-de-masuku-cest-parti-pour-une-14e-edition-sous-le-signe-de-lavenir/",
+    "Infos (dates, villes, projections à la Baie des Rois à Libreville, accès gratuit à toutes les activités) : Gabonreview, « Festival de Masuku : 10 films en compétition autour du thème «Habiter demain» », 23/11/2026 : https://www.gabonreview.com/festival-de-masuku-10-films-en-competition-autour-du-theme-habiter-demain/"
+  ],
+  "credits": "Photos d'illustration : Unsplash (charlesdeluvio, hello aesthe, Roberto Nickson, Sam Tsonis, Ish Consul). Les photos des articles (conférence de presse) ne montrent pas le festival et n'ont pas été utilisées.",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #Masuku #Franceville #Cinéma #FestivalDeCinéma #pourtoi",
+  "cover_shot_scene": 1
+}

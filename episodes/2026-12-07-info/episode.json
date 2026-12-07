@@ -1,0 +1,123 @@
+{
+  "type": "info",
+  "date": "07 DÉC. 2026",
+  "title": "Nationale 1 : la route Nsile-Bifoun menacée de coupure, lupus : les malades alertent, Fégafoot : l'élection du 19 décembre suspendue, Oligui Nguema clôture le 1er congrès de l'UDB, boxe : Ernest Ondo Mba champion continental WCBU : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabon Media Time · 07/12/2026",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "1 · LA ROUTE",
+      "headline": "NATIONALE 1 :\nRISQUE DE COUPURE",
+      "problem": "Deux ponts provisoires risquent d'être emportés par les crues",
+      "clear": "Entre Nsile et Bifoun : renseigne-toi avant de voyager",
+      "voice": "Première info, la route. Sur la Nationale 1, entre Nsilé et Bifoun, la circulation pourrait être coupée à tout moment. Deux ponts provisoires risquent d'être emportés par les crues, dont un au village Ayémé-Bokoué. Les ponts définitifs n'ont jamais été terminés. Le ministre des Travaux publics a été alerté. Tu voyages vers l'intérieur ? Renseigne-toi avant de partir.",
+      "cover": "NSILE-BIFOUN : ROUTE MENACÉE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabonactu · 04/12/2026",
+      "images": [
+        "shots/02b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 06/12/2026"
+      ],
+      "kicker": "2 · TA SANTÉ",
+      "headline": "LUPUS : LES\nMALADES ALERTENT",
+      "problem": "Le lupus : une maladie où le corps s'attaque lui-même",
+      "clear": "L'association demande des soins et des médicaments moins chers",
+      "voice": "Deuxième info, ta santé. Le lupus est une maladie chronique : le corps s'attaque lui-même. Au Gabon, plus de quatre cents personnes vivraient avec, selon l'association Lupus Gabon. Elle compte plus d'une dizaine de décès depuis janvier. Elle demande des soins moins chers, des médicaments disponibles et un vrai suivi des malades.",
+      "cover": "LUPUS : LES MALADES ALERTENT"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1715270543277-c22edef3caac?w=2400&q=85",
+      "kicker": "3 · LE FOOT",
+      "headline": "FÉGAFOOT :\nÉLECTION GELÉE",
+      "problem": "Le vote du 19 décembre pour diriger le foot gabonais est suspendu",
+      "clear": "La Cour constitutionnelle doit d'abord juger un recours",
+      "voice": "Troisième info, le foot. L'élection du président de la Fégafoot, la fédération gabonaise de football, était prévue le 19 décembre. Elle est suspendue. La Cour constitutionnelle doit d'abord examiner un recours lié à la candidature de Christian Gabin Nzogho Mintsa. Pour l'instant, pas de nouvelle date. Le feuilleton dure depuis avril.",
+      "cover": "FÉGAFOOT : L'ÉLECTION GELÉE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : L'Union · 07/12/2026",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "images": [
+        "shots/04b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 07/12/2026"
+      ],
+      "kicker": "4 · LA POLITIQUE",
+      "headline": "UDB : FIN DU\nPREMIER CONGRÈS",
+      "problem": "Le parti au pouvoir veut être présent partout, toute l'année",
+      "clear": "Nouveau secrétaire général : le député Armel Boubindji",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Quatrième info, la politique. Dimanche, le chef de l'État Brice Clotaire Oligui Nguema a clôturé le premier congrès de l'UDB, son parti. Son message : discipline et résultats. Le député Armel Boubindji devient secrétaire général. Le parti veut aussi gagner son propre argent dès 2027, avec des entreprises, de l'agriculture et des logements pour ses militants.",
+      "cover": "UDB : FIN DU 1ER CONGRÈS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonactu · 07/12/2026",
+      "focus": [
+        0.84,
+        0.45
+      ],
+      "kicker": "5 · LA BOXE",
+      "headline": "BOXE : UN GABONAIS\nCHAMPION",
+      "problem": "Ernest Ondo Mba gagne la ceinture continentale WCBU des 65 kg",
+      "clear": "Victoire samedi à Lagos, après l'abandon de son adversaire",
+      "lower_third": {
+        "name": "Ernest Ondo Mba",
+        "role": "Boxeur, champion continental WCBU",
+        "at": 4.0
+      },
+      "voice": "Cinquième info, la boxe. Samedi, à Lagos, au Nigeria, le Gabonais Ernest Ondo Mba, surnommé le Guerrier Bantu, a gagné la ceinture continentale W C B U des soixante-cinq kilos. Son adversaire nigérian, qui boxait devant son public, a abandonné après le troisième round. Une nouvelle ceinture pour le sport gabonais.",
+      "cover": "BOXE : ONDO MBA CHAMPION"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Nationale 1, axe Nsile-Bifoun : deux ponts provisoires menacés par les crues, risque d'interruption du trafic (07/12/2026) : https://www.union.sonapresse.com/fr/nsile-bifoun-risque-dinterruption-du-trafic | https://gabonmediatime.com/axe-nsile-bifoun-la-menace-dune-coupure-du-trafic-plane-sur-la-nationale-1/",
+    "Lupus : l'association Lupus Gabon alerte (plus de 400 malades estimés, plus d'une dizaine de décès en 2026) : https://gabonactu.com/blog/2026/12/04/gabon-lupus-plus-de-400-malades-recenses-un-appel-urgent-aux-autorites/ | https://www.gabonreview.com/lupus-au-gabon-lassociation-alerte-apres-plus-dune-dizaine-de-deces-en-2026/ | https://gabonmediatime.com/sante-lupus-gabon-appelle-a-renforcer-la-prise-en-charge-des-malades/",
+    "Fégafoot : la Cour constitutionnelle suspend le processus électoral (congrès électif prévu le 19/12/2026) : https://africatopsports.com/football/gabon-fegafoot-la-cour-constitutionnelle-suspend-le-processus-electoral/ | Gabon 24 : https://gabon24.tv/sport/fegafoot-la-cour-constitutionnelle-suspend-le-processus-electoral",
+    "Clôture du 1er congrès ordinaire de l'UDB par Brice Clotaire Oligui Nguema (06/12/2026), Armel Boubindji Nzobaba secrétaire général, autonomie financière du parti : https://www.gabonreview.com/udb-notre-travail-commence-veritablement-martele-oligui-a-la-cloture-du-congres/ | https://agpgabon.ga/gabon-vie-des-partis-politiques-le-president-fondateur-de-ludb-annonce-une-enveloppe-2-milliards-fcfa-pour-garantir-lautonomie-financiere-du-parti/ | https://www.union.sonapresse.com/fr/oligui-nguema-veut-batir-un-parti-qui-lui-survive",
+    "Boxe : Ernest Ondo Mba champion continental WCBU des 65 kg à Lagos (05/12/2026) : https://gabonactu.com/blog/2026/12/07/boxe-wcbu-ernest-ondo-mba-decroche-lor-au-nigeria/ | https://agpgabon.ga/boxe-le-gabonais-ernest-ondo-mba-sacre-champion-continental-wcbu-a-lagos/"
+  ],
+  "credits": "Photos : Gabon Media Time (pont provisoire sur l'axe Nsile-Bifoun), Gabonactu (Association Lupus Gabon ; Ernest Ondo Mba et sa ceinture), Gabonreview (conférence de presse Lupus Gabon ; clôture du congrès de l'UDB), L'Union (Oligui Nguema au congrès de l'UDB) ; Unsplash (Daria Andriianova, ballon ; David Levêque, Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Nationale1 #Lupus #Fegafoot #UDB #Boxe"
+}

@@ -1,0 +1,63 @@
+{
+  "type": "buzz",
+  "date": "7 DÉC. 2026",
+  "title": "Mayumba : des lieux de pratiques mystiques auraient été détruits par les services de sécurité, selon Gabon 1ère",
+  "cover_title": "MAYUMBA :\nFÉTICHES DÉTRUITS",
+  "cover_pill": "ACTU GABON",
+  "cover_pill_color": "blue",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/pelleteuse_bg.jpg",
+      "credit": "Source : Gabon 1ère",
+      "kicker": "ACTU GABON",
+      "headline": "MAYUMBA :\nFÉTICHES\nDÉTRUITS",
+      "headline_size": 150,
+      "bands": true,
+      "voice": "À Mayoumba, des lieux de pratiques mystiques auraient été rasés. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/fetiches.jpg",
+      "image": "shots/mayumba_bg.jpg",
+      "source": "Gabon 1ère · journal de 20 h",
+      "kicker": "CE QUE MONTRE LE REPORTAGE",
+      "headline": "DES PIÈCES\nCACHÉES ?",
+      "voice": "Selon un reportage de Gabon 1ère, des services de sécurité, dont la D G D I et le B2, auraient fouillé des pièces cachées dans des maisons. Ils y auraient trouvé des fétiches et des masques. D'après le reportage, des effigies du président Oligui Nguema auraient aussi été découvertes dans un fût fermé."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/feu.jpg",
+      "image": "shots/pelleteuse_bg.jpg",
+      "source": "Gabon 1ère · journal de 20 h",
+      "kicker": "LA SUITE",
+      "headline": "TOUT A ÉTÉ\nRASÉ",
+      "voice": "À la fin de l'opération, la destruction de ces lieux aurait été ordonnée. Les images montrent une pelleteuse qui abat les murs, puis un incendie."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/mayumba_bg.jpg",
+      "kicker": "CE QU'ON SAIT VRAIMENT",
+      "headline": "CROYANCE\nOU MALÉFICE ?",
+      "problem": "Le vaudou est une croyance pratiquée en Afrique",
+      "clear": "Le problème : s'en servir pour nuire aux Gabonais",
+      "voice": "Attention : le vaudou est une croyance, pratiquée par beaucoup de gens en Afrique. Ce qui pose problème, ce sont ceux qui s'en serviraient pour nuire aux autres, et aux Gabonais. Pour l'instant, aucun autre média n'a confirmé ces faits, et on ne sait pas si des personnes seront poursuivies."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/mayumba_bg.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Reportage du journal de 20 h de Gabon 1ère, « Mayumba : destruction des temples vodou et lieux de pratiques mystico-spirituelles » (date de diffusion non précisée, vidéo reçue le 07/12/2026 via une republication TikTok de @laconteusegaboma ; seules les images de Gabon 1ère sont utilisées, sans visages). Faits non confirmés à ce jour par un autre média ni par un communiqué officiel."
+  ],
+  "credits": "Images : Gabon 1ère (journal de 20 h).",
+  "hashtags": "#Gabon #Mayumba #241degres #ActuGabon #InfoGabon #pourtoi #Nyanga"
+}

@@ -1,0 +1,167 @@
+{
+  "type": "info",
+  "date": "08 DÉC. 2026",
+  "title": "Libreville et Akanda sous les eaux, fonction publique : recruter au mérite, frontière avec la Guinée équatoriale : Oligui Nguema reçoit l'envoyé de l'UA, dette : l'État suspend les mandats de financement, DGDI : Edgard Moukoumbi appelle à la rigueur : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabon 24 · 08/12/2026",
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "images": [
+        "shots/01b.jpg",
+        "shots/01c.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 08/12/2026",
+        "Photo : Gabon 24 · 08/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "kicker": "1 · LA PLUIE",
+      "headline": "LIBREVILLE\nSOUS LES EAUX",
+      "problem": "Des familles ont tout perdu, dix ont dû quitter leur maison",
+      "clear": "Caniveaux trop petits ou bouchés : l'eau n'a nulle part où aller",
+      "voice": "Première info, la pluie. Dans la nuit du 7 au 8 décembre, de fortes pluies ont inondé plusieurs quartiers de Libreville et d'Akanda. Des maisons et des routes sous l'eau. À Akémi-Ndjogoni, dix familles ont dû quitter leur logement. Deux ministres sont venus voir les sinistrés. Le problème : les caniveaux sont trop petits ou bouchés.",
+      "cover": "LIBREVILLE SOUS LES EAUX"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02b.jpg",
+      "credit": "Photo : AGP · 07/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "images": [
+        "shots/02.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 08/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "kicker": "2 · TON EMPLOI",
+      "headline": "ÉTAT : RECRUTER\nAU MÉRITE",
+      "problem": "Des concours organisés sans respecter les textes",
+      "clear": "Mieux prévoir les besoins et contenir les salaires de l'État",
+      "lower_third": {
+        "name": "Hermann Immongault",
+        "role": "Vice-président du Gouvernement",
+        "at": 3.0
+      },
+      "voice": "Deuxième info, ton emploi. Lundi, le vice-président du gouvernement, Hermann Immongault, a réuni plusieurs ministres sur les recrutements dans l'État. Son constat : certaines administrations organisent des concours sans respecter les textes. L'objectif : recruter au mérite, mieux prévoir les besoins et contenir les salaires payés par l'État. Tu vises la fonction publique ? Le mérite doit primer.",
+      "cover": "ÉTAT : RECRUTER AU MÉRITE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabon 24 · 08/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "kicker": "3 · LA FRONTIÈRE",
+      "headline": "FRONTIÈRE : UNE\nCOMMISSION MIXTE",
+      "problem": "Appliquer la décision de la Cour internationale de justice",
+      "clear": "Un organe commun avec la Guinée équatoriale et l'UA",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Troisième info, la frontière. Lundi, le chef de l'État Brice Clotaire Oligui Nguema a reçu Albert Shingiro, envoyé spécial de l'Union africaine. Le sujet : le différend territorial avec la Guinée équatoriale. Ils ont préparé la création d'une commission mixte pour appliquer la décision de la Cour internationale de justice. Le Gabon dit choisir le dialogue.",
+      "cover": "FRONTIÈRE : COMMISSION MIXTE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabon Media Time · 07/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "kicker": "4 · L'ARGENT DE L'ÉTAT",
+      "headline": "DETTE : L'ÉTAT\nFAIT LE TRI",
+      "problem": "Les intermédiaires qui cherchent des prêts pour l'État sont suspendus",
+      "clear": "5 jours pour se déclarer au Trésor ; les dettes restent payées",
+      "voice": "Quatrième info, l'argent de l'État. Le ministère de l'Économie suspend tous les mandats donnés à des intermédiaires pour chercher des prêts au nom du Gabon. Ils ont cinq jours ouvrés pour déposer leurs documents au Trésor public. Ensuite, chaque mandat sera gardé, revu ou retiré. Le ministère l'assure : le pays continue de payer ses dettes.",
+      "cover": "DETTE : L'ÉTAT FAIT LE TRI"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : AGP · 07/12/2026",
+      "focus": [
+        0.3,
+        0.45
+      ],
+      "images": [
+        "shots/05b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 08/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.4
+        ]
+      ],
+      "kicker": "5 · LA SÉCURITÉ",
+      "headline": "DGDI : APPEL\nÀ LA RIGUEUR",
+      "problem": "Surveiller les frontières et lutter contre l'immigration clandestine",
+      "clear": "Les agents appelés à plus de discipline, sur tout le territoire",
+      "lower_third": {
+        "name": "Edgard Moukoumbi",
+        "role": "Ministre de l'Intérieur",
+        "at": 3.0
+      },
+      "voice": "Cinquième info, la sécurité. Lundi, le ministre de l'Intérieur, Edgard Moukoumbi, a commencé sa tournée des services de police par la D G D I, chargée de l'immigration. Sa priorité : surveiller les frontières et lutter contre l'immigration clandestine. Son message aux agents : plus de discipline et de rigueur. Et celui qui vit au Gabon doit respecter ses lois.",
+      "cover": "DGDI : APPEL À LA RIGUEUR"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Inondations dans le Grand Libreville (nuit du 7 au 8/12/2026), familles sinistrées, visite des ministres Mays Mouissi et Stanislas Stephen Mouba, dix familles relogées à Akémi-Ndjogoni : https://www.gabonreview.com/libreville-et-akanda-inondees-des-familles-sinistrees-le-gouvernement-sur-le-terrain/ | https://gabon24.tv/societe/gabon-apres-les-inondations-dix-familles-relogees-dans-le-3e-arrondissement-de-libreville | https://gabonmediatime.com/grand-libreville-inondations-ou-sont-les-canalisations/",
+    "Fonction publique : comité interministériel présidé par Hermann Immongault sur les recrutements et concours (07/12/2026) : https://agpgabon.ga/gabon-fonction-publique-hermann-immongault-veut-mieux-encadrer-les-recrutements-pour-maitriser-la-masse-salariale/ | https://www.gabonreview.com/fonction-publique-le-gouvernement-veut-encadrer-les-recrutements-pour-contenir-la-masse-salariale/",
+    "Gabon-Guinée équatoriale : Brice Clotaire Oligui Nguema reçoit Albert Shingiro, envoyé spécial de l'UA, commission mixte pour appliquer l'arrêt de la CIJ du 19/05/2025 (07/12/2026, communiqué de la présidence) : https://agpgabon.ga/gabon-guinee-equatoriale-vers-la-mise-en-place-dune-commission-mixte-pour-appliquer-larret-de-la-cij/ | https://gabon24.tv/politique/gabon-guinee-equatoriale-vers-la-creation-d-une-commission-mixte-pour-l-application-de-l-arret-de-la",
+    "Dette publique : le ministère de l'Économie et des Finances suspend les mandats de mobilisation de financements au nom de l'État, 5 jours ouvrés pour se déclarer à la DGCPT (communiqué du 07/12/2026) : https://agpgabon.ga/gabon-finances-publiques-suspension-des-mandats-de-mobilisation-de-financements-au-nom-de-letat/ | https://gabonmediatime.com/dette-publique-suspension-de-tous-les-mandats-de-financement-a-linternational-et-dans-la-cemac/",
+    "Sécurité : Edgard Moukoumbi, ministre de l'Intérieur, entame sa tournée des casernes par la DGDI (07/12/2026) : https://agpgabon.ga/gabon-securite-edgard-moukoumbi-entame-sa-tournee-des-casernes-par-la-dgdi-et-insiste-sur-la-securisation-des-frontieres/ | https://www.gabonreview.com/immigration-edgar-moukoumbi-appelle-a-davantage-de-rigueur-dans-le-controle-du-territoire/"
+  ],
+  "credits": "Photos : Gabon 24 (cour inondée à Akémi-Ndjogoni ; visite de terrain après les inondations ; audience de l'envoyé spécial de l'UA), Gabon Media Time (inondations dans le Grand Libreville ; Trésor public), AGP (comité interministériel sur les recrutements ; Edgard Moukoumbi à la DGDI), Gabonreview (comité interministériel ; Edgard Moukoumbi) ; Unsplash (David Levêque, Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Inondations #Akanda #FonctionPublique #GuineeEquatoriale #Dette #DGDI"
+}

@@ -1,0 +1,63 @@
+{
+  "type": "short",
+  "date": "8 DÉC. 2026",
+  "title": "Dette : le ministère de Thierry Minko suspend tous les mandats pour chercher de l'argent au nom de l'État",
+  "cover_style": "portrait",
+  "cover_title": "DETTE : QUI\nEMPRUNTE\nPOUR L'ÉTAT ?",
+  "cover_name": "Thierry Minko · Ministre de l'Économie",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 10/02/2026",
+      "kicker": "ACTU GABON",
+      "headline": "DETTE : QUI\nEMPRUNTE\nPOUR L'ÉTAT ?",
+      "headline_size": 134,
+      "voice": "Qui peut emprunter au nom du Gabon ? Thierry Minko serre la vis. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Thierry Minko",
+        "role": "Ministre de l'Économie et des Finances",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 07/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "MANDATS\nSUSPENDUS",
+      "voice": "Lundi, le ministère de Thierry Minko a suspendu tous les mandats donnés à des banques et à des conseillers pour chercher de l'argent au nom de l'État. Ils ont cinq jours ouvrés pour déclarer leur mandat au Trésor. Sinon, il ne vaut plus rien."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/tresor.jpg",
+      "credit": "Photo : Gabon Media Time · 07/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "UNE SEULE\nSIGNATURE",
+      "problem": "Des tiers cherchaient de l'argent au nom de l'État",
+      "clear": "Sous 30 jours : chaque mandat maintenu, revu ou retiré",
+      "voice": "Dans trente jours, chaque mandat sera maintenu, revu ou retiré. Le but : une seule signature pour l'État, et plus de transparence sur la dette, l'argent que le pays emprunte. Les remboursements en cours, eux, continuent."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Communiqué du ministère de l'Économie, des Finances, de la Dette et des Participations : suspension des mandats de mobilisation de financements au nom de l'État, 5 jours ouvrés pour déclarer, décision sous 30 jours (07/12/2026) : https://agpgabon.ga/gabon-finances-publiques-suspension-des-mandats-de-mobilisation-de-financements-au-nom-de-letat/ | https://gabonmediatime.com/dette-publique-suspension-de-tous-les-mandats-de-financement-a-linternational-et-dans-la-cemac/ | https://ecomatin.net/dette-le-gabon-suspend-tous-les-mandats-de-recherche-de-financements-sur-les-marches-regional-et-international",
+    "Photos : Thierry Minko : https://gabonmediatime.com/thierry-minko-le-programme-avec-le-fmi-sera-concu-par-les-gabonais/ | siège de la DGCPT : https://gabonmediatime.com/dette-publique-suspension-de-tous-les-mandats-de-financement-a-linternational-et-dans-la-cemac/"
+  ],
+  "credits": "Photos : Gabon Media Time (Thierry Minko, 10/02/2026 ; siège du Trésor public, 07/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Dette #FinancesPubliques #ThierryMinko #TrésorPublic"
+}

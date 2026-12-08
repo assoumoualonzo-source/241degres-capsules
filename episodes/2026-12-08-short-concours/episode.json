@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "8 DÉC. 2026",
+  "title": "Fonction publique : le gouvernement veut que le concours redevienne la règle et le recrutement sur titre l'exception",
+  "cover_style": "portrait",
+  "cover_title": "LE CONCOURS\nREDEVIENT\nLA RÈGLE ?",
+  "cover_name": "Laurence Ndong · Fonction publique",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 26/10/2026",
+      "kicker": "ACTU GABON",
+      "headline": "LE CONCOURS\nREDEVIENT\nLA RÈGLE ?",
+      "headline_size": 134,
+      "voice": "Entrer dans la fonction publique sans concours, bientôt l'exception ? On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Laurence Ndong",
+        "role": "Ministre de la Fonction publique",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 07/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'ELLE A DIT",
+      "headline": "LE CONCOURS,\nLA RÈGLE",
+      "voice": "Lundi, à une réunion présidée par le vice-président du gouvernement, Hermann Immongault, la ministre Laurence Ndong a été claire. Le recrutement sur titre devait rester l'exception, et le concours, la règle. Elle propose une conférence chaque année pour prévoir les recrutements."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/agp2.jpg",
+      "credit": "Photo : AGP · 07/12/2026",
+      "focus": [0.41, 0.28],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TU VISES\nL'ÉTAT ?",
+      "problem": "Le recrutement sur titre devait rester l'exception",
+      "clear": "Le concours d'abord, et des besoins prévus chaque année",
+      "voice": "Tu vises un poste dans l'administration ? Le concours devrait devenir la voie principale. Et les lauréats devraient toucher leurs droits juste après leur formation. Le but : mieux maîtriser les salaires payés par l'État, avec le budget 2027."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Comité interministériel sur les recrutements et les concours de la Fonction publique, présidé par Hermann Immongault, avec la ministre Laurence Ndong (07/12/2026) : https://agpgabon.ga/gabon-fonction-publique-hermann-immongault-veut-mieux-encadrer-les-recrutements-pour-maitriser-la-masse-salariale/ | https://gabonmediatime.com/fonction-publique-le-gouvernement-veut-mettre-fin-aux-recrutements-sur-titre-comme-regle/",
+    "Photos : Laurence Ndong à l'Assemblée nationale : https://www.gabonreview.com/fonction-publique-538-milliards-de-fcfa-pour-accelerer-la-modernisation-en-2027/ | réunion du 7 décembre : https://agpgabon.ga/gabon-fonction-publique-hermann-immongault-veut-mieux-encadrer-les-recrutements-pour-maitriser-la-masse-salariale/"
+  ],
+  "credits": "Photos : Gabonreview / Presse Assemblée nationale (Laurence Ndong, 26/10/2026), AGP (réunion du 07/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #FonctionPublique #Concours #Emploi #LaurenceNdong"
+}

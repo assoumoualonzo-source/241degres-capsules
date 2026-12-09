@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "9 DÉC. 2026",
+  "title": "Oligui Nguema demande à TotalEnergies plus d'investissements et d'emplois pour les Gabonais",
+  "cover_style": "portrait",
+  "cover_title": "TOTAL :\nDES EMPLOIS\nPOUR NOUS ?",
+  "cover_name": "Brice Clotaire Oligui Nguema · Président",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 08/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "TOTAL :\nDES EMPLOIS\nPOUR NOUS ?",
+      "headline_size": 134,
+      "voice": "Le président demande à TotalEnergies plus d'emplois pour les Gabonais. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 08/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DEMANDÉ",
+      "headline": "INVESTIR ET\nEMBAUCHER",
+      "voice": "Mardi, Brice Clotaire Oligui Nguema a reçu une délégation de TotalEnergies. Le président attend plus d'investissements, plus de production et plus de recettes pour l'État. Et surtout, des emplois et des formations pour les Gabonais."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/petrole_gmt.jpg",
+      "credit": "Photo : Gabon Media Time · 09/12/2026",
+      "focus": [
+        0.24,
+        0.55
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "DES ENGAGEMENTS\nÀ SUIVRE",
+      "problem": "L'État possède 25 % de TotalEnergies EP Gabon",
+      "clear": "Objectif : plus d'emplois et de compétences locales",
+      "voice": "L'État possède un quart de TotalEnergies E P Gabon. Plus d'investissements, c'est plus d'argent pour l'État et plus de postes pour nos jeunes. Reste à voir les engagements concrets du groupe. Et au même moment, des syndicats du pétrole parlent de grève."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Audience du 08/12/2026 : Brice Clotaire Oligui Nguema reçoit une délégation de TotalEnergies conduite par Mike Sangster ; l'État détient 25 % de TotalEnergies EP Gabon ; le président attend des investissements, des recettes, des compétences locales et des emplois : https://gabonactu.com/blog/2026/12/08/oligui-nguema-demande-a-totalenergies-davantage-dinvestissements-et-demplois-au-gabon/ | https://www.gabonreview.com/totalenergies-oligui-nguema-attend-des-investissements-plus-structurants-pour-leconomie-gabonaise/ | https://agpgabon.ga/gabon-secteur-petrolier-oligui-nguema-echange-avec-une-delegation-de-totalenergies-sur-les-perspectives-dinvestissement/",
+    "Menaces de grève dans le pétrole : https://gabonmediatime.com/gabon-menace-de-greve-dans-le-secteur-petrolier-dici-le-15-decembre/ | https://gabonactu.com/blog/2026/12/08/odeur-de-greve-a-totalenergies-ep-gabon/",
+    "Photos : Gabonactu / Communication présidentielle (08/12/2026) : https://gabonactu.com/blog/2026/12/08/oligui-nguema-echange-avec-la-bange-sur-son-implantation-au-gabon/ | site pétrolier (illustration) : https://gabonmediatime.com/gabon-menace-de-greve-dans-le-secteur-petrolier-dici-le-15-decembre/"
+  ],
+  "credits": "Photos : Gabonactu / Communication présidentielle (Brice Clotaire Oligui Nguema), Gabon Media Time (site pétrolier, illustration). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #OliguiNguema #TotalEnergies #Pétrole #Emploi"
+}

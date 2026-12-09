@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "9 DÉC. 2026",
+  "title": "Inondations : le gouvernement prévient, les effets d'El Niño pourraient durer jusqu'en mars 2027",
+  "cover_style": "portrait",
+  "cover_title": "DES PLUIES\nJUSQU'EN\nMARS 2027 ?",
+  "cover_name": "Emmanuel Eyeghe Nze · Porte-parole",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 08/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "DES PLUIES\nJUSQU'EN\nMARS 2027 ?",
+      "headline_size": 132,
+      "voice": "Des pluies fortes jusqu'en mars ? Le gouvernement prévient. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Emmanuel Eyeghe Nze",
+        "role": "Porte-parole du gouvernement",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 08/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "EL NIÑO :\nJUSQU'EN MARS",
+      "voice": "Mardi, après les inondations à Libreville et Akanda, le porte-parole du gouvernement, Emmanuel Eyeghe Nzé, a parlé. Selon lui, le phénomène El Nigno peut faire sentir ses effets jusqu'en mars 2027. Des centres d'accueil temporaires sont ouverts pour les sinistrés."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/inond_gr3.jpg",
+      "credit": "Photo : Gabonreview · 08/12/2026",
+      "focus": [0.55, 0.6],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "LES BONS\nRÉFLEXES",
+      "problem": "Ne traverse jamais l'eau, ni à pied ni en voiture",
+      "clear": "Urgence : 181, 182 ou 183, appel gratuit",
+      "voice": "Ne traverse jamais une rue inondée, ni à pied ni en voiture. Garde les enfants loin des caniveaux. Ne jette pas tes ordures dedans. En cas d'urgence, appelle gratuitement le cent quatre-vingt-un, le cent quatre-vingt-deux ou le cent quatre-vingt-trois."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Déclaration du porte-parole du gouvernement Emmanuel Eyeghe Nze sur les inondations de Libreville et Akanda (08/12/2026) : effets d'El Niño possibles jusqu'en mars 2027, centres d'accueil temporaires, consignes de prudence, secours gratuits au 181, 182 et 183 : https://agpgabon.ga/gabon-inondations-le-gouvernement-exprime-sa-solidarite-aux-victimes-et-annonce-des-accompagnements/ | https://gabonactu.com/blog/2026/12/08/pluies-diluviennes-une-fillette-noyee-le-gouvernement-mobilise-les-secours/ | https://gabonmediatime.com/inondations-dans-le-grand-libreville-un-enfant-perit-par-noyade-a-sibang-cuvette-le-gouvernement-active-un-plan-durgence/",
+    "Photos : Emmanuel Eyeghe Nze (Gabonactu, 08/12/2026) ; rue inondée : https://www.gabonreview.com/inondations-a-libreville-un-nourrisson-de-moins-de-deux-ans-meurt-noye-a-sibang/"
+  ],
+  "credits": "Photos : Gabonactu (Emmanuel Eyeghe Nze), Gabonreview (rue inondée). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Inondations #Akanda #ElNiño #Pluies"
+}

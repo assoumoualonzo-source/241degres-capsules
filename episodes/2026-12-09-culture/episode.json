@@ -1,0 +1,65 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 2,
+  "date": "9 DÉC. 2026",
+  "title": "Du 15 au 19 décembre, Libreville vit sa toute première Fashion Week 👗✨ Grand défilé le vendredi 18 au Radisson Blu",
+  "cover_title": "FASHION WEEK\nÀ LIBREVILLE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1733322991133-2de13aa12c57?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "1RE\nFASHION\nWEEK",
+      "voice": "Libreville vit sa toute première Fashion Week, du 15 au 19 décembre ! On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabonactu · 25/11/2026",
+      "kicker": "DU 15 AU 19",
+      "headline": "CREATIVE\nMARKET GRATUIT",
+      "voice": "Cinq jours à la Baie des Rois avec le Creative Market gratuit : créateurs, artisans et exposants. Et au Haut de Gué-Gué, des formations gratuites en couture, sur inscription.",
+      "image": "https://images.unsplash.com/photo-1768212566108-4ce4f329e4d2?w=2400&q=85"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "source": "Gabonactu · 25/11/2026",
+      "kicker": "VENDREDI 18",
+      "headline": "GRAND DÉFILÉ\nAU RADISSON",
+      "voice": "Vendredi 18 décembre à 20 h 30, place au grand défilé au Radisson Blu : des créateurs gabonais, des invités du Bénin et du Sénégal, et 60 mannequins retenus au casting, sur plus de 200 candidats.",
+      "image": "https://images.unsplash.com/photo-1733322991133-2de13aa12c57?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1768212566108-4ce4f329e4d2?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "1re Fashion Week de Libreville, du 15 au 19 décembre",
+      "clear": "Défilé : 80 000 FCFA. Creative Market : gratuit",
+      "voice": "Le pass du défilé coûte 80 000 francs CFA, en ligne, à l'iStore d'Angondjé ou chez Amplitude, au Carrefour G G. Le Creative Market, lui, est gratuit."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1789028152729-08384e70b0ea?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Gabonactu, « Libreville Fashion Week 2026 : Shawn André Oyini veut faire rayonner les talents de la mode gabonaise », 25/11/2026 (affiches du Creative Market et du grand défilé, prix du pass) : https://gabonactu.com/blog/2026/11/25/libreville-fashion-week-2026-shawn-andre-oyini-veut-faire-rayonner-les-talents-de-la-mode-gabonaise",
+    "Gabon Media Time, « Libreville Fashion Week : cinq jours pour propulser la mode gabonaise sur le devant de la scène », 24/11/2026 : https://gabonmediatime.com/libreville-fashion-week-cinq-jours-pour-propulser-la-mode-gabonaise-sur-le-devant-de-la-scene/",
+    "Gabonews (via AllAfrica), « Libreville Fashion Week - Shawn André Oyini veut faire de la mode gabonaise une véritable industrie », 24/11/2026 : https://fr.allafrica.com/stories/202611250526.html",
+    "Gabonreview, « Mode : Libreville accueille sa première Fashion week du 15 au 19 décembre », 10/11/2026 : https://www.gabonreview.com/mode-libreville-accueille-sa-premiere-fashion-week-du-15-au-19-decembre/"
+  ],
+  "credits": "Affiches de la Libreville Fashion Week publiées par Gabonactu. Photos d'illustration : Unsplash (Ben Iwara, WyteShot, Albert Luphahla).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #LibrevilleFashionWeek #ModeGabonaise #FashionWeek #pourtoi",
+  "cover_shot_scene": 2
+}

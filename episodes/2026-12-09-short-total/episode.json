@@ -3,7 +3,7 @@
   "date": "9 DÉC. 2026",
   "title": "Oligui Nguema demande à TotalEnergies plus d'investissements et d'emplois pour les Gabonais",
   "cover_style": "portrait",
-  "cover_title": "TOTAL :\nDES EMPLOIS\nPOUR NOUS ?",
+  "cover_title": "OLIGUI À TOTAL\nEMBAUCHEZ\nLES GABONAIS !",
   "cover_name": "Brice Clotaire Oligui Nguema · Président",
   "cover_pill": "ACTU GABON",
   "cover_image_scene": 0,
@@ -16,9 +16,9 @@
       "image": "shots/portrait.jpg",
       "credit": "Photo : Gabonactu · 08/12/2026",
       "kicker": "ACTU GABON",
-      "headline": "TOTAL :\nDES EMPLOIS\nPOUR NOUS ?",
-      "headline_size": 134,
-      "voice": "Le président demande à TotalEnergies plus d'emplois pour les Gabonais. On t'explique.",
+      "headline": "OLIGUI À TOTAL\nEMBAUCHEZ\nLES GABONAIS !",
+      "headline_size": 118,
+      "voice": "Oligui Nguema demande à TotalEnergies d'embaucher plus de Gabonais. On t'explique.",
       "bands": true,
       "lower_third": {
         "name": "Brice Clotaire Oligui Nguema",
@@ -64,5 +64,6 @@
     "Photos : Gabonactu / Communication présidentielle (08/12/2026) : https://gabonactu.com/blog/2026/12/08/oligui-nguema-echange-avec-la-bange-sur-son-implantation-au-gabon/ | site pétrolier (illustration) : https://gabonmediatime.com/gabon-menace-de-greve-dans-le-secteur-petrolier-dici-le-15-decembre/"
   ],
   "credits": "Photos : Gabonactu / Communication présidentielle (Brice Clotaire Oligui Nguema), Gabon Media Time (site pétrolier, illustration). Capture d'écran : Gabonactu.",
-  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #OliguiNguema #TotalEnergies #Pétrole #Emploi"
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #OliguiNguema #TotalEnergies #Pétrole #Emploi",
+  "cover_title_size": 108
 }

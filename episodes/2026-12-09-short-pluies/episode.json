@@ -3,7 +3,7 @@
   "date": "9 DÉC. 2026",
   "title": "Inondations : le gouvernement prévient, les effets d'El Niño pourraient durer jusqu'en mars 2027",
   "cover_style": "portrait",
-  "cover_title": "DES PLUIES\nJUSQU'EN\nMARS 2027 ?",
+  "cover_title": "LIBREVILLE\nSOUS L'EAU\nJUSQU'EN MARS ?",
   "cover_name": "Emmanuel Eyeghe Nze · Porte-parole",
   "cover_pill": "ACTU GABON",
   "cover_image_scene": 0,
@@ -16,9 +16,9 @@
       "image": "shots/portrait.jpg",
       "credit": "Photo : Gabonactu · 08/12/2026",
       "kicker": "ACTU GABON",
-      "headline": "DES PLUIES\nJUSQU'EN\nMARS 2027 ?",
-      "headline_size": 132,
-      "voice": "Des pluies fortes jusqu'en mars ? Le gouvernement prévient. On t'explique.",
+      "headline": "LIBREVILLE\nSOUS L'EAU\nJUSQU'EN MARS ?",
+      "headline_size": 118,
+      "voice": "Libreville sous l'eau jusqu'en mars ? Le gouvernement prévient. On t'explique.",
       "bands": true,
       "lower_third": {
         "name": "Emmanuel Eyeghe Nze",
@@ -39,7 +39,10 @@
       "kind": "brief",
       "image": "shots/inond_gr3.jpg",
       "credit": "Photo : Gabonreview · 08/12/2026",
-      "focus": [0.55, 0.6],
+      "focus": [
+        0.55,
+        0.6
+      ],
       "kicker": "CE QUE ÇA CHANGE",
       "headline": "LES BONS\nRÉFLEXES",
       "problem": "Ne traverse jamais l'eau, ni à pied ni en voiture",
@@ -60,5 +63,6 @@
     "Photos : Emmanuel Eyeghe Nze (Gabonactu, 08/12/2026) ; rue inondée : https://www.gabonreview.com/inondations-a-libreville-un-nourrisson-de-moins-de-deux-ans-meurt-noye-a-sibang/"
   ],
   "credits": "Photos : Gabonactu (Emmanuel Eyeghe Nze), Gabonreview (rue inondée). Capture d'écran : AGP.",
-  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Inondations #Akanda #ElNiño #Pluies"
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Inondations #Akanda #ElNiño #Pluies",
+  "cover_title_size": 108
 }

@@ -1,0 +1,150 @@
+{
+  "type": "info",
+  "date": "09 DÉC. 2026",
+  "title": "Sans-papiers : Edgard Moukoumbi annonce la tolérance zéro, Épicerie 241 : des produits au prix de gros au PK 11, gaz de Mounda : du gaz pour le courant de la SEEG, Oligui Nguema reçoit la fondation Rob Walton pour l'écotourisme, éléphants : une ouvrière d'Olam tuée à Mboukou : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabon Media Time · 09/12/2026",
+      "focus": [
+        0.78,
+        0.35
+      ],
+      "kicker": "1 · TA SÉCURITÉ",
+      "headline": "SANS-PAPIERS :\nTOLÉRANCE ZÉRO",
+      "problem": "Selon le ministre, 900 000 étrangers sont sans papiers",
+      "clear": "Frontières renforcées, recensement biométrique",
+      "lower_third": {
+        "name": "Edgard Moukoumbi",
+        "role": "Ministre de l'Intérieur",
+        "at": 3.0
+      },
+      "voice": "Première info, ta sécurité. Mardi, sur Gabon 24, le ministre de l'Intérieur, Edgard Moukoumbi, a donné un chiffre fort. Sur 1,2 million d'étrangers recensés, moins de 300 000 ont des papiers en règle ou un dossier en cours. Il annonce la tolérance zéro aux frontières, un recensement biométrique et un comité spécial au gouvernement.",
+      "cover": "SANS-PAPIERS : TOLÉRANCE ZÉRO"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Direct Infos Gabon · 09/12/2026",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "images": [
+        "shots/02b.jpg",
+        "shots/02c.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 09/12/2026",
+        "Photo : Gabonreview · 09/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "kicker": "2 · TON PORTE-MONNAIE",
+      "headline": "ÉPICERIE 241 :\nACHETER MOINS CHER",
+      "problem": "La vie chère pèse sur les familles",
+      "clear": "Des produits Sobraga au prix de gros, au PK 11",
+      "voice": "Deuxième info, ton porte-monnaie. Mardi, au PK 11, la Sobraga a ouvert la première Épicerie 241, avec le PNPE et la banque BCEG. Le but : vendre ses produits au prix de gros dans les quartiers, et donner du travail aux jeunes. Dix épiceries sont prévues dans le Grand Libreville, tenues par dix jeunes Gabonais.",
+      "cover": "VIE CHÈRE : L'ÉPICERIE 241"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Direct Infos Gabon · 09/12/2026",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "kicker": "3 · L'ÉLECTRICITÉ",
+      "headline": "GAZ DE MOUNDA :\nPOUR LE COURANT",
+      "problem": "La SEEG a besoin de gaz pour faire tourner ses centrales",
+      "clear": "Première production visée fin 2028, avec un gazoduc de 20 km",
+      "voice": "Troisième info, l'électricité. Lundi, le ministre du Pétrole, Clotaire Kondja, a signé un contrat avec Frazoil, filiale du groupe nigérian OilServ. Le but : chercher et produire du gaz sur le bloc Mounda, près de Ntoum. Ce gaz pourrait couvrir la moitié des besoins en gaz de la SEEG pour produire du courant. Première production visée fin 2028.",
+      "cover": "GAZ DE MOUNDA : POUR LE COURANT"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : AGP · 08/12/2026",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "kicker": "4 · LE TOURISME",
+      "headline": "PARCS NATIONAUX :\nDES EMPLOIS ?",
+      "problem": "Huit parcs nationaux à ouvrir davantage aux touristes",
+      "clear": "Guides, artisans et villages voisins doivent en profiter",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Quatrième info, le tourisme. Mardi, le président Brice Clotaire Oligui Nguema a reçu la fondation américaine de Rob Walton, avec le groupe sud-africain And Beyond, spécialiste des séjours safari. Le sujet : l'écotourisme dans huit parcs nationaux. L'objectif annoncé : créer des emplois pour les guides, les artisans, les petites entreprises et les villages autour des parcs.",
+      "cover": "PARCS NATIONAUX : DES EMPLOIS ?"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabon Media Time · 09/12/2026",
+      "focus": [
+        0.45,
+        0.55
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1549366021-9f761d450615?w=2400&q=85"
+      ],
+      "image_credits": [
+        ""
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "kicker": "5 · LA NATURE",
+      "headline": "ÉLÉPHANTS : UNE\nOUVRIÈRE TUÉE",
+      "problem": "Les éléphants entrent souvent dans les plantations",
+      "clear": "Le débat est relancé sur la sécurité des travailleurs",
+      "voice": "Cinquième info, la nature. Mardi, dans une plantation d'Olam à Mboukou, dans la Ngounié, une cheffe d'équipe a été tuée par un éléphant. Ce drame relance le débat sur le conflit entre l'homme et la faune. Les éléphants entrent souvent dans les plantations et les champs. Comment mieux protéger les travailleurs et les villages ?",
+      "cover": "ÉLÉPHANTS : UNE OUVRIÈRE TUÉE"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Immigration : Edgard Moukoumbi, ministre de l'Intérieur, invité de « 26 en plus » sur Gabon 24 (08/12/2026) : environ 900 000 étrangers en situation irrégulière selon le ministre, sur 1,2 million recensés ; tolérance zéro aux 26 postes-frontières, enrôlement biométrique, comité interministériel : https://gabonmediatime.com/gabon-edgar-moukoumbi-annonce-la-tolerance-zero-face-aux-900-000-sans-papiers/ | https://www.gabonreview.com/securite-immigration-inondations-edgard-moukoumbi-devoile-ses-chantiers-pour-2027/ | https://directinfosgabon.com/immigration-900-000-etrangers-seraient-en-situation-irreguliere-au-gabon/",
+    "Vie chère : la Sobraga, le PNPE et la BCEG inaugurent la première Épicerie 241 au PK 11 (08/12/2026), dix épiceries prévues dans le Grand Libreville, produits vendus au prix de gros : https://www.gabonreview.com/entreprenariat-au-pk-11-la-sobraga-inaugure-le-premier-etablissement-estampille-epicerie-241/ | https://directinfosgabon.com/vie-chere-et-chomage-sobraga-la-bceg-et-le-pnpe-inaugurent-la-1-ere-epicerie-de-proximite/",
+    "Gaz : contrat d'exploration et de partage de production du bloc Mounda (G4-274) signé le 07/12/2026 par le ministre Clotaire Kondja et Frazoil Gabon (groupe OilServ) ; jusqu'à 50 % des besoins en gaz de la SEEG, première production visée fin 2028, gazoduc d'environ 20 km : https://gabonactu.com/blog/2026/12/09/gaz-naturel-le-gabon-confie-lexploration-du-bloc-mounda-a-frazoil/ | https://directinfosgabon.com/gaz-9-milliards-de-fcfa-pour-relancer-le-bloc-mounda-pres-de-ntoum/",
+    "Écotourisme : Brice Clotaire Oligui Nguema reçoit la Rob Walton Foundation et le groupe &Beyond (08/12/2026, communiqué de la présidence), huit parcs nationaux, emplois pour les guides, artisans, PME et communautés riveraines : https://agpgabon.ga/gabon-ecotourisme-brice-clotaire-oligui-nguema-echange-avec-la-rob-walton-foundation-sur-la-valorisation-des-parcs-nationaux/ | https://gabonmediatime.com/ecotourisme-oligui-nguema-veut-faire-de-la-biodiversite-un-levier-de-creation-demplois/ | https://www.gabonreview.com/ecotourisme-huit-parcs-nationaux-au-coeur-des-ambitions-de-la-rob-walton-foundation/",
+    "Conflit homme-faune : une cheffe d'équipe d'Olam tuée par un éléphant à Mboukou, Ngounié (08/12/2026) : https://agpgabon.ga/gabon-faits-divers-une-ouvriere-agricole-tuee-par-un-elephant-sur-le-site-dolam-de-mboukou/ | https://gabonmediatime.com/conflit-homme-faune-tragique-accident-dans-les-concessions-dolam-palm-gabon/ | https://gabonactu.com/blog/2026/12/09/mboukou-une-attaque-delephant-coute-la-vie-a-une-travailleuse-dolam/"
+  ],
+  "credits": "Photos : Gabon Media Time (Edgard Moukoumbi ; éléphant dans une plantation d'Olam Palm Gabon), Gabonreview (intérieur de l'Épicerie 241), Direct Infos Gabon (façade de l'Épicerie 241 ; signature du contrat du bloc Mounda), AGP (audience de la Rob Walton Foundation, Communication présidentielle) ; Unsplash (David Levêque, Libreville ; Geranimo, éléphant en forêt)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Immigration #VieChere #Sobraga #Gaz #SEEG #Ecotourisme #ParcsNationaux #ConflitHommeFaune"
+}

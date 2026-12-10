@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "10 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Edgard Moukoumbi : 900 000 étrangers sans papiers, un comité va décider qui reste",
+  "cover_title": "900 000\nSANS-PAPIERS\nQUI RESTERA ?",
+  "cover_name": "Edgard Moukoumbi · Min. de l'Intérieur",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 09/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "900 000\nSANS-PAPIERS\nQUI RESTERA ?",
+      "headline_size": 130,
+      "voice": "Neuf cent mille étrangers sans papiers au Gabon, selon le ministre de l'Intérieur. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Edgard Moukoumbi",
+        "role": "Ministre de l'Intérieur",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 09/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A ANNONCÉ",
+      "headline": "300 000\nEN RÈGLE",
+      "voice": "Sur le plateau de Gabon vingt-quatre, Edgard Moukoumbi a donné ses chiffres. Sur un million deux cent mille étrangers, pas plus de trois cent mille sont en règle. Il annonce un comité, conduit par le vice-président du gouvernement, pour décider qui va rester."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gr2.jpg",
+      "credit": "Photo : Gabonreview · 09/12/2026",
+      "focus": [
+        0.27,
+        0.35
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "UN TRI\nÀ VENIR",
+      "problem": "Selon le ministre, 900 000 étrangers sans papiers",
+      "clear": "Un comité va décider qui peut rester au Gabon",
+      "voice": "Le ministre promet la tolérance zéro. Le dernier recensement compte trois millions et demi d'habitants, dont plus d'un tiers d'étrangers. Et un acteur de la société civile demande de suspendre les régularisations, le temps d'un audit."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Edgard Moukoumbi sur Gabon 24 (09/12/2026) : environ 900 000 étrangers en situation irrégulière sur 1,2 million, pas plus de 300 000 régularisés ; comité sectoriel sous la conduite du vice-président du gouvernement Hermann Immongault ; RGPL : 3,5 millions d'habitants dont 34,1 % d'étrangers ; Geoffroy Foumboula Libeka demande la suspension des régularisations au CEDOC le temps d'un audit : https://agpgabon.ga/gabon-immigration-un-comite-sectoriel-annonce-pour-examiner-la-situation-de-900-000-etrangers-en-situation-irreguliere/",
+    "« Tolérance zéro » face aux 900 000 sans-papiers : https://gabonmediatime.com/gabon-edgar-moukoumbi-annonce-la-tolerance-zero-face-aux-900-000-sans-papiers/ | https://www.gabonreview.com/immigration-clandestine-edgard-moukoumbi-face-au-defi-des-900-000-etrangers-en-situation-irreguliere/ | https://directinfosgabon.com/immigration-900-000-etrangers-seraient-en-situation-irreguliere-au-gabon/"
+  ],
+  "credits": "Photos : Gabonreview (Edgard Moukoumbi sur le plateau de Gabon 24, 09/12/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Immigration #SansPapiers #Moukoumbi #Sécurité",
+  "cover_title_size": 112
+}

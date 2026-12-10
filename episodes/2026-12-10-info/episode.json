@@ -1,0 +1,111 @@
+{
+  "type": "info",
+  "date": "10 DÉC. 2026",
+  "title": "Eau potable : les députés valident plus de 235 milliards d'emprunts, Oligui Nguema demande plus d'emplois à TotalEnergies, des médicaments livrés par drone ?, une conférence pour sauver les entreprises de la faillite, une forêt communautaire par village : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabon Media Time · 10/12/2026",
+      "focus": [0.5, 0.5],
+      "images": ["https://images.unsplash.com/photo-1543335547-334c05de28c2?w=2400&q=85"],
+      "image_credits": [""],
+      "image_focus": [[0.5, 0.5]],
+      "kicker": "1 · L'EAU POTABLE",
+      "headline": "EAU POTABLE :\nLES PRÊTS VOTÉS",
+      "problem": "Produire plus d'eau potable et mieux la distribuer",
+      "clear": "Plus de 235 milliards de FCFA d'emprunts, à rembourser",
+      "voice": "Première info, l'eau potable. Mercredi, les députés ont validé quatre emprunts, pour plus de 235 milliards de francs CFA. Trois prêts, de la Deutsche Bank et de la Banque mondiale, servent à produire plus d'eau potable et à mieux la distribuer. Le quatrième, de l'AFD, ira au chemin de fer Transgabonais. Attention : ce sont des dettes à rembourser.",
+      "cover": "EAU : 235 MILLIARDS D'EMPRUNTS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02c.jpg",
+      "credit": "Photo : L'Union · 09/12/2026",
+      "focus": [0.5, 0.4],
+      "images": ["shots/02b.jpg"],
+      "image_credits": ["Photo : Gabonreview · 09/12/2026"],
+      "image_focus": [[0.5, 0.4]],
+      "kicker": "2 · L'EMPLOI",
+      "headline": "TOTALENERGIES :\nPLUS D'EMPLOIS ?",
+      "problem": "Le pétrole doit profiter davantage aux Gabonais",
+      "clear": "Le président demande plus d'emplois et de formations",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Deuxième info, l'emploi. Mardi, le président Brice Clotaire Oligui Nguema a reçu une délégation de TotalEnergies, conduite par son directeur Afrique, Mike Sangster. Le président veut des investissements plus concrets : plus de production, plus de recettes pour l'État, et surtout plus d'emplois et de formations pour les Gabonais. L'État possède un quart de TotalEnergies Gabon.",
+      "cover": "TOTAL : PLUS D'EMPLOIS ?"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1532989029401-439615f3d4b4?w=2400&q=85",
+      "focus": [0.5, 0.45],
+      "images": ["shots/03.jpg"],
+      "image_credits": ["Photo : Gabonactu · 10/12/2026"],
+      "image_focus": [[0.5, 0.4]],
+      "kicker": "3 · TA SANTÉ",
+      "headline": "DES MÉDICAMENTS\nPAR DRONE ?",
+      "problem": "Certains centres de santé sont très difficiles d'accès",
+      "clear": "Des drones pour livrer les soins, mais rien n'est signé",
+      "voice": "Troisième info, ta santé. À Libreville, l'entreprise américaine Zipline a présenté ses drones au gouvernement. L'idée : livrer des médicaments et des produits de santé dans les zones difficiles d'accès. L'Agence nationale de l'aviation civile pilote le dossier avec plusieurs ministères. Attention : aucun accord n'est signé pour l'instant. On vérifie d'abord si c'est faisable.",
+      "cover": "MÉDICAMENTS PAR DRONE ?"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabon Media Time · 10/12/2026",
+      "focus": [0.5, 0.5],
+      "kicker": "4 · LES ENTREPRISES",
+      "headline": "ENTREPRISES :\nÉVITER LA FAILLITE",
+      "problem": "Quand une entreprise ferme, des salariés perdent leur emploi",
+      "clear": "Repérer tôt les difficultés pour sauver ce qui peut l'être",
+      "voice": "Quatrième info, les entreprises. Ce jeudi et ce vendredi, Libreville accueille une conférence Afrique-Europe, à l'Université internationale Berthe et Jean. Juristes, juges, économistes et chefs d'entreprise cherchent comment repérer tôt une entreprise en difficulté, pour la sauver avant qu'elle ferme. Le but : protéger les salariés, les fournisseurs et tous ceux à qui elle doit de l'argent.",
+      "cover": "ENTREPRISES : ÉVITER LA FAILLITE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabon Media Time · 10/12/2026",
+      "focus": [0.5, 0.45],
+      "images": ["https://images.unsplash.com/photo-1662534068962-6b3fa9aed99d?w=2400&q=85"],
+      "image_credits": [""],
+      "image_focus": [[0.5, 0.5]],
+      "kicker": "5 · TON VILLAGE",
+      "headline": "UNE FORÊT\nPAR VILLAGE ?",
+      "problem": "Freiner l'exode rural et créer des activités au village",
+      "clear": "Objectif : une forêt communautaire dans chaque village",
+      "voice": "Cinquième info, ton village. Le ministre des Eaux et Forêts, Maurice Ntossui Allogo, vise à terme une forêt communautaire dans chacun des quelque 2 500 villages du pays. Une forêt gérée par le village, pour créer des activités et freiner l'exode rural. Aujourd'hui, seules quelques-unes fonctionnent. Et le programme CAFI, qui finance ce travail, s'arrête le 2 mars 2027.",
+      "cover": "UNE FORÊT PAR VILLAGE ?"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Emprunts : l'Assemblée nationale valide le 09/12/2026 quatre emprunts d'environ 359,3 millions d'euros (plus de 235 milliards de FCFA) : Deutsche Bank (eau potable, phase 1, usines de Ntoum), BIRD/Banque mondiale (eau, assainissement, électricité), AFD (Transgabonais) : https://gabonmediatime.com/gabon-lassemblee-nationale-valide-quatre-emprunts-de-plus-de-235-milliards-de-fcfa/ | https://www.tvplusafrique.com/a/EYUiFjJo",
+    "TotalEnergies : Brice Clotaire Oligui Nguema reçoit une délégation conduite par Mike Sangster (08/12/2026) et demande plus d'investissements, d'emplois et de formations ; l'État détient 25 % de TotalEnergies EP Gabon : https://www.gabonreview.com/totalenergies-oligui-nguema-attend-des-investissements-plus-structurants-pour-leconomie-gabonaise/ | https://www.union.sonapresse.com/fr/face-totalenergies-oligui-nguema-lie-les-investissements-lemploi-local | https://gabonactu.com/blog/2026/12/08/oligui-nguema-demande-a-totalenergies-davantage-dinvestissements-et-demplois-au-gabon/",
+    "Drones : le Gabon examine un partenariat avec Zipline pour livrer des produits de santé par drone, ANAC point focal, aucun accord conclu : https://gabonactu.com/blog/2026/12/10/le-gabon-examine-un-partenariat-avec-zipline-pour-la-livraison-de-produits-de-sante-par-drones/ | https://gabonmediatime.com/innovation-le-gabon-envisage-la-livraison-de-medicaments-par-drone/ | https://www.gabonreview.com/sante-bientot-des-medicaments-livres-par-drones-au-gabon/",
+    "Insolvabilité : conférence internationale Afrique-Europe les 10 et 11/12/2026 à l'Université internationale de Libreville Berthe et Jean : https://gabonmediatime.com/ciae-les-mecanismes-et-la-comprehension-de-linsolvabilite-presentes-les-10-et-11-decembre-a-berthe-et-jean/ | https://info241.com/gabon-libreville-accueille-une-conference-afrique-europe-pour-sauver-les-entreprises,3091 | https://www.gabonreview.com/insolvabilite-libreville-veut-rapprocher-les-pratiques-africaines-et-europeennes/",
+    "Forêts communautaires : comité de pilotage CAFI 3 présidé par Maurice Ntossui Allogo (07/12/2026), objectif d'une forêt communautaire pour chacun des quelque 2 500 villages, clôture de CAFI 3 le 02/03/2027 : https://gabonmediatime.com/gabon-maurice-ntossui-allogo-ambitionne-de-creer-2-500-forets-communautaires/ | https://www.gabonreview.com/forets-cafi-veut-consolider-ses-acquis-avant-lecheance-de-2027/"
+  ],
+  "credits": "Photos : Gabon Media Time (vote à l'Assemblée nationale ; Université internationale de Libreville Berthe et Jean ; comité de pilotage CAFI 3), L'Union et Gabonreview (audience de TotalEnergies chez le président), Gabonactu (délégation Zipline) ; Unsplash (David Levêque, Libreville ; Jeff Ackley, bidons d'eau ; Clay Banks, drone ; INFRAME Studio's, forêt)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #EauPotable #TotalEnergies #Emploi #Drones #Sante #Entreprises #Forets"
+}

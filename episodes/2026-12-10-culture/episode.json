@@ -1,0 +1,61 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "10 DÉC. 2026",
+  "title": "Du rap au doctorat 🎤🎓 Le rappeur gabonais Dany Maggeintha soutient sa thèse sur le droit d'auteur musical : mention très honorable !",
+  "cover_title": "DU RAP AU\nDOCTORAT",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1585347110520-7a8a5c77af09?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "DU RAP\nAU\nDOCTORAT",
+      "voice": "Un rappeur gabonais vient de devenir docteur. Oui, docteur ! On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabon Media Time · 09/12/2026",
+      "kicker": "LUNDI 7 DÉC.",
+      "headline": "DANY\nMAGGEINTHA",
+      "voice": "Lui, c'est Dany Mounguengui, alias Dany Maggeintha, rappeur gabonais. Lundi 7 décembre, à l'Université franco-gabonaise Saint-Exupéry, il a soutenu sa thèse de doctorat. Mention très honorable !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "source": "Gabonactu · 08/12/2026",
+      "kicker": "SA THÈSE",
+      "headline": "LE DROIT\nD'AUTEUR",
+      "voice": "Son sujet : le droit d'auteur musical et la professionnalisation des artistes au Gabon. Il compare les modèles français, américain et gabonais. Et le jury l'a félicité à l'unanimité."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1636231945376-3d40fdcbc462?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "À RETENIR",
+      "problem": "7 déc. : thèse sur le droit d'auteur musical",
+      "clear": "Mention très honorable, félicitations du jury",
+      "voice": "Retiens bien : un artiste qui devient docteur, sur un sujet au cœur du métier de musicien. Mention très honorable. Une vraie fierté pour la culture gabonaise !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1577648884063-1d3d1477b8a7?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Fier de lui ? Dis-le en commentaire !",
+      "voice": "Et toi, tu es fier de lui ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo (portrait) et infos : Gabon Media Time, « Gabon : l'artiste Dany «Maggeintha» décroche son doctorat en sciences politiques », 09/12/2026 : https://gabonmediatime.com/gabon-lartiste-dany-maggeintha-decroche-son-doctorat-en-sciences-politiques/",
+    "Photo (soutenance) et infos : Gabonactu, « Université et musique : Dany Maggeintha (…) décroche un doctorat en droit d'auteur musical », 08/12/2026 : https://gabonactu.com/blog/2026/12/08/universite-et-musique-dany-maggeintha-du-groupe-hayoe-decroche-un-doctorat-en-droit-dauteur-musical/"
+  ],
+  "credits": "Photos des articles : Gabon Media Time et Gabonactu (Dany Maggeintha). Photos d'illustration : Unsplash (Jon Tyson, Dragos Blaga, A J.).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #RapGabonais #DroitDAuteur #Doctorat #pourtoi",
+  "cover_shot_scene": 1
+}

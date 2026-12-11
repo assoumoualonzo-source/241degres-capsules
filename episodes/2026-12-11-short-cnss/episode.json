@@ -1,0 +1,69 @@
+{
+  "type": "short",
+  "date": "11 DÉC. 2026",
+  "title": "Sécurité sociale : la CNSS d'Olivier Rebienot Pellegrin lance un régime pour les travailleurs indépendants",
+  "cover_style": "portrait",
+  "cover_title": "COMMERÇANTS,\nENFIN UNE\nRETRAITE ?",
+  "cover_name": "Olivier Rebienot Pellegrin · DG CNSS",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 23/01/2024",
+      "kicker": "ACTU GABON",
+      "headline": "COMMERÇANTS,\nENFIN UNE\nRETRAITE ?",
+      "headline_size": 130,
+      "voice": "Commerçant, taximan, artisan : la C N S S veut enfin te protéger. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Olivier Rebienot Pellegrin",
+        "role": "Directeur général de la CNSS",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 10/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL ANNONCE",
+      "headline": "UN RÉGIME\nPOUR TOI",
+      "voice": "Jeudi, à Libreville, la C N S S a lancé un régime pour les travailleurs indépendants. Son directeur général, Olivier Rebienot Pellegrin, l'a dit : aucun travailleur n'est trop petit pour être protégé. Ses agents iront te voir dans les marchés."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/dig1_clean.jpg",
+      "credit": "Photo : Direct Infos Gabon · 11/12/2026",
+      "focus": [0.5, 0.62],
+      "images": ["shots/ga1.jpg"],
+      "image_credits": ["Photo : Gabonactu · 10/12/2026"],
+      "image_focus": [[0.78, 0.78]],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TA RETRAITE\nEN JEU",
+      "problem": "Les indépendants étaient peu couverts par la CNSS",
+      "clear": "Retraite, maternité, accidents : adhésion obligatoire",
+      "voice": "Qui est concerné ? Commerçants, artisans, transporteurs, agriculteurs, pêcheurs, artistes. L'inscription est obligatoire. Tu cotises selon tes revenus, et tu gagnes des droits : retraite, maternité, accidents du travail. Environ deux cent deux mille personnes sont visées."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Lancement du Régime des travailleurs mobiles et indépendants (RTMI) par la CNSS le 10/12/2026 : affiliation obligatoire au Gabon, cotisations selon les revenus, vieillesse, maternité, accidents du travail ; déclarations du DG Olivier Rebienot Pellegrin (Gabonactu, 10/12/2026) : https://gabonactu.com/blog/2026/12/10/cnss-les-travailleurs-independants-ont-desormais-leur-regime/",
+    "Population cible d'environ 202 000 personnes, catégories concernées, équipes CNSS dans les marchés et gares routières (Direct Infos Gabon, 11/12/2026) : https://directinfosgabon.com/lancement-officiel-du-rtmi-la-cnss-vise-202-000-nouveaux-assures/",
+    "Photo d'archive du DG : https://gabonmediatime.com/gabon-olivier-rebienot-pellegrin-nouveau-dg-de-la-cnss/"
+  ],
+  "credits": "Photos : Gabon Media Time (Olivier Rebienot Pellegrin, archive du 23/01/2024), Direct Infos Gabon (cérémonie de lancement du RTMI, 11/12/2026), Gabonactu (cérémonie, 10/12/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CNSS #RTMI #Retraite #SécuritéSociale #Informel",
+  "cover_title_size": 112
+}

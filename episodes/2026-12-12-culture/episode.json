@@ -1,0 +1,71 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "12 DÉC. 2026",
+  "title": "25 ans de rap 🎤🇬🇦 Kôba Building fête sa carrière avec un concert anniversaire le samedi 19 décembre au stade de Nzeng-Ayong !",
+  "cover_title": "KÔBA BUILDING\n25 ANS DE RAP",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "KÔBA\nFÊTE\n25 ANS",
+      "voice": "Une légende du rap gabonais fête ses 25 ans de carrière. On t'explique !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "image": "shots/01.jpg",
+      "focus": [
+        0.55,
+        0.35
+      ],
+      "source": "Gabonreview · 08/09/2026",
+      "kicker": "RAP GABONAIS",
+      "headline": "KÔBA\nBUILDING",
+      "voice": "Lui, c'est Kôba Building, figure du hip-hop gabonais. En 25 ans de carrière : quatre albums, cinq mixtapes et plusieurs succès. Il est rentré au Gabon en octobre 2025, après onze ans d'exil."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "image": "shots/02.jpg",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "source": "Gabonreview · 08/09/2026",
+      "kicker": "SAMEDI 19 DÉC.",
+      "headline": "STADE DE\nNZENG-AYONG",
+      "voice": "Samedi 19 décembre, il fête ça en grand avec un concert anniversaire au stade de Nzeng-Ayong, à Libreville. Son mot d'ordre : la renaissance. Il t'invite à en être témoin."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1577648884063-1d3d1477b8a7?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "25 ans de carrière d'une figure du rap gabonais",
+      "clear": "Samedi 19 déc., stade de Nzeng-Ayong, Libreville",
+      "voice": "Note bien : samedi 19 décembre, au stade de Nzeng-Ayong, à Libreville. Pour l'heure et le prix des billets, garde un œil sur ses réseaux !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1682343712426-c2280d1d8713?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photos (scène, affiche) et infos : Gabonreview, « Kôba Building : 25 ans de carrière célébrés le 19 décembre à Nzeng-Ayong », 08/09/2026, lu le 12/12/2026 : https://www.gabonreview.com/koba-building-25-ans-de-carriere-celebres-le-19-decembre-a-nzeng-ayong/",
+    "Infos (retour au Gabon, exil) : Gabon Media Time, « Libreville : Kôba Building fête 25 ans de carrière le 19 décembre au stade de Nzeng-Ayong ! », 09/09/2026, lu le 12/12/2026 : https://gabonmediatime.com/libreville-koba-building-fete-25-ans-de-carriere-le-19-decembre-au-stade-de-nzeng-ayong/"
+  ],
+  "credits": "Photos de l'article : Gabonreview (Kôba Building sur scène, affiche du concert). Photos d'illustration : Unsplash (eldhose kuriyan, A J., Marcel Strauß).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #KobaBuilding #RapGabonais #HipHop241 #pourtoi",
+  "cover_shot_scene": 1
+}

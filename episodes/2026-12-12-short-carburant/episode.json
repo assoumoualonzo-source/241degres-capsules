@@ -1,0 +1,65 @@
+{
+  "type": "short",
+  "date": "12 DÉC. 2026",
+  "title": "Carburant : Emmanuel Eyeghe Nze confirme l'essence à 795 FCFA et le gasoil à 775 FCFA dès le 1er janvier 2027",
+  "cover_style": "portrait",
+  "cover_title": "ESSENCE À\n795 FRANCS\nDÈS JANVIER !",
+  "cover_name": "Emmanuel Eyeghe Nze · Porte-parole",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 11/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "ESSENCE À\n795 FRANCS\nDÈS JANVIER !",
+      "headline_size": 130,
+      "voice": "Dès janvier, le plein va te coûter plus cher. Le gouvernement l'a confirmé. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Emmanuel Eyeghe Nze",
+        "role": "Porte-parole du gouvernement",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "L'Union · 11/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A ANNONCÉ",
+      "headline": "+200 FRANCS\nLE LITRE",
+      "voice": "Le porte-parole du gouvernement, Emmanuel Eyeghe Nze, l'a confirmé. Au 1er janvier 2027, le litre d'essence passe de 595 à 795 francs. Le gasoil passe de 575 à 775 francs. La bouteille de gaz, elle, reste à 4950 francs."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/station.jpg",
+      "credit": "Photo : Gabonactu · 10/12/2026",
+      "focus": [0.5, 0.4],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TON PLEIN\nPLUS CHER",
+      "problem": "Le litre d'essence et de gasoil prend 200 francs",
+      "clear": "Gaz inchangé, plus de bus SNT, prix contrôlés",
+      "voice": "Pourquoi ? L'État paie aujourd'hui environ 38 milliards de francs par mois pour garder les prix bas. Il continuera d'aider, mais moins. En échange, il promet plus de bus de la S N T et des contrôles des prix. Le prix du transport pourrait suivre."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Entretien d'Emmanuel Eyeghe Nze, porte-parole du gouvernement : essence de 595 à 795 FCFA, gasoil de 575 à 775 FCFA au 1er janvier 2027, gaz domestique inchangé à 4 950 FCFA, subvention passée d'environ 7 à 38 milliards de FCFA par mois (L'Union, 11/12/2026) : https://www.union.sonapresse.com/fr/emmanuel-eyeghe-nze-le-litre-dessence-passera-795-f-cfa-et-celui-du-gasoil-775-francs-cfa-des-le-1r",
+    "« Point du porte-parole du gouvernement » : nouveaux prix, subvention de 38 milliards par mois, mesures d'accompagnement (transport SNT, contrôle des prix par les brigades mixtes, stabilité des tarifs de l'électricité) (Gabonreview, 11/12/2026) : https://www.gabonreview.com/gabon-le-litre-dessence-a-795-fcfa-et-le-gasoil-a-775-fcfa-des-janvier-2027/",
+    "Annonce de la hausse (Gabonactu, 10/12/2026) : https://gabonactu.com/blog/2026/12/10/carburant-les-prix-du-carburant-augmenteront-de-35-a-la-pompe-des-le-1er-janvier-2027/"
+  ],
+  "credits": "Photos : Gabonreview (Emmanuel Eyeghe Nze, 11/12/2026), Gabonactu (station-service, photo d'archive, article du 10/12/2026). Capture d'écran : L'Union.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #PrixDuCarburant #Essence #Gasoil #PouvoirDAchat"
+}

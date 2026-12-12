@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "12 DÉC. 2026",
+  "title": "Routes à l'arrêt : Oligui Nguema demande à Ecobank de financer la relance des chantiers d'EBOMAF (402 km)",
+  "cover_style": "portrait",
+  "cover_title": "CHANTIERS\nÀ L'ARRÊT :\nIL S'EN MÊLE",
+  "cover_name": "Brice Clotaire Oligui Nguema · Président",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : L'Union · 01/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "CHANTIERS\nÀ L'ARRÊT :\nIL S'EN MÊLE",
+      "headline_size": 130,
+      "voice": "Des routes en chantier sont à l'arrêt. Le président appelle une banque à l'aide. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 11/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL DEMANDE",
+      "headline": "UNE BANQUE\nEN RENFORT",
+      "voice": "Vendredi, Brice Clotaire Oligui Nguema a réuni le patron d'Ébomaf, l'entreprise qui construit ces routes, et le directeur d'Écobank Gabon. Plusieurs chantiers sont arrêtés. Le président a demandé à la banque d'étudier un financement, pour que les travaux reprennent et finissent dans les délais."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/reunion_c.jpg",
+      "credit": "Photo : AGP · 11/12/2026",
+      "focus": [0.6, 0.42],
+      "images": ["shots/ebomaf_mars.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 26/03/2026"],
+      "image_focus": [[0.41, 0.42]],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "402 KM\nEN JEU",
+      "problem": "Plusieurs chantiers routiers d'EBOMAF sont à l'arrêt",
+      "clear": "Plan de relance : 402 km sur quatre tronçons",
+      "voice": "Quatre routes sont concernées, 402 kilomètres au total : Lébamba-Mbigou, Mbigou-Malinga-Molo, Yombi-Mandji-Carrefour Rabi, et Carrefour Rabi-Omboué. Pour les habitants de ces villes, c'est la promesse de routes enfin livrées. Reste à savoir quand."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Communiqué de la présidence relayé par l'AGP : réunion du 11/12/2026 sur le financement et la relance des chantiers routiers d'EBOMAF, instruction à Ecobank Gabon d'examiner un accompagnement financier, plan de relance de 402 km sur quatre tronçons (AGP, 11/12/2026) : https://agpgabon.ga/gabon-infrastructures-routieres-oligui-nguema-sollicite-ecobank-pour-relancer-les-chantiers-debomaf/",
+    "Oligui Nguema sollicite Ecobank pour relancer quatre routes gabonaises (Afreeque, 11/12/2026) : https://afreeque.com/fr/news/oligui-nguema-sollicite-ecobank-pour-relancer-quatre-routes-gabonaises",
+    "Photo du président : https://www.union.sonapresse.com/fr/dubai-brice-clotaire-oligui-nguema-distingue-par-laebs-2026 ; photo d'archive de la rencontre avec EBOMAF : https://gabonmediatime.com/gabon-oligui-nguema-met-la-pression-sur-les-chantiers-routiers-strategiques/"
+  ],
+  "credits": "Photos : L'Union (Brice Clotaire Oligui Nguema, 01/12/2026), AGP / Communication présidentielle (réunion du 11/12/2026), Gabon Media Time (rencontre avec EBOMAF, archive du 26/03/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #OliguiNguema #Routes #Infrastructures #Omboué #Ebomaf"
+}

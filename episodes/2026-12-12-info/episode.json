@@ -1,0 +1,114 @@
+{
+  "type": "info",
+  "date": "12 DÉC. 2026",
+  "title": "Essence à 795 FCFA dès janvier, épidémie de rougeole dans le Grand Libreville, pas de courant ce dimanche à Libreville et Akanda, Oligui Nguema sollicite Ecobank pour les routes à l'arrêt, le chantier des Parasoliers repart à Akanda : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabonactu · 10/12/2026",
+      "focus": [0.45, 0.45],
+      "images": ["shots/01c.jpg"],
+      "image_credits": ["Photo : Gabonreview · 11/12/2026"],
+      "image_focus": [[0.5, 0.4]],
+      "kicker": "1 · TON PORTE-MONNAIE",
+      "headline": "ESSENCE À 795 F\nDÈS JANVIER",
+      "problem": "Le plein va coûter plus cher dès le 1er janvier 2027",
+      "clear": "Gasoil à 775 F. La bouteille de gaz ne change pas",
+      "voice": "Première info, ton porte-monnaie. Dès le 1er janvier 2027, le litre d'essence passera de 595 à 795 francs CFA. Le gasoil passera de 575 à 775 francs. La bouteille de gaz, elle, garde son prix. Le gouvernement explique que l'État paie trop cher pour garder les prix bas. Il promet de contrôler les prix.",
+      "cover": "ESSENCE À 795 FCFA EN JANVIER"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1691935443689-6f1133a29ce5?w=2400&q=85",
+      "focus": [0.5, 0.45],
+      "images": ["https://images.unsplash.com/photo-1651493773334-5d10f8bcf89e?w=2400&q=85"],
+      "image_credits": [""],
+      "image_focus": [[0.5, 0.45]],
+      "kicker": "2 · TA SANTÉ",
+      "headline": "ROUGEOLE :\nÉPIDÉMIE DÉCLARÉE",
+      "problem": "Maladie très contagieuse : trois décès depuis février",
+      "clear": "Fais vacciner tes enfants de moins de cinq ans",
+      "voice": "Deuxième info, ta santé. Le ministère de la Santé a déclaré une épidémie de rougeole dans le Grand Libreville. Trois personnes en sont déjà mortes depuis février. Les enfants de moins de cinq ans pas vaccinés sont les plus touchés. Une campagne de vaccination arrive. Fièvre, boutons, toux ? Va vite au centre de santé.",
+      "cover": "ROUGEOLE : FAIS VACCINER"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabon Media Time · 12/12/2026",
+      "focus": [0.6, 0.5],
+      "images": ["https://images.unsplash.com/photo-1628331139869-c07224c1efb4?w=2400&q=85"],
+      "image_credits": [""],
+      "image_focus": [[0.5, 0.45]],
+      "kicker": "3 · L'ÉLECTRICITÉ",
+      "headline": "DIMANCHE :\nPAS DE COURANT",
+      "problem": "Réparation urgente du poste électrique de Bisségué",
+      "clear": "Coupure de 7 h à 16 h à Libreville et à Akanda",
+      "voice": "Troisième info, l'électricité. Ce dimanche 13 décembre, de 7 heures à 16 heures, pas de courant dans plusieurs quartiers de Libreville et d'Akanda. La SEEG doit réparer en urgence le poste électrique de Bisségué, abîmé dans la nuit de mercredi à jeudi. Le courant reviendra petit à petit. Pense à charger ton téléphone.",
+      "cover": "PAS DE COURANT CE DIMANCHE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : AGP Gabon · 11/12/2026",
+      "focus": [0.55, 0.42],
+      "images": ["shots/04b.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 12/12/2026"],
+      "image_focus": [[0.5, 0.4]],
+      "kicker": "4 · LES ROUTES",
+      "headline": "ROUTES BLOQUÉES :\nAPPEL À ECOBANK",
+      "problem": "Quatre chantiers de routes sont à l'arrêt à l'intérieur",
+      "clear": "Ecobank doit étudier un prêt à EBOMAF pour finir",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Quatrième info, les routes. Vendredi, le président Brice Clotaire Oligui Nguema a réuni l'entreprise Ébomaf et la banque Ecobank. Quatre chantiers de routes sont à l'arrêt, comme Lébamba-Mbigou ou Carrefour Rabi-Omboué. Le président demande à Ecobank d'étudier un financement pour relancer les travaux. Pour les habitants, une route finie, c'est voyager plus vite.",
+      "cover": "ROUTES : ECOBANK SOLLICITÉE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabon Media Time · 11/12/2026",
+      "focus": [0.5, 0.55],
+      "images": ["shots/05b.jpg"],
+      "image_credits": ["Photo : Gabonreview · 11/12/2026"],
+      "image_focus": [[0.55, 0.55]],
+      "kicker": "5 · TON LOGEMENT",
+      "headline": "PARASOLIERS :\nLE CHANTIER REPART",
+      "problem": "Le Grand Libreville manque de logements",
+      "clear": "96 logements de 3 chambres attendus. Prix pas encore connus",
+      "voice": "Cinquième info, ton logement. À Akanda, près du carrefour de la Paix à Angondjé, le chantier des Parasoliers repart après douze ans d'arrêt. Le ministre du Logement, Mays Mouissi, a visité le site jeudi. Première étape : 96 logements de trois chambres, dans un peu plus d'un an. Les prix ne sont pas encore connus.",
+      "cover": "AKANDA : 96 LOGEMENTS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Carburant : essence de 595 à 795 FCFA et gasoil de 575 à 775 FCFA au 1er janvier 2027, gaz domestique inchangé à 4 950 FCFA, subvention d'environ 38 milliards de FCFA par mois (Emmanuel Eyeghe Nze, porte-parole du gouvernement) : https://www.gabonreview.com/gabon-le-litre-dessence-a-795-fcfa-et-le-gasoil-a-775-fcfa-des-janvier-2027/ | https://gabonactu.com/blog/2026/12/10/carburant-les-prix-du-carburant-augmenteront-de-35-a-la-pompe-des-le-1er-janvier-2027/ | https://www.union.sonapresse.com/fr/emmanuel-eyeghe-nze-le-litre-dessence-passera-795-f-cfa-et-celui-du-gasoil-775-francs-cfa-des-le-1r",
+    "Rougeole : flambée épidémique déclarée le 10/12/2026 dans le Grand Libreville (communiqué du ministère de la Santé), 76 cas confirmés depuis février dont 40 en novembre, 3 décès, campagne de vaccination des 0-59 mois : https://www.gabonreview.com/rougeole-le-gabon-declare-une-flambee-epidemique-dans-le-grand-libreville/ | https://gabonactu.com/blog/2026/12/11/epidemie-de-rougeole-dans-le-grand-libreville-vite-une-campagne-de-vaccination/ | https://gabonmediatime.com/gabon-76-cas-de-rougeole-et-3-deces-enregistres-depuis-fevrier-2026/",
+    "SEEG : travaux d'urgence au poste de répartition 90 kV de Bisségué le dimanche 13/12/2026 de 7 h à 16 h, coupures à Libreville et Akanda (communiqué SEEG du 11/12/2026) : https://gabonmediatime.com/seeg-des-delestages-annoncees-ce-dimanche-13-decembre-a-libreville-et-akanda/ | https://directinfosgabon.com/travaux-de-maintenance-de-la-seeg-pas-de-courant-de-7h-a-16-h-dans-le-grand-libreville-le-dimanche-13-decembre/",
+    "Routes : réunion du 11/12/2026 présidée par Brice Clotaire Oligui Nguema avec EBOMAF et Ecobank Gabon, instruction à Ecobank d'examiner un financement pour relancer quatre tronçons (Lébamba-Mbigou, Mbigou-Malinga-Molo, Yombi-Mandji-Carrefour Rabi, Carrefour Rabi-Omboué) ; linéaire de 402 km selon l'AGP, 428 km selon Gabon Media Time (communiqué de la présidence) : https://agpgabon.ga/gabon-infrastructures-routieres-oligui-nguema-sollicite-ecobank-pour-relancer-les-chantiers-debomaf/ | https://gabonmediatime.com/routes-oligui-nguema-sollicite-ecobank-pour-la-reprise-de-428-km-de-chantiers-confies-a-ebomaf/",
+    "Logement : relance du lotissement des Parasoliers à Akanda (SNI et Building Construction Company), à l'arrêt depuis 2014, visite du ministre Mays Mouissi le 10/12/2026, 96 logements de trois chambres en 16 mois pour la première phase, prix non communiqués : https://gabonmediatime.com/akanda-96-logements-attendus-au-lotissement-des-parasoliers-apres-12-ans-dinterruption-des-travaux/ | https://www.gabonreview.com/akanda-apres-douze-ans-darret-le-chantier-des-parasoliers-reprend-vie/"
+  ],
+  "credits": "Photos : Gabonactu (station-service), Gabonreview (Emmanuel Eyeghe Nze ; Mays Mouissi sur le chantier), Gabon Media Time (poste électrique SEEG ; réunion EBOMAF-Ecobank ; vue aérienne des Parasoliers), AGP Gabon / Communication présidentielle (réunion à la présidence) ; Unsplash (Elen Sher, Dima Solomin, Abigail Clarke, Victor Eke)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #Rougeole #SEEG #Akanda #Routes"
+}

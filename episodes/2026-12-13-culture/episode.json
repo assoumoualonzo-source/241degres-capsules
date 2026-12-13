@@ -1,0 +1,77 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "13 DÉC. 2026",
+  "title": "Le Mvett devient roman 📖🇬🇦 Raymond Fabrice Ella Ntougou fait entrer la grande épopée fang dans « Du Mvett : Essingang », son premier roman !",
+  "cover_title": "LE MVETT\nDEVIENT ROMAN",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1786677039279-5d1220181da8?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "LE MVETT\nDEVIENT\nUN ROMAN",
+      "voice": "La grande épopée des Fang entre dans un roman. Et c'est signé d'un Gabonais !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "image": "shots/01.jpg",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "source": "Gabonreview · 09/12/2026",
+      "kicker": "LITTÉRATURE",
+      "headline": "ELLA NTOUGOU\nPREMIER ROMAN",
+      "lower_third": {
+        "name": "Raymond Fabrice Ella Ntougou",
+        "role": "Écrivain, a grandi à Oyem",
+        "at": 1.3,
+        "y": 1610
+      },
+      "voice": "Lui, c'est Raymond Fabrice Ella Ntougou. Il a grandi à Oyem, dans une famille de diseurs de Mvett. Le 8 décembre, il a présenté son premier roman : Du Mvett, Essingang, Les Racines du pouvoir."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "image": "shots/02.jpg",
+      "focus": [
+        0.68,
+        0.4
+      ],
+      "source": "Gabon Media Time · 09/12/2026",
+      "kicker": "ÉPOPÉE FANG",
+      "headline": "MORTELS ET\nIMMORTELS",
+      "voice": "Au cœur du livre : des combats entre mortels et immortels. L'auteur veut préserver la mémoire du Mvett. Et la suite arrive : un tome 2 l'an prochain, et même une série animée !"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1778088442532-2a3ed3767931?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "OÙ LE\nTROUVER ?",
+      "problem": "L'épopée fang racontée en roman",
+      "clear": "292 pages, dispo sur Amazon, bientôt en librairie",
+      "voice": "Le livre fait 292 pages, aux Éditions Symphonia. Il est déjà disponible sur Amazon, et bientôt en vente dans des librairies partenaires."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1761751447707-6183481d9176?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu le lis ? Dis-le en commentaire !",
+      "voice": "Et toi, tu vas le lire ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo (l'auteur avec son livre) et infos : Gabonreview, « Du Mvett Essingang : l'épopée fang devient roman », 09/12/2026, lu le 13/12/2026 : https://www.gabonreview.com/du-mvett-essingang-lepopee-fang-devient-roman/",
+    "Photo (l'auteur à la présentation) et infos : Gabon Media Time, « Littérature : Raymond Fabrice Ella Ntougou ressuscite l'épopée du Mvett avec «Du Mvett : Essingang» », 09/12/2026, lu le 13/12/2026 : https://gabonmediatime.com/litterature-raymond-fabrice-ella-ntougou-ressuscite-lepopee-du-mvett-avec-du-mvett-essingang/"
+  ],
+  "credits": "Photos des articles : Gabonreview et Gabon Media Time (Raymond Fabrice Ella Ntougou). Photos d'illustration : Unsplash (Sam Tsonis, Taylor Friehl, Christopher Stites).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #Mvett #LittératureGabonaise #Oyem #pourtoi",
+  "cover_shot_scene": 1
+}

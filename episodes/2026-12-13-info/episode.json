@@ -1,0 +1,112 @@
+{
+  "type": "info",
+  "date": "13 DÉC. 2026",
+  "title": "Déguerpis : 657 millions versés à 145 personnes, la radiothérapie de retour début 2027 à Akanda, Oligui Nguema reçoit les investisseurs chinois de Maboumine, les travailleurs indépendants entrent à la CNSS, une clinique mobile pour les villages de l'Estuaire : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabonreview · 10/12/2026",
+      "focus": [0.55, 0.42],
+      "images": ["shots/01b.jpg"],
+      "image_credits": ["Photo : L'Union · 13/12/2026"],
+      "image_focus": [[0.5, 0.42]],
+      "kicker": "1 · TON QUARTIER",
+      "headline": "DÉGUERPIS :\nENFIN INDEMNISÉS",
+      "problem": "Ils attendaient leur argent depuis des mois",
+      "clear": "657 millions FCFA versés. Certains réclament une parcelle",
+      "voice": "Première info, ton quartier. À Libreville, 145 personnes touchées par les déguerpissements ont enfin reçu leur chèque. Au total, 657 millions de francs CFA. Elles viennent du Bas de Gué-Gué, de la Baie des Cochons ou de Derrière l'hôpital. Mais certains trouvent la somme trop petite. Ils demandent aussi une parcelle avec un titre foncier.",
+      "cover": "DÉGUERPIS : 657 MILLIONS VERSÉS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabonactu · 10/12/2026",
+      "focus": [0.45, 0.4],
+      "kicker": "2 · TA SANTÉ",
+      "headline": "RADIOTHÉRAPIE :\nRETOUR EN 2027",
+      "problem": "Depuis 2019, les malades du cancer partent à l'étranger",
+      "clear": "Reprise prévue début 2027 à l'Institut de cancérologie d'Akanda",
+      "voice": "Deuxième info, ta santé. La radiothérapie, un traitement contre le cancer, doit revenir au Gabon début 2027. Ce sera à l'Institut de cancérologie d'Akanda. Depuis 2019, beaucoup de malades partent se soigner en Tunisie ou en France, et ça coûte très cher aux familles. Les nouvelles machines sont attendues fin janvier.",
+      "cover": "CANCER : RADIOTHÉRAPIE EN 2027"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : AGP Gabon · 11/12/2026",
+      "focus": [0.62, 0.4],
+      "images": ["shots/03b.jpg"],
+      "image_credits": ["Photo : Gabonreview · 13/12/2026"],
+      "image_focus": [[0.5, 0.45]],
+      "kicker": "3 · LES MINES",
+      "headline": "MABOUMINE : UN\nPARTENAIRE CHINOIS",
+      "problem": "Niobium, terres rares, uranium : un gisement pas encore exploité",
+      "clear": "Objectif : transformer sur place et créer des emplois",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Troisième info, les mines. Vendredi, le président Brice Clotaire Oligui Nguema a reçu des investisseurs chinois pour le gisement de Maboumine, dans le Moyen-Ogooué. La Chine a choisi l'entreprise C N N C comme partenaire. Le sous-sol contient notamment du niobium et de l'uranium. L'objectif annoncé : transformer le minerai sur place et créer des emplois.",
+      "cover": "MABOUMINE : PARTENAIRE CHINOIS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Direct Infos Gabon · 11/12/2026",
+      "focus": [0.5, 0.6],
+      "images": ["shots/04b.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 13/12/2026"],
+      "image_focus": [[0.5, 0.55]],
+      "kicker": "4 · TON TRAVAIL",
+      "headline": "INDÉPENDANTS :\nPLACE À LA CNSS",
+      "problem": "Commerçants et artisans n'avaient pas de retraite CNSS",
+      "clear": "Retraite, maternité, accidents : inscris-toi en agence",
+      "voice": "Quatrième info, ton travail. Tu es commerçant, transporteur, artisan, agriculteur ou artiste ? La C N S S a lancé un régime pour les travailleurs indépendants. Tu peux cotiser pour ta retraite, ta maternité et les accidents du travail. L'inscription est obligatoire. Environ 202 000 personnes sont concernées. Va dans une agence C N S S pour t'inscrire.",
+      "cover": "INDÉPENDANTS : TA RETRAITE CNSS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonactu · 12/12/2026",
+      "focus": [0.5, 0.5],
+      "images": ["shots/05b.jpg"],
+      "image_credits": ["Photo : Gabonactu · 12/12/2026"],
+      "image_focus": [[0.5, 0.6]],
+      "kicker": "5 · LES MAMANS",
+      "headline": "ESTUAIRE : UNE\nCLINIQUE MOBILE",
+      "problem": "Dans les villages, l'hôpital est souvent très loin",
+      "clear": "Suivi des grossesses et dépistage dans 3 départements",
+      "voice": "Cinquième info, la santé des mamans. Une clinique mobile va rouler vers les villages de l'Estuaire : Komo-Mondah, Komo-Kango et la Noya. Offerte par l'U N F P A, une agence de l'ONU, à la Fondation Ma Bannière, elle suivra les grossesses et fera du dépistage. Le but : soigner les femmes et les jeunes filles loin des hôpitaux.",
+      "cover": "UNE CLINIQUE QUI ROULE"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Déguerpissements : 145 personnes affectées par les projets (Derrière l'hôpital, carrefour Léon Mba, Derrière l'École normale, Bas de Gué-Gué, Baie des Cochons) indemnisées pour 657 millions de FCFA le 09/12/2026 au gouvernorat de l'Estuaire, cumul de 8,157 milliards ; demande de parcelles avec titre foncier : https://www.union.sonapresse.com/fr/deguerpissements-657-millions-de-fcfa-de-compensation-supplementaire | https://www.gabonreview.com/libreville-657-millions-de-fcfa-pour-indemniser-145-personnes-au-bas-de-gue-gue-derriere-lens-et-la-baie-des-cochons/",
+    "Radiothérapie : remise en service prévue au 1er trimestre 2027 à l'Institut de cancérologie de l'Hôpital militaire d'Akanda, premiers équipements reçus le 08/12/2026, accélérateurs attendus fin janvier 2027, service indisponible depuis 2019 (ministère de la Santé) : https://gabonactu.com/blog/2026/12/10/radiotherapie-une-reprise-des-traitements-annoncee-a-akanda-au-premier-trimestre-2027/ | https://gabonmediatime.com/lutte-contre-le-cancer-la-radiotherapie-de-retour-au-gabon-en-2027/",
+    "Maboumine : audience du 11/12/2026 accordée par Brice Clotaire Oligui Nguema à des investisseurs chinois conduits par l'ambassadeur Zhou Ping, en présence du ministre des Mines ; CNNC désignée partenaire ; niobium, terres rares, uranium ; transformation locale (communiqué de la présidence) : https://agpgabon.ga/gabon-mines-maboumine-oligui-nguema-echange-avec-des-investisseurs-chinois-sur-la-transformation-locale/ | https://www.gabonreview.com/maboumine-apres-la-visite-a-pekin-la-chine-designe-son-partenaire-industriel/ | https://gabonactu.com/blog/2026/12/12/mabounie-oligui-nguema-ouvre-la-voie-a-des-investissements-chinois-dans-le-secteur-minier/",
+    "CNSS : lancement le 10/12/2026 du Régime des travailleurs mobiles et indépendants (RTMI), adhésion obligatoire sur le territoire, vieillesse, maternité, risques professionnels, population cible d'environ 202 000 personnes : https://gabonmediatime.com/gabon-retraite-maternite-et-risques-professionnels-desormais-accessibles-aux-travailleurs-independants/ | https://directinfosgabon.com/lancement-officiel-du-rtmi-la-cnss-vise-202-000-nouveaux-assures/",
+    "Santé maternelle : clinique mobile remise le 11/12/2026 par l'UNFPA à la Fondation Ma Bannière (partenariat avec le ministère de la Santé), pour le Komo-Mondah, le Komo-Kango et la Noya : suivi des grossesses, dépistage : https://gabonactu.com/blog/2026/12/12/sante-la-fondation-ma-banniere-recoit-une-clinique-mobile-de-lunfpa-pour-rapprocher-les-soins-des-populations-rurales/ | https://www.gabonreview.com/sante-maternelle-lunfpa-offre-une-clinique-mobile-a-la-fondation-ma-banniere/"
+  ],
+  "credits": "Photos : Gabonreview (remise de chèque ; audience Maboumine), L'Union (remise de chèque), Gabonactu (visite à l'Institut de cancérologie ; clinique mobile), AGP Gabon / Communication présidentielle (audience Maboumine), Direct Infos Gabon et Gabon Media Time (lancement du RTMI) ; Unsplash (Elen Sher)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Deguerpis #Cancer #Maboumine #CNSS #Estuaire"
+}

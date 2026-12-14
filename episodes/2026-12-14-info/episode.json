@@ -1,0 +1,174 @@
+{
+  "type": "info",
+  "date": "14 DÉC. 2026",
+  "title": "Fortes pluies annoncées dès le 17 décembre, Oligui Nguema en visite surprise sur six chantiers de Libreville, la SEEG dément une coupure générale, ultimatum des syndicats du pétrole ce mardi, 91 milliards pour sept villes de l'intérieur : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1640538212466-fd7e9ac47f8b?w=2400&q=85",
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "images": [
+        "shots/01.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 08/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.22,
+          0.55
+        ]
+      ],
+      "kicker": "1 · LA PLUIE",
+      "headline": "FORTES PLUIES\nDÈS JEUDI",
+      "problem": "Nouvelles inondations possibles, à Libreville et à l'intérieur",
+      "clear": "Pluies les 17, 18 puis du 22 au 27 déc. Urgence : 181, 182, 183",
+      "voice": "Première info, la pluie. De fortes pluies sont annoncées jeudi 17 et vendredi 18 décembre, puis du 22 au 27 décembre. Le gouvernement craint de nouvelles inondations. Il prévoit de curer les caniveaux, de pomper l'eau et de mobiliser des bus pour évacuer si besoin. En cas de danger, appelle gratuitement le 181, le 182 ou le 183.",
+      "cover": "FORTES PLUIES DÈS LE 17 DÉC."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabonactu · 14/12/2026",
+      "focus": [
+        0.42,
+        0.4
+      ],
+      "images": [
+        "shots/02b.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP Gabon · 13/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "kicker": "2 · TES ROUTES",
+      "headline": "CHANTIERS :\nVISITE SURPRISE",
+      "problem": "Embouteillages et quartiers inondés à chaque grosse pluie",
+      "clear": "Consigne : finir vite et creuser des canaux pour l'eau de pluie",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Deuxième info, tes routes. Samedi, le président Brice Clotaire Oligui Nguema a visité sans prévenir six chantiers de Libreville, comme le boulevard de la Transition, le flyover Jeanne Ebori ou la gare maritime du Port-Môle. Il a demandé aux entreprises d'aller plus vite. Il a aussi ordonné des canaux pour évacuer l'eau de pluie dans les quartiers exposés.",
+      "cover": "CHANTIERS : VISITE SURPRISE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabonreview · 17/11/2026",
+      "focus": [
+        0.3,
+        0.5
+      ],
+      "images": [
+        "shots/03b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 14/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.38,
+          0.45
+        ]
+      ],
+      "kicker": "3 · L'ÉLECTRICITÉ",
+      "headline": "COUPURE GÉNÉRALE :\nC'EST FAUX",
+      "problem": "Les fausses annonces sèment la panique chez les abonnés",
+      "clear": "Vérifie toujours sur les pages officielles de la SEEG",
+      "voice": "Troisième info, l'électricité. Un message sur les réseaux sociaux annonçait une coupure de courant dans tout le Grand Libreville ce lundi. La S E E G dit que c'est faux : ce message ne vient pas d'elle. Elle reconnaît que les coupures restent fréquentes, à cause de l'état du réseau. Pour les vraies annonces, suis seulement ses canaux officiels.",
+      "cover": "SEEG : FAUSSE ALERTE COUPURE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabonactu · 14/12/2026",
+      "focus": [
+        0.25,
+        0.25
+      ],
+      "images": [
+        "shots/04b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 09/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.35,
+          0.5
+        ]
+      ],
+      "kicker": "4 · LE PÉTROLE",
+      "headline": "PÉTROLE :\nULTIMATUM MARDI",
+      "problem": "Une grève toucherait une grosse source d'argent de l'État",
+      "clear": "Ils réclament leurs rappels de salaire et des contrats stables",
+      "voice": "Quatrième info, le pétrole. Trois syndicats du secteur, dont l'O N E P, donnent au gouvernement jusqu'à ce mardi 15 décembre. Ils réclament des rappels de salaire et l'embauche directe de travailleurs, des dossiers ouverts depuis janvier. Sans calendrier clair, ils menacent d'actions syndicales, et même d'une grève. Le pétrole rapporte beaucoup d'argent à l'État.",
+      "cover": "PÉTROLE : ULTIMATUM MARDI"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonreview · 13/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "images": [
+        "shots/05b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 14/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "kicker": "5 · TES VILLES",
+      "headline": "SEPT VILLES\nVONT CHANGER",
+      "problem": "Routes abîmées et inondations dans les villes de l'intérieur",
+      "clear": "Routes, canaux et écoles d'ici 2031. Début à Lambaréné",
+      "voice": "Cinquième info, tes villes. Avec la Banque mondiale, le Gabon lance un projet d'environ 91 milliards de francs CFA pour sept villes : Lambaréné, Franceville, Oyem, Koulamoutou, Mouila, Ndendé et Lébamba. Au programme : des routes, des canaux contre les inondations et des écoles rénovées. Les premiers travaux ont commencé à Lambaréné.",
+      "cover": "7 VILLES : 91 MILLIARDS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Inondations : fortes pluies annoncées les 17 et 18 puis du 22 au 27 décembre 2026 (El Niño) ; comité interministériel autour du vice-président du Gouvernement Hermann Immongault ; curage des caniveaux, motopompes, bus pour évacuations, kits de la Protection civile ; numéros verts 181, 182 et 183 (communiqué de la Vice-présidence du Gouvernement) : https://agpgabon.ga/gabon-inondations-le-gouvernement-en-alerte-face-aux-fortes-pluies-annoncees-du-17-au-27-decembre/ | https://www.gabonreview.com/inondations-le-gouvernement-redoute-de-nouvelles-fortes-pluies-des-le-17-decembre/",
+    "Chantiers de Libreville : visite inopinée de Brice Clotaire Oligui Nguema le samedi 12/12/2026 sur six sites (boulevard de la Transition, flyover Jeanne Ebori, carrefour des Charbonnages, façade maritime avec la Tour de Libreville et la Tour H, hôtel Dowé, gare maritime du Port-Môle) ; instructions pour des ouvrages de drainage des eaux pluviales (communiqué de la présidence) : https://agpgabon.ga/gabon-infrastructures-oligui-nguema-en-visite-inopinee-sur-six-chantiers-a-libreville/ | https://gabonactu.com/blog/2026/12/14/chantiers-de-libreville-delais-drainage-et-qualite-des-travaux-au-coeur-dune-visite-presidentielle/ | https://www.union.sonapresse.com/fr/chantiers-structurants-oligui-nguema-maintient-la-pression-sur-les-entreprises",
+    "Électricité : démenti officiel de la SEEG (14/12/2026) sur une annonce de coupure générale dans le Grand Libreville ce lundi 14 décembre, qui « n'émane pas de ses services » ; la SEEG reconnaît des interruptions liées à l'état du réseau : https://gabonmediatime.com/grand-libreville-la-seeg-dement-lannonce-dune-coupure-generale-delectricite-ce-lundi-14-decembre/ | contexte : https://www.gabonreview.com/panne-electrique-a-libreville-et-akanda-un-cable-souterrain-vieux-de-28-ans-en-cause/",
+    "Pétrole : l'Intersyndicale ONEP, SEERPAC et SAP fixe au mardi 15/12/2026 la date limite pour un calendrier de sortie de crise (rappels d'arrimage salarial, intégration directe des travailleurs mis à disposition d'au moins 24 mois d'ancienneté, instructions présidentielles du 28/01/2026), faute de quoi elle engagera des actions syndicales, notamment la grève : https://gabonactu.com/blog/2026/12/14/secteur-petrolier-lintersyndicale-menace-de-passer-a-la-greve-des-le-15-decembre/ | https://gabonmediatime.com/gabon-menace-de-greve-dans-le-secteur-petrolier-dici-le-15-decembre/",
+    "Développement urbain : lancement le 11/12/2026 à Lambaréné du Projet de développement urbain du Gabon (PDUG), financé avec la Banque mondiale (environ 91 milliards FCFA), sept villes (Lambaréné, Franceville, Oyem, Koulamoutou, Mouila, Ndendé, Lébamba), voiries, drainage, 60 équipements publics dont 40 écoles, horizon 2031 : https://www.gabonreview.com/lambarene-donne-le-coup-denvoi-dun-projet-de-91-milliards-pour-transformer-sept-villes-du-gabon/ | https://gabonmediatime.com/lambarene-lancement-des-travaux-prioritaires-du-projet-de-developpement-urbain-du-gabon/"
+  ],
+  "credits": "Photos : Gabon Media Time (rues inondées ; illustration SEEG ; installation pétrolière ; visite à Lambaréné), Gabonactu (visite présidentielle ; Intersyndicale du pétrole), AGP Gabon / Communication présidentielle (visite de chantier), Gabonreview (agents de la SEEG ; lancement du PDUG) ; Unsplash (yusrizal iskadi, Elen Sher)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Inondations #Chantiers #SEEG #Petrole #Lambarene"
+}

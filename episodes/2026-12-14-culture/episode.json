@@ -1,0 +1,71 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 2,
+  "date": "14 DÉC. 2026",
+  "title": "Shan'L décroche le prix Album Afro-Club de l'année 2026 avec « Résilience » 🏆🇬🇦 Seule femme parmi les 5 finalistes, élue par le public !",
+  "cover_title": "SHAN'L, ALBUM\nDE L'ANNÉE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "SHAN'L\nSACRÉE\nPAR RFI",
+      "voice": "Une chanteuse gabonaise vient de remporter un prix lancé par RFI. On t'explique !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "image": "shots/01.jpg",
+      "focus": [0.45, 0.4],
+      "source": "Keyzit",
+      "kicker": "PRIX AFRO-CLUB",
+      "headline": "RÉSILIENCE\nAU SOMMET",
+      "voice": "Sa victoire : le prix Album Afro-Club de l'année 2026, pour son album Résilience. Un tout nouveau prix, lancé par l'émission Afro-Club Deluxe de RFI, et annoncé le 11 décembre."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "image": "shots/02.jpg",
+      "focus": [0.5, 0.35],
+      "source": "Keyzit",
+      "kicker": "VOTE DU PUBLIC",
+      "headline": "SEULE FEMME\nFINALISTE",
+      "lower_third": {
+        "name": "Shan'L",
+        "role": "Chanteuse gabonaise, « La Kinda »",
+        "at": 1.3,
+        "y": 1610
+      },
+      "voice": "C'est le public qui a voté, sur WhatsApp et les réseaux. Face à Asake, Fally Ipupa, Himra et Smarty, Chanelle était la seule femme parmi les cinq finalistes. Et elle a gagné !"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1625786682948-2168238883d2?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "OÙ\nL'ÉCOUTER ?",
+      "problem": "Album Afro-Club de l'année 2026, élu par le public",
+      "clear": "Résilience : 12 titres, sur les plateformes",
+      "voice": "Résilience est sorti le 24 avril 2026, chez Keyzit. Douze titres, dont Mytho, Caramel et Balouka. Il est dispo sur les plateformes de streaming."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton titre préféré ? Dis-le !",
+      "voice": "Et toi, c'est quoi ton titre préféré de Chanelle ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Infos (prix Album Afro-Club de l'année 2026, émission Afro-Club Deluxe de RFI, annonce du 11/12, vote du public, finalistes, seule femme, 12 titres, sortie le 24/04/2026, label Keyzit) : Gabonactu, « Shan'L impose « Résilience » sur la scène afro-club », 14/12/2026, lu le 14/12/2026 : https://gabonactu.com/blog/2026/12/14/shanl-impose-resilience-sur-la-scene-afro-club",
+    "Photos (pochette de l'album, portrait de l'artiste) et infos album (12 titres, sortie le 24/04/2026, singles) : Keyzit, page artiste Shan'L, lue le 14/12/2026 : https://www.keyzit.com/shanl-2"
+  ],
+  "credits": "Photos : Keyzit (pochette de « Résilience », portrait de Shan'L). Photos d'illustration : Unsplash (Samuel Regan-Asante, Jair Medina Nossa, Tijs van Leur).",
+  "hashtags": "#Gabon #241degres #CultureGabon #ShanL #Résilience #AfroClub #MusiqueGabonaise #pourtoi",
+  "cover_shot_scene": 2
+}

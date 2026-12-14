@@ -1,0 +1,63 @@
+{
+  "type": "short",
+  "date": "14 DÉC. 2026",
+  "title": "Le RPG de Raphaël Edzang rompt avec le pouvoir et se repositionne dans l'opposition",
+  "cover_style": "portrait",
+  "cover_title": "RPG :\nRETOUR DANS\nL'OPPOSITION",
+  "cover_name": "Raphaël Edzang · Président du RPG",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 11/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "RPG :\nRETOUR DANS\nL'OPPOSITION",
+      "headline_size": 132,
+      "voice": "Le R P G tourne le dos au pouvoir et repasse dans l'opposition. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Raphaël Edzang",
+        "role": "Président du RPG",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 11/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "« GABON\nD'ABORD ! »",
+      "voice": "Vendredi, à Libreville, le président du parti, Raphaël Edzang, a présenté sa feuille de route jusqu'en deux mille vingt-neuf. Fini, dit-il, le positionnement ambigu depuis le ralliement au pouvoir en deux mille deux. L'heure n'est plus aux demi-mesures. Son mot d'ordre : Gabon d'abord !"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/agp74.jpg",
+      "credit": "Photo : AGP · 11/12/2026",
+      "focus": [0.53, 0.28],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "CE QU'IL\nPROPOSE",
+      "problem": "Un président qui concentre tout le pouvoir",
+      "clear": "Un exécutif à plusieurs et des provinces autonomes",
+      "voice": "Le R P G veut en finir avec ce qu'il appelle la monarchie présidentielle. Il propose un pouvoir partagé à plusieurs têtes, et des provinces plus libres. Et il veut juger l'État sur ton accès à la santé, à l'école et au travail."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Conclave stratégique du Rassemblement pour le Gabon (RPG), vendredi 11/12/2026 à Libreville : feuille de route de Raphaël Edzang jusqu'en 2029, rupture avec le « positionnement ambigu » depuis le ralliement au pouvoir en 2002, repositionnement dans l'opposition, « Bonheur national brut », fin de la « monarchie présidentielle » au profit du « collégialisme », république fédérale, mot d'ordre « Gabon d'abord ! » : https://agpgabon.ga/gabon-vie-des-partis-politiques-le-rpg-acte-sa-mue-ideologique-et-se-repositionne-dans-lopposition/ | https://fr.infosgabon.com/gabon-le-rpg-tourne-la-page-de-son-ambiguite-politique-et-revendique-une-nouvelle-identite-dans-lopposition/"
+  ],
+  "credits": "Photos : AGP (Raphaël Edzang et le conclave du RPG, 11/12/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #RPG #Opposition #PolitiqueGabon"
+}

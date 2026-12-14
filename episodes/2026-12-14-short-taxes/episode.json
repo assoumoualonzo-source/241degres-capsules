@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "14 DÉC. 2026",
+  "title": "Port-Gentil : le maire Pascal Houangni Ambouroue part à la chasse aux abus dans la collecte des taxes municipales",
+  "cover_style": "portrait",
+  "cover_title": "PORT-GENTIL :\nGARDE TA\nQUITTANCE !",
+  "cover_name": "Houangni Ambouroue · Maire Port-Gentil",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time (archive) · 09/11/2025",
+      "kicker": "ACTU GABON",
+      "headline": "TAXES :\nLE MAIRE\nCONTRÔLE",
+      "headline_size": 136,
+      "voice": "À Port-Gentil, le maire part à la chasse aux abus sur les taxes. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Pascal Houangni Ambouroue",
+        "role": "Maire de Port-Gentil",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 12/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "FINIE,\nL'IMPUNITÉ",
+      "voice": "Vendredi, le maire Pascal Houangni Ambouroue a fait le tour des boutiques, quittances en main. Selon la mairie, certains agents ont fait de fausses déclarations ou encaissé des taxes en trop. Il annonce des sanctions, et n'exclut pas la justice."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gmt.jpg",
+      "credit": "Photo : Mairie de Port-Gentil / Gabon Media Time · 12/12/2026",
+      "focus": [0.33, 0.42],
+      "images": ["shots/gr1.jpg"],
+      "image_credits": ["Photo : Gabonreview · 13/12/2026"],
+      "image_focus": [[0.44, 0.3]],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "EXIGE TA\nQUITTANCE",
+      "problem": "Taxes encaissées en trop par certains agents",
+      "clear": "Exige une quittance officielle à chaque paiement",
+      "voice": "Tu es commerçant à Port-Gentil ? À chaque paiement, exige une quittance officielle. Un agent te paraît suspect ? Signale-le à la mairie. Bientôt, la collecte des taxes passera au numérique. Le maire le dit : chaque franc détourné manque à l'entretien de tes routes."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Contrôle du maire de Port-Gentil dans les commerces, le vendredi 11/12/2026 : fausses déclarations, perceptions indues et constatations abusives imputées à certains agents municipaux ; sanctions disciplinaires annoncées, poursuites judiciaires non exclues, digitalisation du recouvrement ; les commerçants invités à exiger une quittance officielle : https://gabonmediatime.com/port-gentil-pascal-houangni-ambouroue-denonce-les-derives-dans-le-recouvrement-des-recettes-municipales/ | https://www.gabonreview.com/port-gentil-quittances-en-main-le-maire-part-a-la-chasse-aux-abus-dans-la-collecte-des-taxes/",
+    "Photo du maire (archive) : https://gabonmediatime.com/gabon-pascal-houangni-ambouroue-elu-maire-de-port-gentil/ (09/11/2025)"
+  ],
+  "credits": "Photos : Gabon Media Time (Pascal Houangni Ambouroue, archive du 09/11/2025 ; contrôle dans un commerce, photo Mairie de Port-Gentil, 12/12/2026), Gabonreview (13/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PortGentil #Taxes #Commerçants #Mairie"
+}

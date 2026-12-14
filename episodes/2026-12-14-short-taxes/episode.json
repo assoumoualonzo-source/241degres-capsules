@@ -3,7 +3,7 @@
   "date": "14 DÉC. 2026",
   "title": "Port-Gentil : le maire Pascal Houangni Ambouroue part à la chasse aux abus dans la collecte des taxes municipales",
   "cover_style": "portrait",
-  "cover_title": "PORT-GENTIL :\nGARDE TA\nQUITTANCE !",
+  "cover_title": "PORT-GENTIL :\nLE MAIRE EST\nSUR LE\nTERRAIN !",
   "cover_name": "Houangni Ambouroue · Maire Port-Gentil",
   "cover_pill": "ACTU GABON",
   "cover_image_scene": 0,
@@ -16,7 +16,7 @@
       "image": "shots/portrait.jpg",
       "credit": "Photo : Gabon Media Time (archive) · 09/11/2025",
       "kicker": "ACTU GABON",
-      "headline": "TAXES :\nLE MAIRE\nCONTRÔLE",
+      "headline": "LE MAIRE\nSUR LE\nTERRAIN !",
       "headline_size": 136,
       "voice": "À Port-Gentil, le maire part à la chasse aux abus sur les taxes. On t'explique.",
       "bands": true,
@@ -39,10 +39,22 @@
       "kind": "brief",
       "image": "shots/gmt.jpg",
       "credit": "Photo : Mairie de Port-Gentil / Gabon Media Time · 12/12/2026",
-      "focus": [0.33, 0.42],
-      "images": ["shots/gr1.jpg"],
-      "image_credits": ["Photo : Gabonreview · 13/12/2026"],
-      "image_focus": [[0.44, 0.3]],
+      "focus": [
+        0.33,
+        0.42
+      ],
+      "images": [
+        "shots/gr1.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 13/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.44,
+          0.3
+        ]
+      ],
       "kicker": "CE QUE ÇA CHANGE",
       "headline": "EXIGE TA\nQUITTANCE",
       "problem": "Taxes encaissées en trop par certains agents",
@@ -63,5 +75,7 @@
     "Photo du maire (archive) : https://gabonmediatime.com/gabon-pascal-houangni-ambouroue-elu-maire-de-port-gentil/ (09/11/2025)"
   ],
   "credits": "Photos : Gabon Media Time (Pascal Houangni Ambouroue, archive du 09/11/2025 ; contrôle dans un commerce, photo Mairie de Port-Gentil, 12/12/2026), Gabonreview (13/12/2026). Capture d'écran : Gabon Media Time.",
-  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PortGentil #Taxes #Commerçants #Mairie"
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PortGentil #Taxes #Commerçants #Mairie",
+  "cover_title_size": 110,
+  "cover_title_y": 220
 }

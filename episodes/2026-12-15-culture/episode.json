@@ -1,0 +1,62 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "15 DÉC. 2026",
+  "title": "Du 17 au 19 décembre, la BD gabonaise fait la fête à l'Institut français de Libreville 🎨 Festival + expo « 50 ans de la BD gabonaise », accès gratuit",
+  "cover_title": "FESTIVAL BD\nC'EST GRATUIT",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1635183783375-98e857771351?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "JEUDI :\nLA BD\nEN FÊTE",
+      "voice": "Cette semaine à Libreville, la BD gabonaise fait la fête. Et c'est gratuit !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Institut français du Gabon · 15/12/2026",
+      "kicker": "DU 17 AU 19",
+      "headline": "FESTIVAL\nBD GABONAISE",
+      "voice": "Du jeudi 17 au samedi 19 décembre, l'Institut français accueille le Festival gabonais de la bande dessinée. Quatre pays sont invités : la R D C, le Congo, la Centrafrique et la Guinée équatoriale."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "source": "Institut français du Gabon · 15/12/2026",
+      "kicker": "EXPO",
+      "headline": "50 ANS DE\nBD GABONAISE",
+      "voice": "Et profites-en pour voir l'expo Histoires dessinées : 50 ans de BD gabonaise, des premières planches parues dans la presse en 1975 jusqu'aux créations d'aujourd'hui, inspirées du manga et des comics."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1590808233940-e2da37f58d8a?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Festival de la BD + expo 50 ans de BD gabonaise",
+      "clear": "17-19 déc., Institut français, Libreville. Gratuit",
+      "voice": "Rendez-vous à l'Institut français du Gabon, à Libreville, du jeudi au samedi. Le festival et l'expo sont en accès gratuit. Viens en famille !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1607081758973-b85919737e26?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Festival (dates, lieu, accès gratuit, pays invités) : Institut français du Gabon, « Festival gabonais de la Bande Dessinée », page événement et affiche, consultées le 15/12/2026 : https://institutfrancais-gabon.com/evenements/festival-gabonais-de-la-bande-dessinee/",
+    "Festival (accès gratuit) : Institut français du Gabon, « Festival de la BD gabonaise Du 17 au 19/12 », consultée le 15/12/2026 : https://institutfrancais-gabon.com/evenements/festival-de-la-bd-gabonaise-du-17-au-19-12/",
+    "Exposition (contenu, lieu, accès gratuit) : Institut français du Gabon, « EXPOSITION : Histoires dessinées, 50 ans de la BD gabonaise », consultée le 15/12/2026 : https://institutfrancais-gabon.com/evenements/exposition-histoires-dessinees-50-ans-de-la-bd-gabonaise/?occurrence=2026-11-20"
+  ],
+  "credits": "Visuels : Institut français du Gabon (affiche du festival et de l'exposition, extraits). Photos d'illustration : Unsplash (Lesia and Serhii Artymovych, Lucas George Wendt, Tamanna Rumee).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #BDGabonaise #BandeDessinée #InstitutFrançais #pourtoi",
+  "cover_shot_scene": 1
+}

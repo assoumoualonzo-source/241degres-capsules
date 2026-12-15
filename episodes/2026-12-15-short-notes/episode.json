@@ -1,0 +1,79 @@
+{
+  "type": "short",
+  "date": "15 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Hermann Immongault annonce une note individuelle pour chaque ministre et exige un plan d'urgence contre les inondations",
+  "cover_title": "CHAQUE\nMINISTRE\nSERA NOTÉ !",
+  "cover_name": "Hermann Immongault · VP du gouvernement",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 17/10/2026",
+      "kicker": "ACTU GABON",
+      "headline": "MINISTRES :\nTOUS\nNOTÉS !",
+      "headline_size": 136,
+      "voice": "Au gouvernement, chaque ministre va recevoir une note sur son travail. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Hermann Immongault",
+        "role": "Vice-président du gouvernement",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 15/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "UNE NOTE\nPOUR CHACUN",
+      "voice": "Lundi, le vice-président du gouvernement, Hermann Immongault, a présidé un conseil interministériel. Il a pointé des retards et des plans pas assez précis dans plusieurs ministères. Sa décision : chaque ministre recevra une note sur la qualité de son travail."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gmt.jpg",
+      "credit": "Photo : Gabon Media Time · 15/12/2026",
+      "focus": [
+        0.34,
+        0.32
+      ],
+      "images": [
+        "shots/p1.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 12/10/2026"
+      ],
+      "image_focus": [
+        [
+          0.6,
+          0.42
+        ]
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "DES RÉSULTATS\nVISIBLES ?",
+      "problem": "Des retards et des plans pas assez précis",
+      "clear": "Un bilan public et un plan d'urgence inondations",
+      "voice": "Pour toi, ça veut dire quoi ? Les engagements du gouvernement seront évalués, avec un bilan rendu public. Et face aux inondations, il exige un plan d'urgence : alerte, évacuation et aide aux sinistrés. Ces dossiers passent ce mardi en Conseil des ministres."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Conseil interministériel du lundi 14/12/2026 présidé par le vice-président du gouvernement Hermann Immongault : note individuelle pour chaque ministre, évaluations à mi-parcours et bilan annuel public du Plan d'action gouvernemental, comités de crédit mensuels, plan d'urgence intégré contre les inondations, dossiers soumis au Conseil des ministres du mardi 15/12/2026 : https://gabonmediatime.com/gabon-hermann-immongault-somme-le-gouvernement-de-passer-aux-actes/ | https://agpgabon.ga/gabon-conseil-internaterministeriel-hermann-immongault-exige-rigueur-budgetaire-et-efficacite-operationnelle-face-aux-urgences/",
+    "Photos d'Hermann Immongault (archives) : https://gabonmediatime.com/hermann-immongault-le-gouvernement-vise-lacceleration-et-les-resultats/ (17/10/2026) | https://gabonmediatime.com/remaniement-gouvernemental-hermann-immongault-le-choix-de-la-stabilite/ (12/10/2026)"
+  ],
+  "credits": "Photos : Gabon Media Time (Hermann Immongault, archives des 12/10 et 17/10/2026 ; conseil interministériel, 15/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Immongault #Gouvernement #Ministres #Inondations"
+}

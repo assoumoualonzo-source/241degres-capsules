@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "15 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Droit de grève : Sylvain Mayabi Binet (FOIEE) menace d'une grève générale dans le pétrole, les mines, l'eau et l'électricité",
+  "cover_title": "PÉTROLE, EAU,\nCOURANT :\nGRÈVE ?",
+  "cover_name": "Sylvain Mayabi Binet · SG de la FOIEE",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 23/11/2026",
+      "kicker": "ACTU GABON",
+      "headline": "GRÈVE\nGÉNÉRALE ?",
+      "headline_size": 140,
+      "voice": "Pétrole, mines, eau, électricité : un syndicat menace d'une grève générale. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Sylvain Mayabi Binet",
+        "role": "Secrétaire général fédéral de la FOIEE",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 14/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL EXIGE",
+      "headline": "RETIREZ\nLE TEXTE !",
+      "voice": "Sylvain Mayabi Binet dirige une fédération de syndicats du pétrole, des mines, de l'eau et de l'électricité. Dans un courrier reçu le 9 décembre par trois ministères, il exige le retrait du projet de loi sur le droit de grève. Sinon : grève générale."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gr.jpg",
+      "credit": "Photo : Gabonreview · 23/11/2026",
+      "focus": [
+        0.55,
+        0.38
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "CE QUI\nCOINCE",
+      "problem": "Service minimum à 70 %, 3 jours de grève par mois",
+      "clear": "Il propose un dialogue avec l'État et les patrons",
+      "voice": "Le projet prévoit un service minimum de 70 % des effectifs, et pas plus de trois jours de grève par mois. Si la grève éclate, le pétrole, l'eau et le courant pourraient être touchés. Le syndicat propose quand même de dialoguer."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "FOIEE, courrier du 30/11/2026 reçu le 09/12/2026 par les ministères du Pétrole, des Mines et de l'Eau et de l'Énergie : retrait du projet de loi sur le droit de grève exigé, menace de grève générale (pétrole, gaz, mines, eau, électricité), service minimum de 70 %, grèves limitées à trois jours par mois, proposition de concertation tripartite : https://gabonactu.com/blog/2026/12/14/droit-de-greve-la-foiee-menace-de-paralyser-les-secteurs-strategiques/ | https://www.gabonreview.com/droit-de-greve-la-foiee-denonce-un-projet-de-loi-liberticide-et-menace-de-paralyser-les-secteurs-strategiques/ | https://gabonmediatime.com/droit-de-greve-au-gabon-la-foiee-interpelle-le-garde-des-sceaux-face-a-un-projet-de-loi-juge-liberticide/",
+    "Identification de Sylvain Mayabi Binet (au micro) : https://www.gabonreview.com/foiee-quatre-syndicats-unissent-leurs-forces-pour-porter-la-voix-des-travailleurs-des-secteurs-extractifs-et-energetiques/ (24/08/2026)"
+  ],
+  "credits": "Photos : Gabonreview (Sylvain Mayabi Binet et le bureau de la FOIEE, 23/11/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #DroitDeGrève #Syndicats #Pétrole #Électricité"
+}

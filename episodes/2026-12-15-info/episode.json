@@ -1,0 +1,168 @@
+{
+  "type": "info",
+  "date": "15 DÉC. 2026",
+  "title": "Carburant : SOS Consommateurs demande d'encadrer la hausse, pharmacies des hôpitaux : c'est le jour J, une usine de manganèse à Nkok, Oligui Nguema reçoit des investisseurs italiens pour 5 000 logements, Fégafoot : le recours de Nzogho Mintsa rejeté : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : AGP Gabon · 15/12/2026",
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "kicker": "1 · TON PORTE-MONNAIE",
+      "headline": "CARBURANT :\nENCADRER LA HAUSSE",
+      "problem": "Essence à 795 F en janvier : taxis et bus vont coûter plus cher",
+      "clear": "SOS Consommateurs veut un tarif social pour aller à l'école",
+      "lower_third": {
+        "name": "Christian Richard Abiaghe Ngomo",
+        "role": "Président de SOS Consommateurs Gabon",
+        "at": 3.0
+      },
+      "voice": "Première info, ton porte-monnaie. En janvier, le litre d'essence passe à 795 francs. SOS Consommateurs Gabon tire la sonnette d'alarme. Son président, Christian Richard Abiaghe Ngomo, demande à l'État d'encadrer cette hausse. Il veut un tarif social pour le transport des élèves, et des contrôles pour que les autres prix ne flambent pas.",
+      "cover": "CARBURANT : ENCADRER LA HAUSSE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02b.jpg",
+      "credit": "Photo : Gabonreview · 22/11/2026",
+      "focus": [
+        0.45,
+        0.4
+      ],
+      "images": [
+        "shots/02.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · archives"
+      ],
+      "image_focus": [
+        [
+          0.4,
+          0.5
+        ]
+      ],
+      "kicker": "2 · TA SANTÉ",
+      "headline": "PHARMACIES :\nC'EST LE JOUR J",
+      "problem": "Trop de malades doivent acheter dehors les médicaments de l'hôpital",
+      "clear": "Date limite ce 15 déc. pour les pharmacies d'hôpital",
+      "voice": "Deuxième info, ta santé. C'est aujourd'hui, mardi 15 décembre, la date limite fixée par le ministère de la Santé. Les hôpitaux publics doivent réorganiser leurs pharmacies : stocks suivis et médicaments essentiels disponibles. Le but : que les malades hospitalisés n'aient plus à courir dans les pharmacies privées. Si on t'envoie encore acheter dehors, dis-le-nous en commentaire.",
+      "cover": "PHARMACIES D'HÔPITAL : JOUR J"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03c.jpg",
+      "credit": "Photo : L'Union · 14/12/2026",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "images": [
+        "shots/03.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 14/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.6,
+          0.45
+        ]
+      ],
+      "kicker": "3 · TON TRAVAIL",
+      "headline": "MANGANÈSE :\nUNE USINE À NKOK",
+      "problem": "Le manganèse part brut à l'étranger, et les emplois avec",
+      "clear": "Une centaine d'emplois directs, mise en service espérée en 2028",
+      "voice": "Troisième info, ton travail. Lundi, Eramet Comilog et la zone économique de Nkok ont signé un accord. Objectif : construire une usine qui transforme le manganèse sur place, au lieu de l'envoyer brut à l'étranger. L'investissement est d'environ 24 milliards de francs. Une centaine d'emplois directs sont prévus, pour une mise en service espérée en 2028.",
+      "cover": "MANGANÈSE : UNE USINE À NKOK"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04c.jpg",
+      "credit": "Photo : Gabonreview · 10/12/2026",
+      "focus": [
+        0.5,
+        0.42
+      ],
+      "images": [
+        "shots/04b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Présidence de la République · 10/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "kicker": "4 · TON LOGEMENT",
+      "headline": "5 000 LOGEMENTS\nEN PROJET ?",
+      "problem": "Se loger coûte cher, et les soins du cœur manquent",
+      "clear": "Hôpital AVC à Port-Gentil : projets, pas contrats",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Quatrième info, ton logement. Le président Brice Clotaire Oligui Nguema a reçu des investisseurs italiens. Ils proposent de construire 5 000 logements, une usine de concentré de tomate et un hôpital pour les AVC et les maladies du cœur. Le président suggère Port-Gentil pour cet hôpital. Pour l'instant, ce sont des projets, pas encore des contrats signés.",
+      "cover": "ITALIE : 5 000 LOGEMENTS ?"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05b.jpg",
+      "credit": "Photo : Gabonactu · 14/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "images": [
+        "shots/05.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP Gabon · 14/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "kicker": "5 · LE FOOT",
+      "headline": "FÉGAFOOT :\nRECOURS REJETÉ",
+      "problem": "Un recours contestait l'élection à la Fégafoot",
+      "clear": "La Cour dit non : le processus peut continuer",
+      "voice": "Cinquième info, le foot. Lundi, la Cour constitutionnelle a rejeté le recours de Christian Gabin Nzogho Mintsa. Il contestait le processus électoral de la Fédération gabonaise de football. Pour la Cour, rien ne montre un problème assez grave pour qu'elle intervienne. Le processus électoral de la Fégafoot peut donc continuer.",
+      "cover": "FÉGAFOOT : RECOURS REJETÉ"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Carburant : SOS Consommateurs Gabon (président Christian Richard Abiaghe Ngomo) demande d'encadrer la hausse prévue en janvier 2027 (essence de 595 à 795 FCFA, gazole de 575 à 775 FCFA le litre) : tarif social pour le transport scolaire, renforcement de la Compagnie nationale de transport, contrôle des prix, comité de suivi : https://agpgabon.ga/gabon-christian-richard-abiaghe-ngomo-appelle-les-pouvoirs-publics-a-encadrer-la-hausse-du-prix-du-carburant/ (15/12/2026) | https://afreeque.com/fr/news/sos-consommateurs-gabon-appelle-a-encadrer-la-hausse-des-carburants (15/12/2026)",
+    "Santé : date butoir du mardi 15/12/2026 fixée par le ministère de la Santé pour réorganiser les pharmacies hospitalières (approvisionnement régulier, médicaments essentiels, gestion des stocks, dispensation nominative) afin que les patients n'achètent plus dehors : https://www.gabonreview.com/medicaments-a-lhopital-le-ministere-de-la-sante-veut-en-finir-avec-la-course-aux-officines/ | https://gabonmediatime.com/gabon-le-gouvernement-donne-jusquau-15-decembre-pour-reorganiser-les-pharmacies-hospitalieres/ | L'Union (https://zurl.co/ka8Kn, 24/11/2026)",
+    "Industrie : protocole d'accord signé le lundi 14/12/2026 entre Eramet Comilog et GSEZ pour une usine d'oxyde de manganèse de 60 000 t/an sur 3 ha à Nkok, environ 40 millions de dollars (≈ 24 milliards FCFA), une centaine d'emplois directs, décision d'investissement au 1er semestre 2027, mise en service au 2nd semestre 2028 : https://www.gabonreview.com/manganese-eramet-comilog-et-gsez-scellent-un-accord-pour-implanter-une-usine-de-transformation-a-nkok/ | https://gabonmediatime.com/nkok-eramet-comilog-avance-sur-sa-future-usine-doxyde-de-manganese-de-60-000-tonnes-an/ | https://www.union.sonapresse.com/fr/industrie-eramet-comilog-va-construire-une-usine-de-production-doxyde-de-manganese-nkok",
+    "Chef de l'État : Brice Clotaire Oligui Nguema reçoit au palais Rénovation une délégation d'investisseurs italiens conduite par le ministre de l'Agriculture Pacôme Kossy (audience des 9-10/12/2026, relayée le 14/12/2026 par AGI) : filière tomate et concentré, poulets de chair, hôpital AVC et maladies cardiovasculaires (Port-Gentil suggéré), 5 000 logements, gestion du Palais des congrès : https://www.africa-newsroom.com/press/gabonitalie--de-nouvelles-perspectives-dinvestissement-dans-des-secteurs-prioritaires?lang=fr (communiqué de la Présidence) | https://www.gabonreview.com/gabon-italie-5-000-logements-et-des-investissements-agricoles-en-perspective/ | https://www.agi.it/maeci/fr/news/2026-12-14/italie-gabon-sante-agriculture-40418480/",
+    "Football : décision n°032/CC du lundi 14/12/2026 de la Cour constitutionnelle, qui juge recevable mais rejette au fond le recours de Christian Gabin Nzogho Mintsa contre le processus électoral de la Fégafoot : https://agpgabon.ga/football-fegafoot-le-recours-de-christian-gabin-nzogho-mintsa-rejete-au-fond-par-la-cour-constitutionnelle/ | https://gabonactu.com/blog/2026/12/14/fegafoot-la-cour-constitutionnelle-rejette-au-fond-le-recours-de-christian-gabin-nzogho-mintsa/"
+  ],
+  "credits": "Photos : AGP Gabon (Christian Richard Abiaghe Ngomo ; Cour constitutionnelle), Gabonreview (pharmacie ; signature Eramet Comilog-GSEZ ; audience présidentielle), Gabon Media Time (CHU d'Owendo), L'Union (signature Eramet Comilog-GSEZ), Présidence de la République (photo de groupe), Gabonactu (Cour constitutionnelle)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #Sante #Manganese #Nkok #Fegafoot"
+}

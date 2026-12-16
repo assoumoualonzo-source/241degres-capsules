@@ -1,0 +1,79 @@
+{
+  "type": "short",
+  "date": "16 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Conseil des ministres du 15/12/2026 : Oligui Nguema menace de suppression les agences publiques qui ratent leurs objectifs en 2027",
+  "cover_title": "AGENCES :\nRÉSULTATS OU\nSUPPRESSION",
+  "cover_name": "Brice Clotaire Oligui Nguema · Président",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : L'Union · 01/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "AGENCES :\nRÉSULTATS\nEXIGÉS !",
+      "headline_size": 136,
+      "voice": "Oligui Nguema prévient les agences publiques : des résultats en 2027, ou la suppression. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 16/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "OBJECTIFS\nRATÉS ?",
+      "voice": "Mardi, en Conseil des ministres, le président a fixé la règle. Les ministres doivent mettre en place des contrats de performance. Toute agence publique qui rate ses objectifs en 2027 sera visée par une procédure de suppression."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gmt_cm.jpg",
+      "credit": "Photo : Gabon Media Time · 16/12/2026",
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "images": [
+        "shots/agp_cm.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 16/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.55
+        ]
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "FINI LES\nPRIMES AUTO ?",
+      "problem": "L'État encaisse trop peu, primes données d'office",
+      "clear": "Agences évaluées en 2027, primes selon les résultats",
+      "voice": "Pour toi, l'enjeu, c'est l'argent public. Le président regrette que l'État encaisse trop peu d'impôts et de taxes. Les primes des régies financières devront récompenser de vrais résultats. Et pour 2027, un seul mot d'ordre : la performance."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Communiqué final du Conseil des ministres du mardi 15/12/2026 (présidé par Brice Clotaire Oligui Nguema) : contrats de performance pour les agences publiques, procédure de suppression pour toute agence qui n'atteint pas ses objectifs en 2027, primes des régies financières liées à une performance réelle : https://gabonmediatime.com/gabon-communique-final-du-conseil-des-ministres-du-15-decembre-2026/ | https://agpgabon.ga/communique-final-du-conseil-des-ministres-du-mardi-15-decembre-2026/",
+    "Photos : Brice Clotaire Oligui Nguema (L'Union, 01/12/2026) : https://www.union.sonapresse.com/fr/dubai-brice-clotaire-oligui-nguema-distingue-par-laebs-2026 | Conseil des ministres (Gabon Media Time et AGP, 16/12/2026)"
+  ],
+  "credits": "Photos : L'Union (Brice Clotaire Oligui Nguema, 01/12/2026), Gabon Media Time et AGP / Communication présidentielle (Conseil des ministres, 16/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #ConseilDesMinistres #OliguiNguema #AgencesPubliques #Performance"
+}

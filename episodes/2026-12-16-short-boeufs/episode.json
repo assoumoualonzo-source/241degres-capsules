@@ -1,0 +1,79 @@
+{
+  "type": "short",
+  "date": "16 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "AGROPAG : Raymond Ndong Sima dément la disparition des bœufs de Ntoum",
+  "cover_title": "LES BŒUFS DE\nNTOUM ONT\nDISPARU ?",
+  "cover_name": "Raymond Ndong Sima · PCA d'AGROPAG",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 14/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "BŒUFS :\nIL DÉMENT !",
+      "headline_size": 136,
+      "voice": "Les bœufs d'Agropag à Ntoum ont-ils disparu ? Raymond Ndong Sima répond. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Raymond Ndong Sima",
+        "role": "Président du conseil d'administration d'AGROPAG",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 14/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "« PAS DE\nDISPARITION »",
+      "voice": "Le patron du conseil d'administration d'Agropag a emmené la presse à Ntoum. Son message : non, les bœufs n'ont pas disparu. Le site compte aujourd'hui entre cent dix et cent quinze bêtes. Il se dit surpris et déçu par ces rumeurs."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/agp_50.jpg",
+      "credit": "Photo : AGP · 14/12/2026",
+      "focus": [
+        0.4,
+        0.6
+      ],
+      "images": [
+        "shots/agp_48.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 14/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.45
+        ]
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "CE QU'IL\nRECONNAÎT",
+      "problem": "Pas d'herbe en 2025 : bêtes déplacées, des pertes",
+      "clear": "Près de 5 000 poulets de chair en vente fin décembre",
+      "voice": "Il reconnaît des pertes. En 2025, faute d'herbe, soixante-dix à quatre-vingts bœufs ont été envoyés dans le Woleu-Ntem. Une cinquantaine y sont encore recensés. Et pour les fêtes, la ferme annonce près de cinq mille poulets de chair, en vente fin décembre."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Visite de presse à Ntoum : Raymond Ndong Sima, PCA d'AGROPAG, dément la disparition du cheptel bovin ; 1 000 vaches importées du Brésil (200 à Ntoum, 800 à Ndendé), 70 à 80 transférées dans le Woleu-Ntem après le manque d'herbe de 2025, 110 à 115 bovins aujourd'hui à Ntoum, une cinquantaine dans le Woleu-Ntem, près de 5 000 poulets de chair en vente fin décembre : https://agpgabon.ga/gabon-elevage-il-ny-a-pas-de-disparition-du-cheptel-bovin-sur-le-site-de-ntoum-dixit-raymond-ndong-sima/ (14/12/2026) | https://gabonmediatime.com/agropag-raymond-ndong-sima-dement-la-disparition-du-cheptel-bovin-a-ntoum/ (15/12/2026)",
+    "Photos : Raymond Ndong Sima et le troupeau de Ntoum (AGP, 14/12/2026) : https://agpgabon.ga/gabon-elevage-il-ny-a-pas-de-disparition-du-cheptel-bovin-sur-le-site-de-ntoum-dixit-raymond-ndong-sima/"
+  ],
+  "credits": "Photos : AGP (Raymond Ndong Sima et le troupeau de Ntoum, 14/12/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #AGROPAG #Ntoum #Elevage #NdongSima #SouveraineteAlimentaire"
+}

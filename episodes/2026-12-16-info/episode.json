@@ -1,0 +1,169 @@
+{
+  "type": "info",
+  "date": "16 DÉC. 2026",
+  "title": "CNAMGS : 80 milliards de dettes, carburant : Oligui Nguema confirme les +200 F et veut surveiller les prix, février devient le mois du cœur, une loi pour protéger l'iboga, la E-League au Dôme d'Angondjé : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabon Media Time · archives",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "kicker": "1 · TA SANTÉ",
+      "headline": "CNAMGS :\nDETTE GÉANTE",
+      "problem": "Plus de 80 milliards de dettes : tes soins sont menacés",
+      "clear": "Plan de sauvetage : faire payer l'État et les patrons",
+      "voice": "Première info, ta santé. La C N A M G S, la caisse qui paie une partie de tes soins, est à bout de souffle. Ses dettes dépassent 80 milliards de francs. En cause : des cotisations pas payées, par l'État et des entreprises. Le gouvernement lance un plan de sauvetage, pour que les hôpitaux et les pharmacies soient payés.",
+      "cover": "CNAMGS : 80 MILLIARDS DE DETTES"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/p5.jpg",
+      "credit": "Photo : Gabonreview · 16/12/2026",
+      "focus": [
+        0.33,
+        0.35
+      ],
+      "images": [
+        "shots/02.jpg",
+        "shots/p2.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonactu · 16/12/2026",
+        "Photo : Gabon Media Time · 16/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.45
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "kicker": "2 · TON PORTE-MONNAIE",
+      "headline": "CARBURANT :\n+200 F CONFIRMÉ",
+      "problem": "Taxis, bus, marché : tout peut coûter plus cher en janvier",
+      "clear": "L'État doit surveiller les prix des taxis et des transports",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Deuxième info, ton porte-monnaie. En Conseil des ministres, le président Brice Clotaire Oligui Nguema a confirmé la hausse de 200 francs par litre d'essence et de gasoil au 1er janvier. Il demande au gouvernement de surveiller les prix des taxis, des transports et ton pouvoir d'achat. Selon lui, l'État ne supprime pas son aide aux carburants.",
+      "cover": "CARBURANT : +200 F CONFIRMÉ"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabon Media Time · 16/12/2026",
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1631815587646-b85a1bb027e1?w=2400&q=85"
+      ],
+      "image_credits": [
+        ""
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "kicker": "3 · TON CŒUR",
+      "headline": "FÉVRIER :\nLE MOIS DU CŒUR",
+      "problem": "1 Gabonais sur 3 de plus de 30 ans a trop de tension",
+      "clear": "Chaque février : prévention et dépistage des maladies du cœur",
+      "voice": "Troisième info, ton cœur. Désormais, février sera chaque année le mois national contre les maladies du cœur. Le but : prévenir, dépister tôt et mieux soigner. Selon les chiffres cités par le gouvernement, un Gabonais sur trois de plus de 30 ans a trop de tension. Alors pense à faire contrôler la tienne.",
+      "cover": "FÉVRIER : LE MOIS DU CŒUR"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04b.jpg",
+      "credit": "Photo : Gabonactu · 16/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "images": [
+        "shots/04.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 16/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.4
+        ]
+      ],
+      "kicker": "4 · LE PATRIMOINE",
+      "headline": "IBOGA : LA LOI\nPOUR LE PROTÉGER",
+      "problem": "Trafic et vol des savoirs : l'iboga attire les convoitises",
+      "clear": "Autorisation obligatoire pour récolter, vendre ou exporter",
+      "voice": "Quatrième info, notre patrimoine. Le gouvernement a adopté un projet de loi pour protéger l'iboga, plante emblématique du Gabon. Le but : stopper le trafic et le vol de nos savoirs traditionnels. Pour cultiver, récolter, transformer ou exporter l'iboga, il faudra une autorisation. Et des sanctions sont prévues contre les fraudeurs.",
+      "cover": "IBOGA : UNE LOI POUR LE PROTÉGER"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonactu · 15/12/2026",
+      "focus": [
+        0.42,
+        0.5
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1560419284-6c2d2b5e0483?w=2400&q=85"
+      ],
+      "image_credits": [
+        ""
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "kicker": "5 · TES LOISIRS",
+      "headline": "JEUX VIDÉO :\nLA E-LEAGUE",
+      "problem": "Le jeu vidéo attire les jeunes et crée des métiers",
+      "clear": "Du 21 au 24 déc. au Dôme d'Angondjé",
+      "voice": "Cinquième info, tes loisirs. La i-ligue revient du 21 au 24 décembre au Dôme d'Angondjé. C'est le tournoi de jeux vidéo de Mouv Africa : sur console, sur mobile et en rétro. Il y aura même un jeu créé au Gabon. À la clé : jusqu'à 3 millions 450 000 francs de gains. L'inscription se fait par QR code.",
+      "cover": "JEUX VIDÉO : LA E-LEAGUE AU DÔME"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Santé : Conseil des ministres du mardi 15/12/2026, rapport de la task-force sur la CNAMGS : dette courante cumulée de 80,45 milliards FCFA au 31/12/2025, déficit prévisionnel de 15,3 milliards en 2026, créances non recouvrées sur l'État et les entreprises, feuille de route en quatre axes (gouvernance, recouvrement des cotisations, récupération des créances, apurement de la dette) : https://gabonmediatime.com/gabon-la-cnamgs-asphyxiee-par-une-dette-colossale-de-8045-milliards-de-fcfa/ (16/12/2026) | https://www.gabonreview.com/cnamgs-8045-milliards-de-fcfa-de-dette-le-gouvernement-face-a-lurgence-du-redressement/ (16/12/2026)",
+    "Chef de l'État / carburant : au Conseil des ministres du 15/12/2026, Brice Clotaire Oligui Nguema confirme la hausse de 200 FCFA par litre d'essence et de gasoil au 1er janvier 2027, demande un dispositif de suivi (tarifs des taxis et transports en commun, coûts de transport, pouvoir d'achat) et rappelle que la hausse n'est pas une suppression de la subvention : https://gabonmediatime.com/gabon-la-hausse-de-200-fcfa-du-litre-de-carburant-confirmee-pour-le-1er-janvier-2027/ (16/12/2026) | https://gabonactu.com/blog/2026/12/16/hausse-des-prix-des-carburants-un-dispositif-de-suivi-pour-en-attenuer-les-effets-conseil-des-ministres/ (16/12/2026) | communiqué final : https://agpgabon.ga/communique-final-du-conseil-des-ministres-du-mardi-15-decembre-2026/",
+    "Santé publique : le Conseil des ministres du 15/12/2026 institue février « Mois national des maladies cardiovasculaires » (prévention, dépistage précoce, prise en charge) ; chiffres OMS cités par le communiqué : environ 33 % des Gabonais de plus de 30 ans hypertendus, 10 % diabétiques : https://gabonactu.com/blog/2026/12/16/lutte-contre-les-maladies-du-coeur-le-mois-de-fevrier-desormais-entierement-dedie/ (16/12/2026) | https://gabonmediatime.com/gabon-fevrier-mois-desormais-dedie-a-la-lutte-contre-les-maladies-cardiovasculaires/ (16/12/2026)",
+    "Patrimoine : projet de loi adopté le 15/12/2026 portant reconnaissance, protection et valorisation de l'iboga (Tabernanthe iboga) comme patrimoine culturel national : autorisation préalable pour culture, collecte, transformation, exportation et commerce, certification d'origine, traçabilité, sanctions, commission interministérielle et Fonds souverain de l'iboga : https://www.gabonreview.com/iboga-le-gabon-veut-verrouiller-la-protection-de-son-tresor-vegetal/ (16/12/2026) | https://gabonactu.com/blog/2026/12/16/iboga-vers-un-controle-renforce-de-lexploitation-le-trafic-et-la-biopiraterie/ (16/12/2026)",
+    "Loisirs : 5e édition de la E-League (« Level 5 ») de Moov Africa Gabon Telecom du 21 au 24/12/2026 au Dôme d'Angondjé : console, mobile, rétro et un jeu créé au Gabon (« Grande Garame »), jusqu'à 3 450 000 FCFA de gains, inscriptions par QR code : https://gabonactu.com/blog/2026/12/15/gabon-la-e-league-rendez-vous-du-jeu-video-revient-du-21-au-24-decembre-pour-sa-cinquieme-edition/ (15/12/2026) | https://gabonmediatime.com/magt-e-league-level-5-du-21-au-24-decembre-au-dome/ (16/12/2026)"
+  ],
+  "credits": "Photos : Gabon Media Time (siège de la CNAMGS, archives ; Conseil des ministres ; illustration cœur), Gabonreview (Brice Clotaire Oligui Nguema au Conseil des ministres ; iboga), Gabonactu (station-service ; iboga ; affiche E-League), Unsplash (CDC ; Fredrick Tendong)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CNAMGS #Carburant #ConseilDesMinistres #Iboga #ELeague"
+}

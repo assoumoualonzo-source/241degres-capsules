@@ -1,0 +1,63 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "17 DÉC. 2026",
+  "title": "Sikôlo'o, la BD gabonaise signée par une mère et sa fille, en dédicace ce samedi 19 décembre au Géant CKDO de Libreville 📚🇬🇦",
+  "cover_title": "BD GABONAISE\nMÈRE ET FILLE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1607081758973-b85919737e26?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "UNE BD\nMÈRE ET\nFILLE",
+      "voice": "Une BD cent pour cent gabonaise, écrite par une mère et sa fille. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabon Media Time · 16/12/2026",
+      "kicker": "SAMEDI 19",
+      "headline": "NGOUO BELA\n& SA FILLE",
+      "voice": "Elle s'appelle Sikolo-o. Derrière, l'entrepreneure Ngouo Béla et sa fille Keybryd-Garcya Um Mboulou, élève ingénieure en agroécologie. Elles signent leurs livres ce samedi 19 décembre à Libreville.",
+      "image": "https://images.unsplash.com/photo-1607081758973-b85919737e26?w=2400&q=85"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "source": "Gabonreview · 07/12/2025",
+      "kicker": "LA BD",
+      "headline": "2 TOMES\n+ 1 SPÉCIAL",
+      "voice": "Deux tomes et une édition spéciale, sur le harcèlement à l'école, le cyberharcèlement et l'environnement. Le tome 1 est même homologué par l'IPN pour le secondaire.",
+      "image": "https://images.unsplash.com/photo-1590808233940-e2da37f58d8a?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1590808233940-e2da37f58d8a?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Une BD gabonaise sur le harcèlement et la nature",
+      "clear": "Samedi 19/12, dès 10 h, Géant CKDO, Libreville",
+      "voice": "C'est ce samedi 19 décembre, dès 10 heures, au Géant CKDO de Libreville. Une belle idée de cadeau de Noël pour les jeunes."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1661962243760-155949152d95?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (dédicace du 19/12, autrices, contenu) : Gabon Media Time, « Gabon : La bande dessinée gabonaise «SIKÔLO'O» s'invite au Géant CKDO pour une séance de dédicace avant Noël », 16/12/2026 : https://gabonmediatime.com/gabon-la-bande-dessinee-gabonaise-sikoloo-sinvite-au-geant-ckdo-pour-une-seance-de-dedicace-avant-noel/",
+    "Photo et infos (tome 2, homologation IPN du tome 1) : Gabonreview, « Sikôlo'o : quand la bande dessinée gabonaise trace les chemins de l'excellence », 07/12/2025 : https://www.gabonreview.com/sikoloo-quand-la-bande-dessinee-gabonaise-trace-les-chemins-de-lexcellence/"
+  ],
+  "credits": "Photos des articles : Gabon Media Time (les autrices et les couvertures), Gabonreview (couverture du tome 2). Photos d'illustration : Unsplash (Tamanna Rumee, Lucas George Wendt, Olga Prudnikova).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #BDGabonaise #Sikoloo #BandeDessinée #pourtoi",
+  "cover_shot_scene": 1
+}

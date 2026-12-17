@@ -1,0 +1,117 @@
+{
+  "type": "info",
+  "date": "17 DÉC. 2026",
+  "title": "Poulet gabonais en vente dès le 24 décembre, Ndjolé privée de courant depuis deux semaines, Oligui Nguema récompense 9 nouveaux agrégés en médecine, Trésorpay et GADIWA pour payer l'État en numérique, Sénat : le gouvernement dément toute hausse du nombre de sièges : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabonreview · 13/12/2026",
+      "focus": [0.42, 0.45],
+      "images": ["shots/01b.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 26/11/2026"],
+      "image_focus": [[0.5, 0.45]],
+      "kicker": "1 · TON ASSIETTE",
+      "headline": "POULET GABONAIS :\nLE 24 DÉCEMBRE",
+      "problem": "Le 1er janvier 2027, fin des poulets de chair importés",
+      "clear": "Les premiers poulets gabonais en vente dès le 24 décembre",
+      "voice": "Première info, ton assiette. Le poulet de chair produit au Gabon arrive. Selon le ministre de l'Agriculture, Pacôme Kossy, les premiers poulets gabonais seront vendus dès le 24 décembre. Et le 1er janvier 2027, le Gabon arrête d'importer ce poulet. Le but : manger local, créer des emplois et garder notre argent au pays.",
+      "cover": "POULET GABONAIS DÈS LE 24 DÉC."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabon Media Time · 17/12/2026",
+      "focus": [0.6, 0.55],
+      "images": ["shots/02b.jpg"],
+      "image_credits": ["Photo : Gabonreview · archives"],
+      "image_focus": [[0.25, 0.5]],
+      "kicker": "2 · L'ÉLECTRICITÉ",
+      "headline": "NDJOLÉ :\nPRIVÉE DE COURANT",
+      "problem": "Deux semaines de coupures : des habitants ont barré la route",
+      "clear": "La SEEG répare un groupe électrogène de la centrale",
+      "voice": "Deuxième info, l'électricité. À Ndjolé, des habitants dénoncent deux semaines de coupures de courant. Ils ont même barré la route. La S E E G explique que deux groupes électrogènes de la centrale sont en panne. Ses équipes réparent un premier groupe, et promettent un retour progressif du courant dans les prochaines heures.",
+      "cover": "NDJOLÉ : PRIVÉE DE COURANT"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabonactu · 16/12/2026",
+      "focus": [0.6, 0.45],
+      "images": ["shots/03b.jpg", "shots/03c.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 16/12/2026", "Photo : Gabonactu · 16/12/2026"],
+      "image_focus": [[0.45, 0.5], [0.6, 0.5]],
+      "kicker": "3 · LA MÉDECINE",
+      "headline": "9 NOUVEAUX PROFS\nDE MÉDECINE",
+      "problem": "Des provinces manquent encore de médecins qualifiés",
+      "clear": "Une villa, une voiture et des terrains pour les 9 agrégés",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Troisième info, la médecine. Le président Brice Clotaire Oligui Nguema a reçu les neuf nouveaux agrégés gabonais en sciences de la santé : huit femmes et un homme, qui forment les futurs médecins. Il leur a offert une villa, un véhicule et des terrains. Il leur demande de soigner aussi dans les provinces où il manque des médecins.",
+      "cover": "9 MÉDECINS AGRÉGÉS RÉCOMPENSÉS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabon Media Time · 17/12/2026",
+      "focus": [0.5, 0.4],
+      "kicker": "4 · L'ARGENT PUBLIC",
+      "headline": "PAYER L'ÉTAT\nEN NUMÉRIQUE",
+      "problem": "L'État veut encaisser et payer sans papier",
+      "clear": "GADIWA : un portefeuille électronique pour les citoyens",
+      "voice": "Quatrième info, l'argent public. Le gouvernement crée Trésor-pé et Gadiwa. Trésor-pé, c'est une plateforme pour encaisser l'argent dû à l'État et payer ses dépenses. Gadiwa sera un portefeuille électronique pour les citoyens. Le but : moderniser l'administration avec le numérique. Mais la date de lancement et le mode d'emploi ne sont pas encore connus.",
+      "cover": "TRÉSORPAY, GADIWA : C'EST QUOI ?"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonreview · archives",
+      "focus": [0.33, 0.35],
+      "images": ["shots/05b.jpg"],
+      "image_credits": ["Photo : Gabonactu · 17/12/2026"],
+      "image_focus": [[0.5, 0.5]],
+      "kicker": "5 · LA POLITIQUE",
+      "headline": "SÉNAT : AUCUN\nSIÈGE EN PLUS",
+      "problem": "Polémique sur les réseaux : le Sénat passe-t-il à 70 sièges ?",
+      "clear": "Le chiffre de 70 vient de lois votées en 2025",
+      "lower_third": {
+        "name": "Emmanuel Eyeghe Nze",
+        "role": "Porte-parole du gouvernement",
+        "at": 4.5
+      },
+      "voice": "Cinquième info, la politique. Sur les réseaux, beaucoup ont cru que le Sénat passait de 52 à 70 sénateurs. Le porte-parole du gouvernement, Emmanuel Eyeghe Nze, dément : aucun nouveau siège n'a été créé. Le chiffre de 70 vient de lois votées en 2025, et les sénatoriales de 2025 se sont déjà faites avec ce nombre.",
+      "cover": "SÉNAT : AUCUN SIÈGE EN PLUS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Alimentation : le ministre de l'Agriculture Pacôme Kossy présente le 17/12/2026 le Plan opérationnel d'urgence de la filière avicole (Poufa) ; premiers poulets de chair « made in Gabon » en vente annoncés pour le 24 décembre, arrêt des importations de poulets de chair au 1er janvier 2027 : https://www.gabonreview.com/poulets-de-chair-pacome-kossy-sonne-la-riposte-aux-importations-avec-le-poufa/ (17/12/2026) | https://gabonmediatime.com/poulet-de-chair-local-le-gouvernement-promet-le-kg-a-1-350-fcfa-a-la-ferme-et-a-1-750-fcfa-apres-abattage/ (26/11/2026)",
+    "Électricité : à Ndjolé, des habitants barrent la route et dénoncent deux semaines de privation d'électricité ; communiqué de la SEEG du 17/12/2026 : indisponibilité des groupes G3 et G4 de la centrale thermique, remise en exploitation du groupe G3 « dans les prochaines heures » : https://gabonmediatime.com/ndjole-route-barree-des-habitants-denoncent-deux-semaines-de-privation-delectricite/ (17/12/2026) | https://gabonactu.com/blog/2026/12/17/perturbations-de-la-fourniture-delectricite-a-ndjole-la-seeg-mobilisee-pour-un-retour-a-la-normale/ (communiqué SEEG, 17/12/2026)",
+    "Chef de l'État / médecine : le 16/12/2026, Brice Clotaire Oligui Nguema reçoit les neuf Gabonais (huit femmes, un homme) admis au 23e concours d'agrégation des sciences de la santé du CAMES ; une villa, un véhicule et des parcelles avec titres fonciers ; appel à former les futurs médecins et à servir dans les provinces : https://gabonactu.com/blog/2026/12/16/cames-2026-oligui-nguema-recompense-les-neuf-nouveaux-agreges-gabonais/ (16/12/2026) | https://www.gabonreview.com/cames-une-villa-un-vehicule-et-des-terrains-titres-pour-les-neuf-nouveaux-agreges-gabonais/ (17/12/2026) | https://gabonmediatime.com/cames-oligui-nguema-offre-une-villa-un-vehicule-et-sept-parcelles-aux-nouveaux-agreges-gabonais/ (16/12/2026)",
+    "Finances publiques : projet de décret adopté en Conseil des ministres le 15/12/2026 créant Trésorpay (encaissement des recettes publiques et paiement des dépenses de l'État) et GADIWA (portefeuille électronique citoyen), interopérables avec le SIGFiP ; date de mise en service non précisée : https://gabonactu.com/blog/2026/12/17/tresorpay-et-gadiwa-les-nouveaux-visages-du-paiement-public/ (17/12/2026) | https://gabonmediatime.com/gabon-letat-lance-tresorpay-et-le-portefeuille-citoyen-gadiwa-pour-accelerer-la-dematerialisation/ (17/12/2026)",
+    "Institutions : communiqué du porte-parole du gouvernement Emmanuel Eyeghe Nze (17/12/2026) : le passage de 52 à 70 sénateurs découle de la loi organique n°001/2025 du 19 janvier 2025 (article 247 du Code électoral) et de la loi n°020/2025 du 27 juin 2025, pas du Conseil des ministres du 15/12/2026 : https://www.gabonreview.com/senat-le-gouvernement-recuse-toute-nouvelle-augmentation-du-nombre-de-senateurs/ (17/12/2026) | https://gabonactu.com/blog/2026/12/17/senat-pas-un-siege-de-plus-assure-le-gouvernement/ (17/12/2026)"
+  ],
+  "credits": "Photos : Gabonreview (ferme avicole du Poufa ; agents de la SEEG, archives ; Emmanuel Eyeghe Nze, archives), Gabon Media Time (poulets de chair ; route barrée à Ndjolé ; réception des agrégés ; Trésor public), Gabonactu (réception des agrégés au palais ; Sénat), Unsplash (Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PouletLocal #Ndjole #SEEG #CAMES #Tresorpay #Senat"
+}

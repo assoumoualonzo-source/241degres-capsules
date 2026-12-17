@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "17 DÉC. 2026",
+  "title": "Surpopulation carcérale : Lionel Engonga (SOS Prisonniers) dénonce l'absence de sessions criminelles",
+  "cover_style": "portrait",
+  "cover_title": "PRISONS :\n10 ANS SANS\nJUGEMENT ?",
+  "cover_name": "Lionel Engonga · SOS Prisonniers",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 14/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "PRISONS :\n10 ANS SANS\nJUGEMENT ?",
+      "headline_size": 132,
+      "voice": "Au Gabon, des détenus attendent jusqu'à dix ans sans être jugés. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Lionel Engonga",
+        "role": "Président de l'ONG SOS Prisonniers",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 14/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "ZÉRO SESSION\nCRIMINELLE",
+      "voice": "Lionel Engonga préside l'O N G SOS Prisonniers. Lundi, il a alerté : l'an dernier, aucune session criminelle ne s'est tenue. Pourtant, la loi en prévoit quatre par an. Sans procès, des détenus attendent cinq, voire dix ans."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gmt.jpg",
+      "credit": "Photo : Gabon Media Time · 15/12/2026",
+      "focus": [
+        0.56,
+        0.35
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "DES PRISONS\nPLEINES",
+      "problem": "Sans procès, des détenus attendent des années",
+      "clear": "Il demande plus d'audiences et de juges",
+      "voice": "Résultat : des prisons pleines. À Tchibanga, un seul juge d'instruction pour tous les dossiers. Il salue les libérations récentes, mais demande plus d'audiences, plus de juges, et des peines sans prison pour que la détention redevienne l'exception."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Entretien de Lionel Engonga, président de SOS Prisonniers, à l'AGP (14/12/2026) : aucune session criminelle ordinaire en 2025-2026 alors que le Code de procédure pénale en prévoit quatre par an, détenus attendant cinq à dix ans, un seul juge d'instruction à Tchibanga, peines alternatives : https://agpgabon.ga/gabon-surpopulation-carcerale-il-faudrait-multiplier-davantage-les-audiences-dixit-lionel-engonga/",
+    "Reprise et photo : https://gabonmediatime.com/surpopulation-carcerale-lionel-engonga-pointe-labsence-de-sessions-criminelles-et-le-tout-carceral/"
+  ],
+  "credits": "Photos : AGP (Lionel Engonga, 14/12/2026), Gabon Media Time (Lionel Engonga, 15/12/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Prisons #Justice #SOSPrisonniers #DroitsHumains"
+}

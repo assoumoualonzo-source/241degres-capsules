@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "17 DÉC. 2026",
+  "title": "Déchets : le ministre Stanislas Stephen Mouba Olouna interpelle les banques pour financer le recyclage",
+  "cover_style": "portrait",
+  "cover_title": "1 000 TONNES\nDE DÉCHETS\nPAR JOUR !",
+  "cover_name": "S. Stephen Mouba Olouna · Environnement",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 02/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "1 000 TONNES\nDE DÉCHETS\nPAR JOUR !",
+      "headline_size": 130,
+      "voice": "Mille tonnes de déchets par jour à la décharge du Grand Libreville. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Stanislas Stephen Mouba Olouna",
+        "role": "Ministre de l'Environnement et du Climat",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 16/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "BANQUES :\nFINANCEZ !",
+      "voice": "Mercredi, aux Journées de l'économie circulaire, le ministre de l'Environnement, Stanislas Stephen Mouba Olouna, a interpellé les banques et les assurances. Son message : trier et recycler les déchets, c'est une vraie activité, qui rapporte et crée des emplois."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gr.jpg",
+      "credit": "Photo : Gabonreview · 16/12/2026",
+      "focus": [
+        0.44,
+        0.36
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "DES DÉCHETS\nQUI PAIENT ?",
+      "problem": "1 000 tonnes par jour en décharge, hors industrie",
+      "clear": "Recyclage, emplois et crédit pour les projets",
+      "voice": "L'idée : transformer nos ordures en produits de tous les jours. Pour ça, il veut aider les artisans du recyclage, donner plus de moyens aux mairies, et ouvrir le crédit aux porteurs de projets. Une feuille de route doit suivre, avec un suivi régulier."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "JNEC 2026, appel du ministre de l'Environnement et du Climat aux banques et assurances, près de 1 000 tonnes de déchets par jour en décharge dans le Grand Libreville (hors déchets industriels), feuille de route avec suivi à 3 et 6 mois (16/12/2026) : https://agpgabon.ga/gabon-valorisation-des-dechets-mouba-olouna-interpelle-les-banques/",
+    "Même déclaration et chiffre (16/12/2026) : https://www.gabonreview.com/gestion-des-dechets-le-pari-de-stanislas-stephen-mouba-pour-structurer-une-nouvelle-filiere-economique/",
+    "Photo portrait (archive) : https://gabonmediatime.com/trophees-gabon-rse-2026-stephen-olouna-mouba-appelle-les-entreprises-a-depasser-la-logique-des-dons/"
+  ],
+  "credits": "Photos : Gabon Media Time (le ministre, 02/12/2026), Gabonreview (visite des stands des JNEC, 16/12/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Déchets #Recyclage #EconomieCirculaire #JNEC2026"
+}

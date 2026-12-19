@@ -1,0 +1,122 @@
+{
+  "type": "info",
+  "date": "19 DÉC. 2026",
+  "title": "Huiles Cuisin'Or retirées du marché par l'Agasa, droit de grève : les syndicats exigent le retrait du projet de loi, l'Assemblée nationale baisse le budget 2027 et alerte le gouvernement, Oligui Nguema reçoit les ambassadeurs de Corée du Sud et de Russie, Fégafoot : Pierre-Alain Mounguengui réélu : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabonreview · 18/12/2026",
+      "focus": [0.5, 0.45],
+      "images": ["shots/01b.jpg"],
+      "image_credits": ["Photo : Gabonactu · 18/12/2026"],
+      "image_focus": [[0.5, 0.5]],
+      "kicker": "1 · TA SANTÉ",
+      "headline": "HUILE CUISIN'OR :\nRETIRÉE DU MARCHÉ",
+      "problem": "Trop de cuivre et de fer : un risque pour le foie, les reins, le cœur",
+      "clear": "L'Agasa ordonne le retrait et le rappel dans tout le pays",
+      "voice": "Première info, ta santé. L'Agasa, l'agence qui contrôle ce que tu manges, retire du marché toutes les huiles Cuisinor. Ses analyses ont trouvé 166 fois trop de cuivre, et aussi trop de fer. À la longue, ça peut abîmer le foie, les reins et le cœur. Olam Palm Gabon, qui fabrique cette huile, dit faire ses propres vérifications.",
+      "cover": "HUILE CUISIN'OR RETIRÉE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabon Media Time · 18/12/2026",
+      "focus": [0.45, 0.4],
+      "kicker": "2 · TON TRAVAIL",
+      "headline": "DROIT DE GRÈVE :\nRETRAIT EXIGÉ",
+      "problem": "Le projet limite les jours de grève et permet de licencier",
+      "clear": "Pétrole, mines, eau, banques : les syndicats font front",
+      "voice": "Deuxième info, ton travail. Des syndicats du pétrole, des mines, de l'eau, de l'électricité et des banques s'unissent. Ils exigent le retrait du projet de loi sur le droit de grève. Ce texte limiterait les jours de grève et permettrait de licencier pour faute lourde. Il n'a pas été adopté en Conseil des ministres, mais les syndicats craignent une ordonnance.",
+      "cover": "DROIT DE GRÈVE : RETRAIT EXIGÉ"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabonactu · 18/12/2026",
+      "focus": [0.5, 0.22],
+      "images": ["shots/03b.jpg"],
+      "image_credits": ["Photo : AGP · 18/12/2026"],
+      "image_focus": [[0.5, 0.45]],
+      "kicker": "3 · L'ASSEMBLÉE",
+      "headline": "BUDGET 2027 :\nREVU À LA BAISSE",
+      "problem": "Déguerpis, jeunes, inondations, immigration : les députés alertent",
+      "clear": "Ils réclament un bilan des familles déguerpies et relogées",
+      "lower_third": {
+        "name": "Régis Onanga Ndiaye",
+        "role": "Président de l'Assemblée nationale",
+        "at": 4.0
+      },
+      "voice": "Troisième info, l'Assemblée nationale. Les députés ont fini leur session. Ils ont voté le budget 2027, baissé de près de 225 milliards de francs. Leur président, Régis Onanga Ndiaye, demande des réponses au gouvernement sur les déguerpis, les jeunes, les inondations et l'immigration clandestine. Pour les déguerpis, il veut un bilan des familles touchées, des indemnisations et des relogements.",
+      "cover": "BUDGET 2027 REVU À LA BAISSE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabon Media Time · 18/12/2026",
+      "focus": [0.66, 0.4],
+      "images": ["shots/04b.jpg"],
+      "image_credits": ["Photo : Présidence de la République · 18/12/2026"],
+      "image_focus": [[0.5, 0.45]],
+      "kicker": "4 · LA DIPLOMATIE",
+      "headline": "DEUX NOUVEAUX\nAMBASSADEURS",
+      "problem": "La Corée du Sud et la Russie ont un nouvel ambassadeur au Gabon",
+      "clear": "Au menu : économie, investissements, formation, culture",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Quatrième info, la diplomatie. Vendredi, le président Brice Clotaire Oligui Nguema a reçu deux nouveaux ambassadeurs : Kang Hèng-gou pour la Corée du Sud, et Guéorgui Tchépik pour la Russie. Ils ont parlé économie, investissements, formation et échanges culturels. Le chef de l'État dit vouloir s'ouvrir à tous les partenaires pour développer le pays.",
+      "cover": "2 NOUVEAUX AMBASSADEURS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Gabonreview · archives",
+      "focus": [0.52, 0.45],
+      "images": ["shots/05b.jpg"],
+      "image_credits": ["Photo : AGP · 19/12/2026"],
+      "image_focus": [[0.6, 0.6]],
+      "kicker": "5 · LE FOOT",
+      "headline": "FÉGAFOOT :\nMOUNGUENGUI RÉÉLU",
+      "problem": "L'élection a été bloquée des mois par des recours",
+      "clear": "Un 4e mandat d'affilée pour le président sortant",
+      "lower_third": {
+        "name": "Pierre-Alain Mounguengui",
+        "role": "Président de la Fégafoot",
+        "at": 3.0
+      },
+      "voice": "Cinquième info, le foot. Ce samedi à Mouila, Pierre-Alain Mounguengui a été réélu président de la Fégafoot, la fédération de football. Toutes les voix valables sont allées vers lui, aucune pour sa rivale, Liliane Robaky. C'est son quatrième mandat d'affilée. Après des mois de recours, il doit maintenant relancer les championnats et les sélections.",
+      "cover": "FÉGAFOOT : MOUNGUENGUI RÉÉLU"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Santé / alimentation : communiqué de l'Agasa du 18/12/2026 ordonnant le retrait et le rappel de toutes les huiles de marque Cuisin'Or au Gabon ; teneurs en cuivre et en fer à 166 fois et 8 fois les valeurs maximales de référence, acidité non conforme ; risques hépatiques, rénaux et cardiovasculaires en cas de consommation prolongée ; Olam Palm Gabon dit poursuivre les vérifications techniques : https://www.gabonreview.com/huiles-cuisinor-lagasa-ordonne-le-retrait-du-marche-sur-lensemble-du-territoire/ (18/12/2026) | https://gabonactu.com/blog/2026/12/18/agasa-les-huiles-cuisinor-interdites-de-vente/ (18/12/2026) | https://gabonactu.com/blog/2026/12/19/cuisinor-olam-palm-gabon-poursuit-les-verifications-techniques-necessaires-communique/ (communiqué OPG, 18/12/2026)",
+    "Travail : le 18/12/2026 à Libreville, la FOIEE et la FENASYBA créent une coalition syndicale et exigent le retrait définitif du projet de loi encadrant le droit de grève (plafonnement des jours de grève, fichage nominatif des votants, arbitrage préalable obligatoire, licenciement pour faute lourde) ; texte non adopté au Conseil des ministres du 15/12, crainte d'une adoption par ordonnance pendant l'intersession : https://gabonmediatime.com/gabon-la-foiee-et-la-fenasyba-exigent-le-retrait-definitif-du-projet-de-loi-sur-le-droit-de-greve/ (19/12/2026) | https://gabonactu.com/blog/2026/12/18/droit-de-greve-la-coalition-foiee-fenasyba-reclame-le-retrait-definitif-du-projet-de-loi/ (18/12/2026)",
+    "Parlement : clôture de la 2e session ordinaire de l'Assemblée nationale le 18/12/2026 ; 28 projets de loi adoptés sur 46 ; projet de loi de finances 2027 ramené de 6 223,1 à 5 998,5 milliards de FCFA (-224,6 milliards) ; le président Régis Onanga Ndiaye interpelle le gouvernement sur les déguerpissements, la jeunesse, les inondations et l'immigration clandestine : https://gabonactu.com/blog/2026/12/19/cloture-de-la-deuxieme-session-ordinaire-28-textes-adoptes-et-quatre-urgences-soulevees/ (19/12/2026) | https://agpgabon.ga/gabon-assemblee-nationale-28-projets-de-loi-adoptes-et-quatre-preoccupations-nationales-soulevees-a-la-cloture-de-la-2e-session-ordinaire-de-2026/ (18/12/2026)",
+    "Chef de l'État / diplomatie : le 18/12/2026, Brice Clotaire Oligui Nguema reçoit les lettres de créance de Kang Haeng-gu, ambassadeur de la République de Corée, et de Gueorgui Tchepik, ambassadeur de la Fédération de Russie ; échanges sur la coopération économique, les investissements, la formation et les échanges culturels : https://presidence.ga/2026/12/18/diplomatie-le-chef-de-letat-recoit-les-lettres-de-creance-des-ambassadeurs-de-la-republique-de-coree-et-de-la-federation-de-russie/ (communiqué de la présidence, 18/12/2026) | https://gabonmediatime.com/diplomatie-oligui-nguema-recoit-les-lettres-de-creance-des-ambassadeurs-de-coree-du-sud-et-de-russie/ (18/12/2026) | https://agpgabon.ga/gabon-diplomatie-oligui-nguema-recoit-les-lettres-de-creance-des-ambassadeurs-de-coree-du-sud-et-de-russie/ (18/12/2026)",
+    "Football : le 19/12/2026 à Mouila, congrès électif de la Fégafoot ; Pierre-Alain Mounguengui réélu pour un 4e mandat consécutif avec 35 voix sur 37 votants (2 bulletins nuls), aucune voix pour Liliane Robaky : https://agpgabon.ga/gabon-fegafoot-pierre-alain-mounguengui-reelu-pour-un-quatrieme-mandat/ (19/12/2026) | https://www.gabonreview.com/fegafoot-pierre-alain-mounguengui-rempile-pour-un-quatrieme-mandat/ (19/12/2026) | https://gabonmediatime.com/fegafoot-pierre-alain-mounguengui-reelu-president-avec-100-des-voix/ (19/12/2026)"
+  ],
+  "credits": "Photos : Gabonreview (huiles Cuisin'Or ; Pierre-Alain Mounguengui, archives), Gabonactu (rayon d'huiles Cuisin'Or ; Assemblée nationale), Gabon Media Time (coalition FOIEE-FENASYBA ; lettres de créance de l'ambassadeur de Russie), Présidence de la République (lettres de créance de l'ambassadeur de Corée), AGP (clôture de la session ; congrès de la Fégafoot à Mouila), Unsplash (Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CuisinOr #Agasa #DroitDeGreve #AssembleeNationale #Diplomatie #Fegafoot"
+}

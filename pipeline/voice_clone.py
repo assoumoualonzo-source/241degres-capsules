@@ -10,6 +10,8 @@ import torch
 D = os.environ.get("OPENVOICE_DIR", os.path.expanduser("~/.cache/openvoice"))
 sys.path.insert(0, os.path.join(D, "ov"))
 torch.set_num_threads(2)
+if not hasattr(torch.jit, "script"):  # torch >= 2.16 : torch.jit.script retiré, OpenVoice l'utilise comme simple décorateur
+    torch.jit.script = lambda fn=None, *a, **k: fn
 from openvoice.api import ToneColorConverter  # noqa: E402
 
 conv = ToneColorConverter(f"{D}/ckpt/converter/config.json", device="cpu")  # filigrane activé par défaut

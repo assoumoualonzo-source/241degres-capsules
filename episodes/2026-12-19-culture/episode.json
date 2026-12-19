@@ -1,0 +1,67 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "19 DÉC. 2026",
+  "title": "C'est ce soir 🎤🇬🇦 Kôba Building fête 25 ans de rap au stade de Nzeng-Ayong, avec le Béninois Blaaz à ses côtés !",
+  "cover_title": "CE SOIR :\nKÔBA 25 ANS",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "CE SOIR :\nKÔBA\n25 ANS !",
+      "voice": "Ce soir à Libreville, le patron du rap gabonais fête ses 25 ans de carrière !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "image": "shots/01.jpg",
+      "focus": [0.55, 0.35],
+      "source": "Gabonreview · 08/09/2026",
+      "kicker": "RAP GABONAIS",
+      "headline": "KÔBA\nBUILDING",
+      "voice": "Kôba Building, c'est quatre albums, cinq mixtapes et un Kora Award en 2005 pour « Qui veut ? ». Ce soir, il revisite toute son histoire, et dévoile un ou deux sons de son futur catalogue."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "image": "shots/02.jpg",
+      "focus": [0.5, 0.35],
+      "source": "Star241 · 03/11/2026",
+      "kicker": "INVITÉ SPÉCIAL",
+      "headline": "KÔBA\n& BLAAZ",
+      "voice": "À ses côtés, le rappeur béninois Blaaz, pour raviver leur complicité sur scène. Et Kôba prévient : viens en jogging, t-shirt et baskets, parce que ça va déménager grave !"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "25 ans de rap au stade de Nzeng-Ayong, ce samedi",
+      "clear": "Portes 15 h · Kôba sur scène 19 h",
+      "voice": "C'est ce samedi 19 décembre, au stade de Nzeng-Ayong. Les portes ouvrent à 15 heures, et Kôba monte sur scène à 19 heures."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1758550445758-165aeab5b26e?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ce soir ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Infos (rétrospective, nouveaux sons, Blaaz, tenue, Kora Award 2005, 4 albums et 5 mixtapes) et horaires (lus sur la photo de la conférence de presse : portes 15 h, Kôba sur scène à 19 h) : Gabonreview, « Kôba Building : 25 ans de rap, un retour aux sources et un concert événement à Nzeng-Ayong », 17/12/2026, lu le 19/12/2026 : https://www.gabonreview.com/koba-building-25-ans-de-rap-un-retour-aux-sources-et-un-concert-evenement-a-nzeng-ayong/",
+    "Photo (Kôba Building et Blaaz) et confirmation de Blaaz, rappeur béninois : Star241, « Concert de Koba Building : tant réclamé par les fans, Blaaz confirme sa présence ! », 03/11/2026, lu le 19/12/2026 : https://star241.com/concert-de-koba-building-tant-reclame-par-les-fans-blaaz-confirme-sa-presence-13939.html",
+    "Photo (Kôba Building sur scène) : Gabonreview, « Kôba Building : 25 ans de carrière célébrés le 19 décembre à Nzeng-Ayong », 08/09/2026 : https://www.gabonreview.com/koba-building-25-ans-de-carriere-celebres-le-19-decembre-a-nzeng-ayong/",
+    "Date et lieu (19/12/2026, stade de Nzeng-Ayong) : Gabon Media Time, « Libreville : Kôba Building fête 25 ans de carrière le 19 décembre au stade de Nzeng-Ayong ! », 09/09/2026, lu le 19/12/2026 : https://gabonmediatime.com/libreville-koba-building-fete-25-ans-de-carriere-le-19-decembre-au-stade-de-nzeng-ayong/"
+  ],
+  "credits": "Photos des articles : Gabonreview (Kôba Building sur scène), Star241 (Kôba Building et Blaaz). Photos d'illustration : Unsplash (Samuel Regan-Asante, Tijs van Leur, Marcel Strauß).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #KobaBuilding #Blaaz #RapGabonais #HipHop241 #pourtoi",
+  "cover_shot_scene": 1
+}

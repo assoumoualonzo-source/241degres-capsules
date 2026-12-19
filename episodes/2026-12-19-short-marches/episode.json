@@ -1,0 +1,63 @@
+{
+  "type": "short",
+  "date": "19 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Marchés municipaux : la mairie de Libreville contrôle les loyers, ne payez pas les agents",
+  "cover_title": "MARCHÉS :\nNE PAYE PAS\nLES AGENTS !",
+  "cover_name": "Eugène Mba · Maire de Libreville",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Direct Infos Gabon · 18/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "MARCHÉS :\nNE PAYE PAS\nLES AGENTS !",
+      "headline_size": 132,
+      "voice": "Tu as un stand au marché ? La mairie contrôle les loyers. Attention où tu paies. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Eugène Mba",
+        "role": "Maire de Libreville",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Direct Infos Gabon · 18/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "LOYERS :\nBRIGADE AU\nMARCHÉ",
+      "voice": "Le maire de Libreville, Eugène Mba, a envoyé une brigade dans les marchés municipaux, notamment à Mont-Bouët. Elle vérifie les quittances de loyer des kiosques, stands et magasins. Ceux qui ne sont pas à jour risquent la fermeture."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/montbouet.jpg",
+      "credit": "Photo : Gabonreview · 17/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "PAIE À LA\nMAIRIE !",
+      "problem": "Ne donne jamais ton loyer aux agents de contrôle",
+      "clear": "Paie au receveur municipal, contre une quittance",
+      "voice": "Règle d'or : ne donne jamais ton argent aux agents de contrôle. Paie seulement au receveur municipal, et exige ta quittance. Les agents doivent te montrer leur ordre de mission. Prépare ton bail, ta dernière quittance et ta pièce d'identité."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Communiqué du maire de Libreville, Eugène Mba (16/12/2026) : brigade de contrôle des loyers dans les marchés municipaux, dont Mont-Bouët, vérification des quittances, risque de fermeture, paiement uniquement au receveur municipal (17/12/2026) : https://www.gabonreview.com/libreville-la-mairie-lance-un-controle-renforce-des-loyers-des-marches-municipaux/",
+    "Même opération, aucun paiement direct aux agents, ordre de mission du 3 novembre 2026 au 3 février 2027, documents à présenter (18/12/2026) : https://directinfosgabon.com/controle-des-loyers-dans-les-marches-municipaux-pas-de-reglement-direct-aux-agents/"
+  ],
+  "credits": "Photos : Direct Infos Gabon (Eugène Mba, archive L'Union, 18/12/2026), Gabonreview (marché de Mont-Bouët, 17/12/2026). Capture d'écran : Direct Infos Gabon.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #MontBouët #Marchés #Commerçants #MairieDeLibreville"
+}

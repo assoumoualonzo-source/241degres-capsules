@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "19 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Hausse des carburants : Franck Nguema propose 50 000 FCFA par mois aux familles pauvres",
+  "cover_title": "CARBURANT :\n50 000 F POUR\nLES PAUVRES ?",
+  "cover_name": "Franck Nguema · Ancien ministre",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 17/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "CARBURANT :\n50 000 F POUR\nLES PAUVRES ?",
+      "headline_size": 132,
+      "voice": "Essence plus chère en janvier. Un ancien ministre veut aider les familles pauvres. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Franck Nguema",
+        "role": "Ancien ministre et ancien député",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonreview · 17/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL PROPOSE",
+      "headline": "50 000 F\nPAR MOIS",
+      "voice": "Franck Nguema est un ancien ministre. Pour lui, réduire l'aide de l'État sur le carburant, c'est une bonne mesure. Mais à une condition : que les pauvres en profitent. Il propose cinquante mille francs par mois à cent cinquante mille familles, versés sur le téléphone."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/pompe.jpg",
+      "credit": "Photo : Direct Infos Gabon · 18/12/2026",
+      "focus": [
+        0.6,
+        0.5
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "L'ESSENCE\nÀ 795 F",
+      "problem": "1er janvier : +200 F le litre d'essence et de gasoil",
+      "clear": "Son idée : une aide ciblée, payée avec les économies",
+      "voice": "Dès le premier janvier, le litre d'essence passe de cinq cent quatre-vingt-quinze à sept cent quatre-vingt-quinze francs. Selon lui, taxi et marché vont coûter plus cher. Pour cibler les familles, il propose un registre unique. C'est une proposition, pas une décision."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Proposition de Franck Nguema, ancien ministre et ancien député : 50 000 FCFA par mois pour 150 000 familles pauvres, payés par mobile money, registre social unifié, hausse de 200 FCFA par litre au 1er janvier 2027 (17/12/2026) : https://www.gabonreview.com/reforme-des-subventions-aux-carburants-franck-nguema-plaide-pour-une-compensation-de-50-000-fcfa-aux-familles-pauvres/",
+    "Même proposition (18/12/2026) : https://gabonmediatime.com/hausse-des-carburants-franck-nguema-propose-50-000-fcfa-de-compensation-mensuelle-aux-familles-pauvres/ | prix de l'essence de 595 à 795 FCFA le litre au 1er janvier 2027 (18/12/2026) : https://directinfosgabon.com/carburants-au-1er-janvier-2027-larithmetique-dun-desengagement-qui-ne-dit-pas-son-nom/"
+  ],
+  "credits": "Photos : Gabonreview (Franck Nguema, 17/12/2026), Direct Infos Gabon (pompe, 18/12/2026). Capture d'écran : Gabonreview.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #PrixDuCarburant #PouvoirDAchat #FranckNguema"
+}

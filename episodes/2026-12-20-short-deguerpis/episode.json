@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "20 DÉC. 2026",
+  "title": "Déguerpissements : le président de l'Assemblée nationale réclame au gouvernement un bilan chiffré",
+  "cover_style": "portrait",
+  "cover_title": "DÉGUERPIS :\nIL RÉCLAME\nLES CHIFFRES",
+  "cover_name": "Onanga M. Ndiaye · Pdt de l'Assemblée",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 19/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "DÉGUERPIS :\nIL RÉCLAME\nLES CHIFFRES",
+      "headline_size": 134,
+      "voice": "Déguerpis : le président de l'Assemblée nationale demande des comptes au gouvernement. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Michel Régis Onanga M. Ndiaye",
+        "role": "Président de l'Assemblée nationale",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 19/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "UN BILAN\nCHIFFRÉ",
+      "voice": "Vendredi, Michel Régis Onanga Ndiaye a interpellé le gouvernement. Sur les déguerpis, il veut savoir combien de familles sont touchées, quelles indemnisations ont été versées, et où sont les sites de relogement. Pour lui, la modernité ne saurait se construire au détriment de l'humain."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/demolition.jpg",
+      "credit": "Photo : Gabonreview · 10/11/2026",
+      "focus": [0.5, 0.4],
+      "images": ["shots/demol_gmt.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 12/11/2026"],
+      "image_focus": [[0.45, 0.45]],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "ET LES\nFAMILLES ?",
+      "problem": "Combien de familles indemnisées et relogées ?",
+      "clear": "Il réclame aussi des secours sur 34 points critiques",
+      "voice": "Pour les familles déguerpies, la vraie question : qui a été indemnisé, et où aller vivre. Il a aussi alerté sur les inondations : trente-quatre points critiques sont recensés dans le Grand Libreville. Reste à voir la réponse du gouvernement."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Clôture de la 2e session ordinaire 2026 de l'Assemblée nationale le 18/12/2026 : Michel Régis Onanga M. Ndiaye demande au gouvernement un bilan détaillé des déguerpissements (familles concernées, indemnisations versées, sites de relogement), « La modernité ne saurait se construire au détriment de l'humain », 34 points critiques d'inondation recensés : https://gabonactu.com/blog/2026/12/19/cloture-de-la-deuxieme-session-ordinaire-28-textes-adoptes-et-quatre-urgences-soulevees/ (19/12/2026) | https://www.gabonreview.com/assemblee-nationale-une-session-budgetaire-dense-entre-bilan-legislatif-et-exigences-sociales/ (18/12/2026)",
+    "Même discours (18/12/2026) : https://agpgabon.ga/gabon-assemblee-nationale-28-projets-de-loi-adoptes-et-quatre-preoccupations-nationales-soulevees-a-la-cloture-de-la-2e-session-ordinaire-de-2026/ | nom officiel : assemblee-nationale.ga (Michel Régis Onanga M. Ndiaye)"
+  ],
+  "credits": "Photos : Gabonactu (Michel Régis Onanga M. Ndiaye, 19/12/2026), Gabonreview (démolition, 10/11/2026), Gabon Media Time (démolition, 12/11/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Deguerpissement #AssembleeNationale #Relogement #Inondations"
+}

@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "20 DÉC. 2026",
+  "title": "Huile Cuisin'Or : le directeur général de l'AGASA dément, s'excuse, puis est suspendu",
+  "cover_style": "portrait",
+  "cover_title": "CUISIN'OR :\nIL S'EXCUSE,\nPUIS SUSPENDU",
+  "cover_name": "Jean Delors Biyogue Bi Ntougou · AGASA",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 19/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "CUISIN'OR :\nIL S'EXCUSE,\nPUIS SUSPENDU",
+      "headline_size": 132,
+      "voice": "Son agence annonce une huile dangereuse. Il s'excuse le lendemain. Puis il est suspendu. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Jean Delors Biyogue Bi Ntougou",
+        "role": "Directeur général de l'AGASA",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 19/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QUI S'EST PASSÉ",
+      "headline": "SUSPENDU\nSAMEDI SOIR",
+      "voice": "Vendredi, l'Agasa, l'agence de la sécurité des aliments, ordonne de retirer l'huile Cuisinor du marché. Samedi, son directeur, Jean Delors Biyogue Bi Ntougou, dément : aucun laboratoire agréé n'a confirmé ces résultats. Il s'excuse. Le soir même, le gouvernement le suspend."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gr_huile.jpg",
+      "credit": "Photo : Gabonreview · 18/12/2026",
+      "focus": [0.5, 0.45],
+      "images": ["shots/sj.jpg"],
+      "image_credits": ["Photo : 7 jours info · 19/12/2026"],
+      "image_focus": [[0.6, 0.45]],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "ET L'HUILE,\nALORS ?",
+      "problem": "Vendredi : retrait. Samedi : vente maintenue",
+      "clear": "Suspendu en attendant l'autorité qui l'a nommé",
+      "voice": "Selon le démenti de samedi, la vente de l'huile Cuisinor continue. Le fabricant, Olam Palm Gabon, dit poursuivre ses vérifications. Le directeur, lui, est suspendu en attendant la décision de l'autorité qui l'a nommé."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Suspension à titre conservatoire du Dr Jean Delors Biyogue Bi Ntougou, DG de l'AGASA, annoncée le 19/12/2026 sur Gabon Première par le ministre Georges Christian Waza (intérim de l'Agriculture), « dans l'attente de la décision de l'autorité de nomination » : https://gabonmediatime.com/agasa-le-directeur-general-jean-delors-biyogue-suspendu-a-titre-conservatoire/ (19/12/2026) | https://afreeque.com/fr/news/cuisin-or-le-directeur-de-la-securite-alimentaire-gabonaise-suspendu (20/12/2026, d'après Infos Gabon)",
+    "Retrait et rappel des huiles Cuisin'Or ordonnés par l'AGASA (cuivre et fer à 166 fois et 8 fois les valeurs maximales), puis démenti du DG le 19/12 (résultats non attestés par un laboratoire agréé, commercialisation maintenue, excuses) ; Olam Palm Gabon poursuit ses vérifications : https://gabonactu.com/blog/2026/12/19/cuisinor-le-dg-de-lagasa-dement-son-propre-communique-et-presente-ses-excuses-aux-gabonais/ (19/12/2026) | https://7joursinfo.com/actualites/affaire-cuisinor-le-directeur-general-de-lagasa-fait-marche-arriere-et-presente-ses-excuses-aux-gabonais/ (19/12/2026) | https://www.gabonreview.com/huiles-cuisinor-lagasa-ordonne-le-retrait-du-marche-sur-lensemble-du-territoire/ (18/12/2026) | https://gabonactu.com/blog/2026/12/19/cuisinor-olam-palm-gabon-poursuit-les-verifications-techniques-necessaires-communique/"
+  ],
+  "credits": "Photos : Gabonactu (Jean Delors Biyogue Bi Ntougou, 19/12/2026), Gabonreview (huiles Cuisin'Or, 18/12/2026), 7 jours info (19/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CuisinOr #AGASA #SecuriteAlimentaire #Consommation"
+}

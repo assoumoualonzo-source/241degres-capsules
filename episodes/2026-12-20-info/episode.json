@@ -1,0 +1,139 @@
+{
+  "type": "info",
+  "date": "20 DÉC. 2026",
+  "title": "Huile Cuisin'Or : le DG de l'Agasa suspendu, inondations : l'alerte du 22 au 27 décembre maintenue, Casep-Ga : les familles ont jusqu'au 23 décembre, plus de 500 épaves retirées des rues de Libreville, Oligui Nguema fête Noël avec 2 600 enfants : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : Gabonreview · 18/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "images": [
+        "shots/01b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonactu · 19/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.42,
+          0.35
+        ]
+      ],
+      "kicker": "1 · TA SANTÉ",
+      "headline": "CUISIN'OR :\nLE DG SUSPENDU",
+      "problem": "Retrait, puis démenti : deux messages contraires en 24 heures",
+      "clear": "Le DG de l'Agasa est suspendu, son adjoint assure l'intérim",
+      "voice": "Première info, ta santé. Rebondissement dans l'affaire des huiles Cuisinor. Samedi, le patron de l'Agasa a démenti l'alerte de sa propre agence, et il s'est excusé. Le soir même, le gouvernement l'a suspendu. Son adjoint assure l'intérim. Mais une question reste sans réponse : cette huile est-elle bonne, ou pas ? Aucune nouvelle analyse n'a été publiée.",
+      "cover": "CUISIN'OR : LE DG SUSPENDU"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02c.jpg",
+      "credit": "Photo : Infos Gabon · archives",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "images": [
+        "shots/02b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 20/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.4
+        ]
+      ],
+      "kicker": "2 · TA SÉCURITÉ",
+      "headline": "INONDATIONS :\nALERTE DU 22 AU 27",
+      "problem": "Une fausse affiche d'alerte circule sur les réseaux sociaux",
+      "clear": "L'alerte officielle reste valable : prudence du 22 au 27 décembre",
+      "voice": "Deuxième info, ta sécurité. Une affiche d'alerte aux inondations circule sur WhatsApp et Facebook. Le ministère de l'Intérieur dit que c'est un faux. Mais attention : l'alerte officielle reste valable du 22 au 27 décembre dans le Grand Libreville. Évite les zones inondables. Samedi, le maire Eugène Mba a visité les quartiers à risque.",
+      "cover": "INONDATIONS : ALERTE 22-27 DÉC."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03c.png",
+      "credit": "Photo : Gabonreview · 20/12/2026",
+      "focus": [
+        0.18,
+        0.4
+      ],
+      "kicker": "3 · TES DÉMARCHES",
+      "headline": "MORGUE : DERNIER\nDÉLAI LE 23",
+      "problem": "Des corps attendent leurs familles, dont une soixantaine sans nom",
+      "clear": "Familles : présentez-vous à la Casep-Ga avant mercredi 23",
+      "voice": "Troisième info, tes démarches. La Kassèpe-Ga, une société de pompes funèbres de Libreville, garde des corps que personne n'est venu chercher. Certains ont un nom, une soixantaine sont inconnus. Les familles ont jusqu'au mercredi 23 décembre pour se présenter. Après, la société les enterrera, sous le contrôle de la justice. Un proche disparu ? Renseigne-toi vite.",
+      "cover": "MORGUE : DERNIER DÉLAI LE 23"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04a.jpg",
+      "credit": "Photo : Gabonreview · 20/12/2026",
+      "focus": [
+        0.45,
+        0.36
+      ],
+      "kicker": "4 · TA VILLE",
+      "headline": "ÉPAVES : PLUS DE\n500 ENLEVÉES",
+      "problem": "Épaves et voitures abandonnées bloquent routes et trottoirs",
+      "clear": "Une voiture abandonnée dans la rue part à la fourrière",
+      "voice": "Quatrième info, ta ville. La mairie de Libreville enlève les voitures abandonnées et les épaves dans les six arrondissements. Plus de 500 véhicules sont déjà partis, à Nzeng-Ayong, à la Peyrie, au centre-ville ou près du C H U L. Objectif : libérer les routes et les trottoirs. Abandonner sa voiture sur la voie publique est interdit : elle part à la fourrière.",
+      "cover": "PLUS DE 500 ÉPAVES ENLEVÉES"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Présidence de la République · 18/12/2026",
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "kicker": "5 · LA SOLIDARITÉ",
+      "headline": "NOËL ENSEMBLE :\n2 600 ENFANTS",
+      "problem": "Que chaque enfant fête Noël, quelle que soit sa famille",
+      "clear": "L'opération continue dans les 9 provinces du pays",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Cinquième info, la solidarité. Samedi, au Palais Rénovation, le président Brice Clotaire Oligui Nguema et la Première dame, Zita Oligui Nguema, ont fêté Noël avec 2 600 enfants de Libreville et des environs. Au programme : spectacles, ateliers, Père Noël et cadeaux. L'opération Noël Ensemble se déroule aussi dans les neuf provinces du pays.",
+      "cover": "NOËL ENSEMBLE : 2 600 ENFANTS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Santé / Cuisin'Or : le 19/12/2026 au soir, communiqué lu par Georges Christian Waza (ministre de l'Agriculture par intérim) : le Dr Jean Delors Biyogue Bi Ntougou, DG de l'AGASA, est suspendu à titre conservatoire après avoir démenti le retrait des huiles Cuisin'Or ordonné le 18/12 et présenté ses excuses ; le DGA Guy Oscar Mapangou assure l'intérim ; aucune contre-expertise publiée : https://www.gabonreview.com/affaire-cuisinor-le-dg-de-lagasa-suspendu-apres-son-spectaculaire-retropedalage/ (20/12/2026) | https://gabonactu.com/blog/2026/12/20/affaire-de-lhuile-cuisinor-le-dg-de-lagasa-jean-delors-biyogue-suspendu-a-titre-conservatoire/ (20/12/2026) | https://gabonmediatime.com/agasa-le-directeur-general-jean-delors-biyogue-suspendu-a-titre-conservatoire/ (19/12/2026)",
+    "Sécurité / inondations : le ministère de l'Intérieur dément une affiche d'alerte portant son sceau (communiqué du 19/12) et rappelle que l'alerte officielle reste valable du 22 au 27/12/2026 dans le Grand Libreville ; prévisions 17-18 puis 22-27 décembre annoncées le 14/12 ; le ministère de l'Environnement dément la rumeur d'une montée de la mer de deux mètres ; visite du maire Eugène M'ba dans les 3e et 4e arrondissements le 19/12 : https://gabonmediatime.com/grand-libreville-le-ministere-de-linterieur-maintient-lalerte-aux-inondations-du-22-au-27-decembre/ (20/12/2026) | https://www.gabonreview.com/inondations-le-gouvernement-redoute-de-nouvelles-fortes-pluies-des-le-17-decembre/ (14/12/2026) | https://fr.infosgabon.com/gabon-fausses-alertes-aux-inondations-et-rumeurs-de-submersion-maritime-le-gouvernement-appelle-a-la-vigilance-face-a-la-desinformation/ (19/12/2026) | https://www.gabonreview.com/inondations-eugene-mba-sur-le-terrain-pour-anticiper-les-urgences/ (20/12/2026)",
+    "Démarches / dépouilles : la Casep-Ga (communiqué lu le 15/12 sur Gabon Première) donne aux familles jusqu'au mercredi 23/12/2026 pour récupérer les dépouilles (corps identifiés et une soixantaine de corps « X ») ; inhumation ensuite sous le contrôle du parquet de Libreville : https://www.gabonreview.com/depouilles-non-reclamees-la-casep-ga-donne-aux-familles-jusquau-23-decembre-pour-se-manifester/ (20/12/2026) | https://gabonmediatime.com/casep-ga-plusieurs-corps-abandonnes-huit-jours-accordes-aux-familles-avant-leur-inhumation/ (18/12/2026)",
+    "Ville / épaves : la mairie de Libreville a retiré plus de 500 véhicules et épaves dans les six arrondissements (Gabonreview : 350 berlines et SUV, 167 épaves, 13 véhicules calcinés ; Gabon Media Time : près de 550) ; arrêté municipal n° 310, article 38 : abandon interdit, enlèvement et mise en fourrière : https://www.gabonreview.com/encombrement-urbain-pres-de-530-vehicules-retires-des-rues-de-libreville/ (20/12/2026) | https://gabonmediatime.com/libreville-pres-de-550-vehicules-et-epaves-retires-des-rues-de-la-capitale/ (19/12/2026)",
+    "Chef de l'État / solidarité : le 19/12/2026, Brice Clotaire Oligui Nguema et Zita Oligui Nguema président au Palais Rénovation la 4e édition de « Noël Ensemble » avec 2 600 enfants de Libreville et des communes environnantes ; l'opération se déploie dans les neuf provinces : https://presidence.ga/2026/12/19/noel-ensemble-le-couple-presidentiel-partage-la-magie-de-noel-avec-2-600-enfants/ (communiqué de la présidence, 19/12/2026) | https://fr.infosgabon.com/noel-ensemble-au-gabon-2-600-enfants-reunis-autour-du-couple-presidentiel-pour-une-fete-placee-sous-le-signe-du-partage/ (20/12/2026) | https://agpgabon.ga/gabon-noel-le-couple-presidentiel-offre-700-cadeaux-aux-enfants-de-la-louetsi-wano/ (20/12/2026)"
+  ],
+  "credits": "Photos : Gabonreview (huiles Cuisin'Or, 18/12 ; tournée du maire de Libreville ; Casep-Ga ; enlèvement d'un véhicule), Gabonactu (le DG de l'AGASA sur Gabon 24), Infos Gabon (inondation, archives), Présidence de la République (le chef de l'État, 18/12/2026), Unsplash (Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CuisinOr #Agasa #Inondations #CasepGa #Epaves #NoelEnsemble"
+}

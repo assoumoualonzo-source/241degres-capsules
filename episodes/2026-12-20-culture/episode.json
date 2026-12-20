@@ -1,0 +1,62 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "20 DÉC. 2026",
+  "title": "Près de 3 000 œuvres d'art gabonaises sont à l'étranger, dont près de 1 900 en France 🗿🇬🇦 Le Gabon prépare leur retour… et un musée national modernisé",
+  "cover_title": "3 000 ŒUVRES\nLOIN DU PAYS",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1767507006111-e802239ef4f3?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "3 000\nTRÉSORS\nLOIN D'ICI",
+      "voice": "Près de 3 000 œuvres d'art gabonaises sont loin du pays. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabon Media Time · 15/12/2026",
+      "kicker": "PATRIMOINE",
+      "headline": "1 900 ŒUVRES\nEN FRANCE",
+      "voice": "Le 14 décembre, le gouvernement l'a dit aux députés : près de 3 000 œuvres gabonaises sont dans des collections à l'étranger. Près de 1 900 sont en France, comme au quai Branly.",
+      "image": "https://images.unsplash.com/photo-1767507006111-e802239ef4f3?w=2400&q=85"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "kicker": "ILS REVIENNENT",
+      "headline": "91 PIÈCES\nRÉCUPÉRÉES",
+      "voice": "Bonne nouvelle : des trésors reviennent. En mai 2025, le Gabon a récupéré 91 pièces majeures. Et depuis 2017, près de 200 objets sont rentrés au pays.",
+      "image": "https://images.unsplash.com/photo-1767507006111-e802239ef4f3?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1790175075305-dbdb60eee8c3?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "ET\nMAINTENANT ?",
+      "problem": "Le musée national, créé en 1975, est jugé trop exigu",
+      "clear": "Une réforme pour le moderniser est devant le Parlement",
+      "voice": "Pour bien les accueillir, une réforme veut moderniser le Musée national des arts, rites et traditions, créé en 1975. Elle est devant le Parlement."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1770584427107-d1649242c2b1?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, quelle œuvre tu aimerais voir revenir au pays ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Chiffres (3 000 œuvres, 1 900 en France, 91 pièces en mai 2025, près de 200 objets depuis 2017, musée créé en 1975) : Gabon Media Time, « Patrimoine culturel : près 3 000 œuvres d'art gabonaises recensées à l'étranger », 15/12/2026 : https://gabonmediatime.com/patrimoine-culturel-pres-3-000-oeuvres-dart-gabonaises-recensees-a-letranger/",
+    "Recoupement (audition du 14/12, 3 000 œuvres dont près de 1 900 en France, projet de loi sur le musée national) : Gabonreview, « Musée et Théâtre national : deux projets de loi pour structurer le patrimoine et la création artistique », 15/12/2026 : https://www.gabonreview.com/musee-et-theatre-national-deux-projets-de-loi-pour-structurer-le-patrimoine-et-la-creation-artistique/"
+  ],
+  "credits": "Photo de l'article : Gabon Media Time (masque kwele). Photos d'illustration : Unsplash (Marin huang, Evgeniy Bezkorovayniy, Valentin Lacoste, ray rui).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #Patrimoine #Restitution #ArtAfricain #pourtoi",
+  "cover_shot_scene": 1
+}

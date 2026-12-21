@@ -1,0 +1,65 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "21 DÉC. 2026",
+  "title": "Tayc en concert à Libreville ce mercredi 23 décembre 🎤❤️ 20 h au Palais des Congrès, billets dès 20 000 FCFA",
+  "cover_title": "TAYC CHANTE\nÀ LIBREVILLE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "TAYC\nARRIVE À\nLBV",
+      "voice": "À deux jours de Noël, une star de l'afrolove chante à Libreville. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabonreview · 06/12/2026",
+      "kicker": "MERCREDI 23",
+      "headline": "TAYC EN\nCONCERT",
+      "voice": "Mercredi 23 décembre, Tayc est à Libreville. Le chanteur franco-camerounais, chef de file de l'afrolove, vient avec ses grands succès : Le Temps, N'y pense plus et Dodo.",
+      "image": "https://images.unsplash.com/photo-1633328879916-4837dcd68f3f?w=2400&q=85"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "source": "AY People Magazine · 04/12/2026",
+      "kicker": "DÉJÀ VENU EN 2019",
+      "headline": "IL CONNAÎT\nLE GABON",
+      "voice": "Le Gabon, il connaît déjà ! En décembre 2019, il chantait au festival Les Étoiles du Gabon. Depuis, son album Fleur froide a dépassé 600 000 ventes : disque de diamant.",
+      "image": "https://images.unsplash.com/photo-1633328879916-4837dcd68f3f?w=2400&q=85"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1713592231622-34097be8e1e1?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Une star de l'afrolove en live, à deux jours de Noël",
+      "clear": "Mercredi 20 h, Palais des Congrès. Dès 20 000 FCFA",
+      "voice": "C'est à 20 heures, au Palais des Congrès Omar Bongo Ondimba. Les portes ouvrent à 18 heures. Les billets commencent à 20 000 francs CFA."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1767289394587-e33c256d1ffc?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (date, lieu, titres, festival de 2019, ventes de Fleur froide) : Gabonreview, « Mort en 2025, ressuscité en 2026, Tayc en concert à Libreville », 06/12/2026 : https://www.gabonreview.com/mort-en-2025-ressuscite-en-2026-tayc-en-concert-a-libreville/",
+    "Recoupement (date, lieu, titres) : Gabon Media Time, « Libreville : Tayc et Fally Ipupa, deux dates à retenir pour les fêtes de fin d'année », 02/12/2026 : https://gabonmediatime.com/libreville-tayc-et-fally-ipupa-deux-dates-a-retenir-pour-les-fetes-de-fin-dannee/",
+    "Horaires, prix et affiche : AY People Magazine, 04/12/2026 : https://www.aypeoplemagazine.com/blog/2026/12/4/ay-culture-tayc-libreville-le-concert-de-lafrolove-qui-va-enflammer-les-ftes",
+    "Billetterie (20 h, dès 20 000 FCFA), page lue le 21/12/2026 : https://events.ga/"
+  ],
+  "credits": "Photos de Tayc : D.R. via Gabonreview et AY People Magazine (affiche du concert). Photos d'illustration : Unsplash (eldhose kuriyan, Marian Kunde, Kusuma, David Magalhães).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #Tayc #Afrolove #Concert #pourtoi",
+  "cover_shot_scene": 1
+}

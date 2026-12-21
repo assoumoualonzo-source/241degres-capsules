@@ -1,0 +1,80 @@
+{
+  "type": "short",
+  "date": "21 DÉC. 2026",
+  "title": "Oyem : Oligui Nguema doit inaugurer le nouveau marché de Ngouéma ce lundi, puis celui de Mitzic",
+  "cover_style": "portrait",
+  "cover_title": "LE MARCHÉ\nD'OYEM, ENFIN\nCE LUNDI ?",
+  "cover_name": "Brice Clotaire Oligui Nguema · Président",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 3,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/hook.jpg",
+      "kicker": "ACTU GABON",
+      "headline": "LE MARCHÉ\nD'OYEM, ENFIN\nCE LUNDI ?",
+      "headline_size": 118,
+      "bands": true,
+      "credit": "Photo : AGP · 20/12/2026",
+      "voice": "Le président doit inaugurer le nouveau marché d'Oyem ce lundi. On t'explique.",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "image": "shots/portrait.jpg",
+      "shot": "shots/01.png",
+      "source": "L'Union · 21/12/2026",
+      "kicker": "LE PROGRAMME",
+      "headline": "OYEM, PUIS\nMITZIC",
+      "voice": "Brice Clotaire Oligui Nguema est arrivé dimanche dans le Woleu-Ntem. Ce lundi, il doit inaugurer le nouveau marché d'Oyem et remettre des Taxi-Gab. Ensuite, direction Mitzic, où un autre marché neuf est au programme."
+    },
+    {
+      "kind": "brief",
+      "kicker": "CE QUE ÇA CHANGE",
+      "image": "shots/m1.jpg",
+      "credit": "Photo : Gabon Media Time · 03/10/2026",
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "images": [
+        "shots/marche.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 20/01/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.55
+        ]
+      ],
+      "headline": "DES PLACES POUR\nLES COMMERÇANTS",
+      "problem": "En janvier, des commerçants attendaient encore",
+      "clear": "700 étals et 240 boutiques prévus sur deux niveaux",
+      "voice": "En janvier, le chantier avait pris du retard. Des commerçants vendaient encore exposés à la pluie. Le nouveau marché prévoit sept cents étals et deux cent quarante boutiques. Reste à savoir quand les vendeurs pourront s'installer."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !",
+      "credit": "Photo : AGP · 20/12/2026"
+    }
+  ],
+  "sources": [
+    "Programme de la visite présidentielle dans le Woleu-Ntem, inauguration du nouveau marché d'Oyem (Ngouéma) ce lundi 21/12/2026, remise de Taxi-Gab et inauguration du marché de Mitzic : https://union.sonapresse.com/fr/le-chef-de-letat-attendu-aujourdhui-mitzic (L'Union, 21/12/2026) | https://agpgabon.ga/gabon-visite-presidentielle-oligui-nguema-attendu-ce-dimanche-a-oyem/ (AGP, 20/12/2026)",
+    "Marché de Ngouéma, 700 étals et 240 boutiques (64 + 176) sur deux niveaux : https://gabonmediatime.com/oyem-le-chantier-du-nouveau-marche-municipal-entre-dans-sa-phase-finale/ (Gabon Media Time, 03/10/2026) | https://digitalnews-ga.net/commerce/oyem-oligui-nguema-mise-sur-un-marche-moderne-pour-dynamiser-leconomie-locale/ (Digital News GA, 30/09/2026). Retard du chantier : https://gabonmediatime.com/oyem-les-travaux-du-marche-de-ngouema-toujours-pas-finalises/ (Gabon Media Time, 20/01/2026)"
+  ],
+  "credits": "Photos : AGP (Brice Clotaire Oligui Nguema, 20/12/2026), Gabon Media Time (marché d'Oyem, 03/10/2026 et 20/01/2026). Capture d'écran : L'Union.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Oyem #Mitzic #WoleuNtem #OliguiNguema"
+}

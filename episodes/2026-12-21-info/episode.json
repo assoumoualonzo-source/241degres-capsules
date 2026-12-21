@@ -1,0 +1,187 @@
+{
+  "type": "info",
+  "date": "21 DÉC. 2026",
+  "title": "Agents agressés : la SEEG dit stop, 280 salles de classe en retard à Libreville et Port-Gentil, Oligui Nguema inaugure un pont dans le Woleu-Ntem, sans-papiers : 18 ambassades prévenues, TotalEnergies : menace de grève le 29 décembre : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : SEEG / Gabonactu · 21/12/2026",
+      "focus": [
+        0.55,
+        0.4
+      ],
+      "kicker": "1 · EAU ET COURANT",
+      "headline": "AGENTS AGRESSÉS :\nLA SEEG DIT STOP",
+      "problem": "Une vidéo montre des habitants s'en prendre à des agents",
+      "clear": "La SEEG ira en justice à chaque agression",
+      "images": [
+        "shots/01.jpg",
+        "shots/01.jpg"
+      ],
+      "image_credits": [
+        "Photo : SEEG / Gabonactu · 21/12/2026",
+        "Photo : SEEG / Gabonactu · 21/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.14,
+          0.4
+        ],
+        [
+          0.86,
+          0.4
+        ]
+      ],
+      "voice": "Première info, l'eau et le courant. Une vidéo choque sur les réseaux : des habitants d'un quartier de Libreville s'en prennent à des agents de la S E E G. L'entreprise reconnaît les coupures, mais dit que ses agents n'y sont pour rien. Elle ira en justice à chaque agression. Un problème chez toi ? Signale-le par ses canaux officiels.",
+      "cover": "AGENTS AGRESSÉS : LA SEEG DIT STOP"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabon Media Time · 22/08/2026",
+      "focus": [
+        0.33,
+        0.45
+      ],
+      "kicker": "2 · L'ÉCOLE",
+      "headline": "ÉCOLES : 280 SALLES\nEN RETARD",
+      "problem": "Les chantiers sont finis à 60 % seulement, en moyenne",
+      "clear": "Livraison exigée avant fin mars 2027, pour la rentrée",
+      "images": [
+        "shots/02.jpg",
+        "shots/02b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 22/08/2026",
+        "Photo : Infos Gabon · 21/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.68,
+          0.45
+        ],
+        [
+          0.45,
+          0.45
+        ]
+      ],
+      "voice": "Deuxième info, l'école. À Libreville et Port-Gentil, de nouveaux établissements sont en construction. Environ 280 salles de classe sont prévues, pour que les élèves soient moins serrés. Mais les chantiers ont du retard. Vendredi, la ministre Jacqueline Ilogue a réuni les entreprises. Elle exige la livraison avant la fin du mois de mars, pour préparer la prochaine rentrée.",
+      "cover": "280 SALLES DE CLASSE EN RETARD"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : L'Union · 21/12/2026",
+      "focus": [
+        0.68,
+        0.45
+      ],
+      "kicker": "3 · LES ROUTES",
+      "headline": "WOLEU-NTEM :\nUN PONT TOUT NEUF",
+      "problem": "L'ancien pont, vieux de 60 ans, était dangereux",
+      "clear": "90 mètres sur le Woleu : les villages sont mieux reliés",
+      "images": [
+        "shots/03b.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 21/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 3.0
+      },
+      "voice": "Troisième info, les routes. Dimanche, dans le Woleu-Ntem, le président Brice Clotaire Oligui Nguema a inauguré un nouveau pont de 90 mètres sur le fleuve Woleu. Il remplace un ouvrage vieux de soixante ans, devenu dangereux. Les villages de l'autre côté sont mieux reliés. Ce lundi, le président était attendu à Oyem, puis à Mitzic, pour inaugurer deux marchés.",
+      "cover": "WOLEU-NTEM : UN PONT TOUT NEUF"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Gabonreview · 21/12/2026",
+      "focus": [
+        0.33,
+        0.4
+      ],
+      "kicker": "4 · L'IMMIGRATION",
+      "headline": "SANS-PAPIERS :\n18 PAYS PRÉVENUS",
+      "problem": "Les étrangers sans papiers devront quitter le Gabon",
+      "clear": "Pas de date de départ annoncée, dossiers examinés avant",
+      "images": [
+        "shots/04b.jpg"
+      ],
+      "image_credits": [
+        "Photo : L'Union · 21/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "voice": "Quatrième info, l'immigration. Samedi, le Gabon a prévenu officiellement 18 ambassades et consulats : leurs ressortissants sans papiers devront repartir. Les ambassades vont aider à les identifier et à préparer leurs documents de voyage. Aucune date de départ n'est annoncée. Un comité doit étudier les dossiers : certaines personnes pourraient être régularisées.",
+      "cover": "SANS-PAPIERS : 18 PAYS PRÉVENUS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Direct Infos Gabon · 21/12/2026",
+      "focus": [
+        0.6,
+        0.4
+      ],
+      "kicker": "5 · LE TRAVAIL",
+      "headline": "PÉTROLE : MENACE\nDE GRÈVE LE 29",
+      "problem": "Un salarié licencié après 15 ans : le syndicat veut son retour",
+      "clear": "Sans accord, grève illimitée dès le 29 décembre",
+      "images": [
+        "shots/05b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Infos Gabon · 21/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.55
+        ]
+      ],
+      "voice": "Cinquième info, le travail. Chez TotalEnergies Gabon, le syndicat Onep menace d'une grève illimitée à partir du 29 décembre. Il conteste le licenciement d'un chef de champ, après quinze ans de service. Si la grève démarre, la production pourrait tomber à 40 %. Et le pétrole, c'est beaucoup d'argent pour l'État. Il reste une semaine pour trouver un accord.",
+      "cover": "PÉTROLE : GRÈVE LE 29 DÉCEMBRE ?"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Eau et courant / SEEG : communiqué de la SEEG (21/12/2026) condamnant les violences contre ses agents après une vidéo partagée sur les réseaux ; perturbations reconnues, poursuites judiciaires annoncées, signalements par les canaux officiels : https://gabonmediatime.com/la-seeg-condamne-les-violences-physiques-et-morales-a-lencontre-de-ses-agents-et-lance-un-appel-au-calme/ | https://gabonactu.com/blog/2026/12/21/la-seeg-condamne-fermement-les-violences-physiques-et-morales-perpetrees-a-lencontre-de-ses-agents-et-lance-un-appel-au-calme/",
+    "École / PISE 2 : réunion du 18/12/2026 entre la ministre Jacqueline Ilogue épouse Bignoumba et les entreprises ; 18 établissements, environ 280 salles de classe, 60 % d'avancement moyen, livraison exigée avant la fin du premier trimestre 2027 : https://gabonmediatime.com/projet-pise-2-jacqueline-ilogue-exige-la-livraison-des-etablissements-dici-mars-2027/ (20/12/2026) | https://fr.infosgabon.com/gabon-pise-phase-2-jacqueline-ilogue-bignoumba-met-les-entreprises-sous-pression-pour-livrer-les-ecoles-avant-avril-2027/ (21/12/2026)",
+    "Chef de l'État / routes : inauguration le 20/12/2026 du nouveau pont de Mbolezock (pont Yembit), 90 m sur le Woleu ; programme du 21/12 : marchés d'Oyem et de Mitzic : https://www.union.sonapresse.com/fr/infrastructures-oligui-nguema-met-en-service-le-nouveau-pont-de-mbolzock (21/12/2026) | https://presidence.ga/2026/12/20/le-chef-de-letat-en-visite-officielle-dans-le-woleu-ntem/ (communiqué de la présidence) | https://www.union.sonapresse.com/fr/le-chef-de-letat-attendu-aujourdhui-mitzic (21/12/2026)",
+    "Immigration : notification le 19/12/2026 à 18 chefs de mission diplomatique et consulaire de la mesure d'éloignement des ressortissants en situation irrégulière ; dates non dévoilées ; comité chargé d'examiner les dossiers et de distinguer les profils régularisables : https://www.union.sonapresse.com/fr/immigration-irreguliere-libreville-notifie-dix-huit-missions-diplomatiques-la-mesure-deloignement (21/12/2026) | https://www.gabonreview.com/immigration-irreguliere-libreville-notifie-sa-mesure-deloignement-a-18-representations-diplomatiques/ (21/12/2026) | https://directinfosgabon.com/immigration-clandestine-au-gabon-18-pays-notifies-par-des-avis-dexpulsion/ (21/12/2026)",
+    "Travail / pétrole : préavis de grève illimitée déposé le 17/12/2026 par l'ONEP chez TotalEnergies EP Gabon, à partir du 29/12 ; licenciement contesté d'un chef de champ (15 ans d'ancienneté) ; service minimum à 40 % de la production : https://fr.infosgabon.com/petrole-gabonais-lonep-brandit-la-menace-dune-greve-illimitee-chez-totalenergies-ep-gabon-des-le-29-decembre/ (21/12/2026) | https://directinfosgabon.com/totalenergies-gabon-lonep-menace-de-reduire-la-production-a-40/ (21/12/2026)"
+  ],
+  "credits": "Photos : SEEG via Gabonactu (agents), Gabon Media Time (chantier d'école PISE 2, 22/08/2026), Infos Gabon (réunion au ministère de l'Éducation ; militants de l'ONEP), L'Union (inauguration du pont ; ministère des Affaires étrangères), AGP (vue aérienne du pont), Gabonreview (notification à l'ambassadrice du Cameroun), Direct Infos Gabon (employés de TotalEnergies), Unsplash (Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #SEEG #EcoleGabon #WoleuNtem #Oyem #Immigration #TotalEnergies"
+}

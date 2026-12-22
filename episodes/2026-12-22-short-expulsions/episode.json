@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "22 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Sans-papiers : le Gabon notifie à 18 représentations diplomatiques sa mesure d'éloignement",
+  "cover_title": "SANS-PAPIERS\n18 PAYS\nPRÉVENUS",
+  "cover_name": "M.-E. Tassyla-Ye-Doumbeneny · Ministre",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 04/10/2026",
+      "kicker": "ACTU GABON",
+      "headline": "SANS-PAPIERS\n18 PAYS\nPRÉVENUS",
+      "headline_size": 134,
+      "voice": "Le Gabon a prévenu dix-huit pays avant d'éloigner les étrangers sans papiers. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Marie-Edith Tassyla-Ye-Doumbeneny",
+        "role": "Ministre des Affaires étrangères",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 19/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'ELLE A DÉCIDÉ",
+      "headline": "ÉLOIGNEMENT\nNOTIFIÉ",
+      "voice": "Samedi, au nom de la ministre des Affaires étrangères, Marie-Edith Tassyla-Ye-Doumbeneny, son cabinet a notifié la mesure à dix-huit représentations diplomatiques et consulaires. Le Gabon va éloigner les étrangers en situation irrégulière, sur la base d'une loi de 1986."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gmt.jpg",
+      "credit": "Photo : Gabon Media Time · 19/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TOUT LE\nPAYS CONCERNÉ",
+      "problem": "Opération étendue à tout le territoire",
+      "clear": "Chaque situation doit être examinée au cas par cas",
+      "voice": "Concrètement, l'opération doit s'étendre à tout le pays. Chaque situation doit être examinée au cas par cas, avec les garanties prévues par la loi. La liste des pays et le nombre de personnes visées n'ont pas été rendus publics."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 04/10/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Notification, au nom de la ministre des Affaires étrangères Marie-Edith Tassyla-Ye-Doumbeneny, de la mesure d'éloignement des étrangers en situation irrégulière à 18 représentations diplomatiques et consulaires (samedi 19/12/2026, Maison Jean Ping), loi n°5/86 du 17 juin 1986, opération étendue à tout le territoire, examen individuel des situations : https://gabonmediatime.com/immigration-irreguliere-le-gabon-notifie-sa-mesure-deloignement-a-18-representations-diplomatiques/ | https://www.gabonreview.com/immigration-irreguliere-libreville-notifie-sa-mesure-deloignement-a-18-representations-diplomatiques/",
+    "Photos : Marie-Edith Tassyla-Ye-Doumbeneny devant les députés (archive) : https://www.gabonreview.com/tassyla-ye-doumbeneny-devant-les-deputes-vingt-ans-de-partenariat-avec-lue-et-un-cap-sur-les-mangroves/ (04/10/2026) | notification du 19/12/2026 : Gabon Media Time (article ci-dessus)"
+  ],
+  "credits": "Photos : Gabonreview (Marie-Edith Tassyla-Ye-Doumbeneny, archive du 04/10/2026), Gabon Media Time (notification du 19/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Immigration #SansPapiers #Diplomatie"
+}

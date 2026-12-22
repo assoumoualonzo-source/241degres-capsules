@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "22 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Inondations : Hermann Immongault inspecte les canaux du Grand Libreville avant les pluies du 22 au 27 décembre",
+  "cover_title": "PLUIES DU 22\nAU 27 DÉC. :\nPRÊTS ?",
+  "cover_name": "Hermann Immongault · VP du gouvernement",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 17/10/2026",
+      "kicker": "ACTU GABON",
+      "headline": "INONDATIONS :\nALERTE\nJUSQU'AU 27",
+      "headline_size": 134,
+      "voice": "De nouvelles pluies sont attendues à Libreville jusqu'au 27 décembre. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Hermann Immongault",
+        "role": "Vice-président du gouvernement",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonreview · 21/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A VU",
+      "headline": "CANAUX ENCORE\nBOUCHÉS",
+      "voice": "Lundi, le vice-président du gouvernement, Hermann Immongault, a inspecté les canaux du Grand Libreville et d'Akanda. Constat : les travaux avancent, mais des déchets plastiques bouchent encore plusieurs canaux. Le génie militaire et Clean Africa sont mobilisés pour les curer."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gr2.jpg",
+      "credit": "Photo : Gabonreview · 21/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "PLUIES ET\nMARÉES HAUTES",
+      "problem": "Pluies et marées hautes attendues du 22 au 27 déc.",
+      "clear": "Urgence : appelle le 181, le 182 ou le 183",
+      "voice": "Les pluies et les marées hautes sont attendues du 22 au 27 décembre. Ne jette pas tes déchets dans les caniveaux : des sanctions sont envisagées. Et en cas de danger, appelle le numéro vert cent quatre-vingt-un, cent quatre-vingt-deux ou cent quatre-vingt-trois."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 17/10/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Inspection des bassins versants du Grand Libreville et d'Akanda par le vice-président du gouvernement Hermann Immongault (21/12/2026), avec le ministre de l'Environnement Stephen Olouna Mouba : déchets plastiques dans les canaux, génie militaire et Clean Africa mobilisés, sanctions envisagées, numéros verts 181, 182, 183, pluies attendues du 22 au 27 décembre : https://www.gabonreview.com/inondations-immongault-passe-au-crible-les-points-noirs-du-grand-libreville/ | https://gabonmediatime.com/gabon-hermann-immongault-sur-le-terrain-pour-accelerer-la-lutte-contre-les-inondations/",
+    "Photos : Hermann Immongault (archive) : https://gabonmediatime.com/hermann-immongault-le-gouvernement-vise-lacceleration-et-les-resultats/ (17/10/2026) | inspection du 21/12/2026 : Gabonreview (article ci-dessus)"
+  ],
+  "credits": "Photos : Gabon Media Time (Hermann Immongault, archive du 17/10/2026), Gabonreview (inspection du 21/12/2026). Capture d'écran : Gabonreview.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Inondations #Akanda #Immongault"
+}

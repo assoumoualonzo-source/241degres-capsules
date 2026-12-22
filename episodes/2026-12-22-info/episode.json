@@ -1,0 +1,192 @@
+{
+  "type": "info",
+  "date": "22 DÉC. 2026",
+  "title": "Handicap : l'allocation 2026 payée dès le 23 décembre, banques : 23 services gratuits dès janvier, médecins non inscrits à l'Ordre privés d'ordonnances, Oligui Nguema inaugure le marché de Ngouéma à Oyem, un loto pour gagner une maison : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01.jpg",
+      "credit": "Photo : AGP · 22/12/2026",
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "kicker": "1 · SOLIDARITÉ",
+      "headline": "HANDICAP : L'AIDE\nPAYÉE DÈS DEMAIN",
+      "problem": "L'allocation annuelle 2026 est versée partout au Gabon",
+      "clear": "Jusqu'au 29 janvier, avec ta carte CNAMGS et une pièce d'identité",
+      "images": [
+        "shots/01.jpg",
+        "shots/01.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 22/12/2026",
+        "Photo : AGP · 22/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.25,
+          0.65
+        ],
+        [
+          0.75,
+          0.65
+        ]
+      ],
+      "voice": "Première info, la solidarité. Bonne nouvelle pour les personnes qui vivent avec un handicap : l'allocation annuelle 2026 est payée à partir de ce mercredi 23 décembre, partout au Gabon. Tu as jusqu'au 29 janvier pour la retirer. Prends ta carte C N A M G S et une pièce d'identité valide. Partage l'info autour de toi !",
+      "cover": "HANDICAP : L'AIDE VERSÉE LE 23"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02.jpg",
+      "credit": "Photo : Gabon Media Time · 22/12/2026",
+      "focus": [
+        0.6,
+        0.35
+      ],
+      "kicker": "2 · TON ARGENT",
+      "headline": "BANQUES : 23\nSERVICES GRATUITS",
+      "problem": "Des frais prélevés sur des services de base",
+      "clear": "Dès le 1er janvier : compte, solde, retraits chez ta banque gratuits",
+      "images": [
+        "shots/02.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 22/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.62,
+          0.2
+        ]
+      ],
+      "voice": "Deuxième info, ton argent. Dès le 1er janvier, dans toute la zone Cémac, 23 services bancaires deviennent gratuits. Ouvrir et tenir ton compte, voir ton solde, retirer de l'argent au guichet ou au distributeur de ta banque : plus de frais. C'est le gendarme des banques, la Cobac, qui l'impose. Vérifie bien tes relevés à partir de janvier.",
+      "cover": "BANQUES : 23 SERVICES GRATUITS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03.jpg",
+      "credit": "Photo : Gabonreview · 22/12/2026",
+      "focus": [
+        0.48,
+        0.4
+      ],
+      "kicker": "3 · SANTÉ",
+      "headline": "MÉDECINS : STOP\nAUX NON-INSCRITS",
+      "problem": "Exercer la médecine sans être inscrit à l'Ordre est illégal",
+      "clear": "Dès le 1er janvier, un médecin non inscrit ne pourra plus prescrire",
+      "images": [
+        "shots/03.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 22/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.3
+        ]
+      ],
+      "lower_third": {
+        "name": "Dr Maël Ndao Eteno",
+        "role": "Président de l'Ordre des médecins",
+        "at": 2.5
+      },
+      "voice": "Troisième info, la santé. L'Ordre des médecins serre la vis. À partir du 1er janvier, un médecin qui n'est pas inscrit à l'Ordre n'aura plus le droit de faire des ordonnances. La liste des médecins en règle sera donnée aux pharmacies, aux assurances et aux laboratoires. Le but : lutter contre l'exercice illégal de la médecine.",
+      "cover": "MÉDECINS NON INSCRITS : STOP"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04.jpg",
+      "credit": "Photo : Communication présidentielle / Gabonreview · 22/12/2026",
+      "focus": [
+        0.55,
+        0.4
+      ],
+      "kicker": "4 · COMMERCE",
+      "headline": "OYEM : UN MARCHÉ\nTOUT NEUF",
+      "problem": "Les commerçantes vendaient sous le soleil et la pluie",
+      "clear": "Près de 950 places, chambres froides et toilettes à Ngouéma",
+      "images": [
+        "shots/04b.jpg",
+        "shots/04c.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 22/12/2026",
+        "Photo : AGP · 22/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.45
+        ],
+        [
+          0.5,
+          0.6
+        ]
+      ],
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 2.5
+      },
+      "voice": "Quatrième info, le commerce. À Oyem, le président Brice Clotaire Oligui Nguema a inauguré lundi le nouveau marché de Ngouéma : près de 950 places, avec des chambres froides et des toilettes. Fini de vendre sous la pluie, se réjouissent les commerçantes. Le président a aussi remis 24 taxis du programme Taxi Gab plus, pour aider des jeunes à travailler.",
+      "cover": "OYEM : UN MARCHÉ TOUT NEUF"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05.jpg",
+      "credit": "Photo : Direct Infos Gabon · 22/12/2026",
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "kicker": "5 · LOGEMENT",
+      "headline": "UNE MAISON\nÀ GAGNER AU LOTO",
+      "problem": "Devenir propriétaire reste difficile pour beaucoup de familles",
+      "clear": "Tickets en vente dès le 23 décembre, premier tirage le 31 janvier",
+      "images": [
+        "shots/05.jpg"
+      ],
+      "image_credits": [
+        "Photo : Direct Infos Gabon · 22/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.2,
+          0.6
+        ]
+      ],
+      "voice": "Cinquième info, le logement. Gagner une maison équipée, avec son titre foncier : c'est le Grand Loto national du logement, lancé ce mercredi par la Gabonaise des jeux et la S N I. Le ticket est annoncé à 10 000 francs. Premier tirage le 31 janvier. Et ça reste un jeu : joue avec modération.",
+      "cover": "UNE MAISON À GAGNER AU LOTO"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Solidarité / handicap : communiqué CNAMGS-DGAS, paiement de l'allocation annuelle 2026 aux personnes vivant avec un handicap du 23/12/2026 au 29/01/2027, sur tout le territoire, carte CNAMGS et pièce d'identité valide obligatoires : https://agpgabon.ga/gabon-social-le-paiement-des-allocations-annuelles-aux-personnes-vivant-avec-un-handicap-prevu-des-le-23-decembre-prochain/ (AGP, 22/12/2026) | https://gabonactu.com/blog/2026/12/22/gabon-le-paiement-de-lallocation-annuelle-2026-aux-personnes-vivant-avec-un-handicap-prevu-des-le-23-decembre/ (Gabonactu, 22/12/2026)",
+    "Banques : règlement COBAC R-2026-01 adopté le 29/10/2026 à Libreville, 23 services bancaires obligatoirement gratuits dans la CEMAC à partir du 01/01/2027 (ouverture et tenue de compte, consultation du solde, retraits en agence et aux distributeurs de son établissement, relevé mensuel, domiciliation de salaire…) : https://gabonmediatime.com/cemac-des-le-1er-janvier-2027-23-services-bancaires-deviennent-obligatoirement-gratuits/ (Gabon Media Time, 22/12/2026) | https://ecomatin.net/cemac-la-cobac-revise-la-liste-des-services-bancaires-gratuits-a-compter-du-1er-janvier-2027 (EcoMatin, 18/12/2026)",
+    "Santé : communiqué du Conseil national de l'Ordre des médecins (Dr Maël Ndao Eteno), fin du moratoire le 31/12/2026 à 13 h, médecins non inscrits au tableau privés de prescription dès le 01/01/2027, liste transmise aux assureurs, laboratoires, pharmacies et établissements de soins : https://www.gabonreview.com/ordre-des-medecins-au-gabon-les-medecins-non-inscrits-au-tableau-bientot-prives-de-prescriptions/ (Gabonreview, 22/12/2026) | https://gabonmediatime.com/gabon-les-medecins-non-inscrits-a-lordre-interdits-de-prescription-des-le-1er-janvier-2027/ (Gabon Media Time, 22/12/2026)",
+    "Chef de l'État / commerce : inauguration le 21/12/2026 du marché municipal de Ngouéma à Oyem (10 500 m², près de 950 places, chambres froides, blocs sanitaires) et remise des 24 premiers véhicules Taxi Gab+ du Woleu-Ntem (communiqué de la présidence) : https://agpgabon.ga/gabon-infrastructures-le-president-oligui-nguema-inaugure-plusieurs-equipements-publics-a-oyem/ (AGP, 21/12/2026) | https://gabonactu.com/blog/2026/12/22/oyem-oligui-nguema-inaugure-une-serie-dinfrastructures-et-lance-24-taxis-gab-dans-le-woleu-ntem/ (Gabonactu, 22/12/2026) | https://www.gabonreview.com/oyem-le-marche-de-ngouema-un-nouveau-souffle-pour-les-commercantes/ (Gabonreview, 22/12/2026)",
+    "Logement : convention GDJ - SNI - Clé en Mains 241 signée le 21/12/2026, lancement du Grand Loto National du Logement et ouverture de la vente des tickets le 23/12/2026, premier tirage le 31/01/2027, ticket à 10 000 FCFA selon Gabonreview, maisons équipées avec titre de propriété : https://directinfosgabon.com/grand-loto-national-du-logement-une-convention-inedite-entre-la-gdj-la-sni-et-cle-en-mains-241/ (Direct Infos Gabon, 22/12/2026) | https://www.gabonreview.com/grand-loto-national-du-logement-une-maison-equipee-a-gagner-pour-10-000-fcfa/ (Gabonreview, 22/12/2026) | https://agpgabon.ga/gabon-habitat-le-grand-loto-national-du-logement-annonce-pour-le-23-decembre/ (AGP, 22/12/2026)"
+  ],
+  "credits": "Photos : AGP (bénéficiaires de l'allocation handicap ; taxis Taxi Gab+ à Oyem), Gabon Media Time (agence bancaire ; marché de Ngouéma), Gabonreview (Dr Maël Ndao Eteno ; inauguration du marché, communication présidentielle), Direct Infos Gabon (signature de la convention du Grand Loto National du Logement), Unsplash (Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Handicap #CNAMGS #Banque #Cemac #Sante #Oyem #WoleuNtem #Logement"
+}

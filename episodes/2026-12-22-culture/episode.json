@@ -1,0 +1,62 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "22 DÉC. 2026",
+  "title": "Lord Ekomy Ndong en show ce samedi 26 décembre au Grand Lounge de Libreville 🎤🇬🇦 Un pionnier du rap gabonais, prix Kora 2013, remonte sur scène !",
+  "cover_title": "LORD EKOMY\nSAMEDI 26",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1526218626217-dc65a29bb444?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "SAMEDI :\nLORD EKOMY\nEN SHOW",
+      "voice": "Une légende du rap gabonais remonte sur scène à Libreville ce samedi !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabon Media Time · 22/12/2026",
+      "focus": [0.52, 0.42],
+      "kicker": "SAMEDI 26",
+      "headline": "LORD EKOMY\nNDONG",
+      "voice": "Lord Ékomi Ndong monte sur scène ce samedi 26 décembre à 21 h 30, au Grand Lounge de Libreville. Pour lui, ce mois de décembre est un vrai festival de hip-hop !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabon Media Time · 22/12/2026",
+      "focus": [0.62, 0.35],
+      "kicker": "UNE LÉGENDE",
+      "headline": "PRIX KORA\nEN 2013",
+      "voice": "Au début des années 90, il mélange le rap au mvet et au ngombi. En solo, son album Ibogaïne lui fait gagner la Kora du meilleur artiste d'Afrique centrale en 2013."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1547661198-888c249734e7?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Le retour sur scène d'un pionnier du rap gabonais",
+      "clear": "Samedi 26 déc. à 21 h 30, au Grand Lounge",
+      "voice": "Rendez-vous samedi 26 décembre à 21 h 30, au Grand Lounge, à Libreville. Le prix des billets n'est pas encore annoncé : garde un œil sur ses réseaux !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1565145368739-29e5a81be478?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos : Gabon Media Time, « Libreville : Lord Ekomy Ndong en show le 26 décembre au Grand Lounge ! », 22/12/2026 : https://gabonmediatime.com/libreville-lord-ekomy-ndong-en-show-le-26-decembre-au-grand-lounge/"
+  ],
+  "credits": "Photo de l'article : Gabon Media Time (Lord Ekomy Ndong). Photos d'illustration : Unsplash (Kamil Feczko, Beer Drinker, Nicolas Lobos).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #RapGabonais #LordEkomyNdong #HipHop #pourtoi",
+  "cover_shot_scene": 1
+}

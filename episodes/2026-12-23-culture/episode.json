@@ -1,0 +1,62 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "23 DÉC. 2026",
+  "title": "Libreville a vécu sa toute première Fashion Week 👗🇬🇦 Cinq jours de mode, 60 mannequins et un grand défilé au Radisson Blu !",
+  "cover_title": "FASHION WEEK\nLIBREVILLE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1787779338083-92170d1afa57?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "LA MODE\nGABONAISE\nDÉFILE",
+      "voice": "Libreville vient de vivre sa première Fashion Week. Cinq jours de mode, on te raconte !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "L'Union · 21/12/2026",
+      "kicker": "18 DÉCEMBRE",
+      "headline": "LE GRAND\nDÉFILÉ",
+      "voice": "Le 18 décembre, au Radisson Blu, le grand défilé a fait monter sur le podium des créateurs d'ici, mais aussi du Congo, du Bénin et du Sénégal."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "source": "L'Union · 21/12/2026",
+      "kicker": "1RE ÉDITION",
+      "headline": "60\nMANNEQUINS",
+      "voice": "Derrière l'événement, le Libreville Fashion Council de Shawn André Oyini. Soixante mannequins ont été choisis parmi plus de deux cents candidatures. Sa devise : créer, montrer, construire."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1545640746-dc50841f9926?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "CE QU'IL\nY AVAIT",
+      "problem": "1re Fashion Week de Libreville, du 15 au 19 décembre",
+      "clear": "Défilé, Creative Market et formations gratuites",
+      "voice": "C'était du 15 au 19 décembre : un Creative Market à la Baie des Rois, des formations gratuites en couture, et le grand défilé. Une première pour Libreville !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1768212566108-4ce4f329e4d2?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y étais ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y étais ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (défilé du 18 décembre, créateurs invités) : L'Union, « Libreville Fashion Week : quand les créateurs africains rivalisent d'audace et de talent », 21/12/2026 : https://www.union.sonapresse.com/fr/libreville-fashion-week-quand-les-createurs-africains-rivalisent-daudace-et-de-talent",
+    "Infos (organisateur, casting, programme) : Gabon Media Time, « Libreville Fashion Week : cinq jours pour propulser la mode gabonaise sur le devant de la scène », 24/11/2026 : https://gabonmediatime.com/libreville-fashion-week-cinq-jours-pour-propulser-la-mode-gabonaise-sur-le-devant-de-la-scene/",
+    "Infos (recoupement) : Gabonews, « Libreville Fashion Week : Shawn André Oyini veut faire de la mode gabonaise une véritable industrie », 24/11/2026 : https://www.gabonews.com/fr/actus/arts-culture/article/libreville-fashion-week-shawn-andre-oyini-veut"
+  ],
+  "credits": "Photo de l'article : L'Union (défilé de la Libreville Fashion Week). Photos d'illustration : Unsplash (Ben Iwara, Kévin et Laurianne Langlais, WyteShot).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #LibrevilleFashionWeek #ModeGabonaise #FashionWeek #pourtoi",
+  "cover_shot_scene": 1
+}

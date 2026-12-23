@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "23 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "TotalEnergies EP Gabon : après l'échec de la conciliation, l'ONEP maintient sa grève illimitée du 29 décembre",
+  "cover_title": "PÉTROLE :\nGRÈVE LE 29\nDÉCEMBRE ?",
+  "cover_name": "Sylvain Mayabi Binet · SG de l'ONEP",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Africaleadnews · 30/10/2026",
+      "kicker": "ACTU GABON",
+      "headline": "PÉTROLE :\nGRÈVE\nLE 29 ?",
+      "headline_size": 140,
+      "voice": "Chez Total Énergies Gabon, une grève illimitée pourrait démarrer le 29 décembre. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Sylvain Mayabi Binet",
+        "role": "Secrétaire général de l'ONEP",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 23/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL DÉNONCE",
+      "headline": "CONCILIATION\nÉCHOUÉE",
+      "voice": "Le syndicat des employés du pétrole, l'Onep, dirigé par Sylvain Mayabi Binet, conteste le licenciement d'un chef de champ, quinze ans de service. Lundi, la conciliation a échoué. Le syndicat accuse l'inspecteur du travail de partialité et appelle le gouvernement à arbitrer."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gr.jpg",
+      "credit": "Photo : Gabonreview · 22/12/2026",
+      "focus": [
+        0.3,
+        0.45
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "SIX JOURS\nPOUR UN ACCORD",
+      "problem": "Sans accord : grève illimitée le 29 déc. à 0 h 01",
+      "clear": "Piste proposée : nommer un médiateur",
+      "voice": "De son côté, Total Énergies maintient le licenciement pour faute grave. L'inspecteur du travail propose de nommer un médiateur. Sans accord, la grève démarre le 29 décembre à minuit. Elle pourrait toucher la production de pétrole en cette fin d'année."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Africaleadnews · 30/10/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Échec de la conciliation du 21/12/2026 à Port-Gentil entre TotalEnergies EP Gabon et l'ONEP (secrétaire général Sylvain Mayabi Binet) sur le licenciement d'un chef de champ (15 ans d'ancienneté), TotalEnergies maintient la faute grave, l'inspecteur spécial du travail recommande un médiateur, lettre de l'ONEP du 21/12/2026 accusant l'inspecteur de partialité, grève illimitée prévue le mardi 29 décembre 2026 à 00 h 01 : https://gabonactu.com/blog/2026/12/23/totalenergies-gabon-lonep-accuse-linspection-du-travail-de-partialite/ (23/12/2026) | https://www.gabonreview.com/totalenergies-ep-gabon-lechec-de-la-conciliation-rapproche-lonep-dune-greve-illimitee/ (22/12/2026) | https://gabonmediatime.com/crise-a-totalenergies-ep-gabon-lonep-denonce-la-partialite-de-linspecteur-special-du-travail/ (22/12/2026)",
+    "Photos : Sylvain Mayabi Binet (archive) : https://africaleadnews.com/2026/10/30/gabon-lonep-reclame-toute-la-lumiere-et-un-renforcement-de-la-securite-apres-le-naufrage-du-prospector-5/ (30/10/2026), identité confirmée par https://www.gabonreview.com/foiee-quatre-syndicats-unissent-leurs-forces-pour-porter-la-voix-des-travailleurs-des-secteurs-extractifs-et-energetiques/ (24/08/2026) | illustration pétrole : Gabonreview (22/12/2026)"
+  ],
+  "credits": "Photos : Africaleadnews (Sylvain Mayabi Binet, archive du 30/10/2026), Gabonreview (illustration, 22/12/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PortGentil #Pétrole #Grève #ONEP"
+}

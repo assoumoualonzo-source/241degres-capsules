@@ -1,0 +1,180 @@
+{
+  "type": "info",
+  "date": "23 DÉC. 2026",
+  "title": "Le poulet du Gabon sur le marché dès le 24 décembre, Oligui Nguema inaugure le barrage de Kinguélé Aval, Noël et Nouvel An fériés et payés, Africa N°1 : l'État détient 87 %, vacations du bac : la fausse annonce démentie : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01c.jpg",
+      "credit": "Photo : Gabonactu · 23/12/2026",
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "kicker": "1 · TON ASSIETTE",
+      "headline": "POULET DU GABON\nDÈS DEMAIN",
+      "problem": "Le poulet importé sera interdit à partir du 1er janvier",
+      "clear": "Vente à la Centrale d'achats du Gabon, du 24 au 31 décembre",
+      "images": [
+        "shots/01c.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonactu · 23/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.35,
+          0.7
+        ]
+      ],
+      "voice": "Première info, ton assiette. Dès demain, le 24 décembre, le poulet élevé au Gabon arrive sur le marché : 500 tonnes. Le gouvernement annonce 1 750 francs le kilo pour le poulet abattu. La raison : le poulet importé sera interdit dès le 1er janvier. Dans le Grand Libreville, la vente se fait à la Centrale d'achats, jusqu'au 31 décembre.",
+      "cover": "POULET DU GABON DÈS LE 24"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02a.jpg",
+      "credit": "Photo : AGP · 23/12/2026",
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "kicker": "2 · L'ÉLECTRICITÉ",
+      "headline": "KINGUÉLÉ AVAL :\nLE BARRAGE OUVRE",
+      "problem": "Les coupures de courant pèsent sur le Grand Libreville",
+      "clear": "35 mégawatts de plus attendus sur le réseau de la capitale",
+      "images": [
+        "shots/02c.jpg",
+        "shots/02b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 20/11/2026",
+        "Photo : L'Union · 11/11/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 2.5
+      },
+      "voice": "Deuxième info, l'électricité. Ce mercredi, le président Brice Clotaire Oligui Nguema inaugure la centrale hydroélectrique de Kinguélé Aval, dans le Komo-Kango. Ce barrage doit envoyer 35 mégawatts de plus sur le réseau du Grand Libreville. L'objectif : moins de coupures de courant. Les détails de la cérémonie seront donnés dans les prochains comptes rendus.",
+      "cover": "KINGUÉLÉ AVAL : LE BARRAGE OUVRE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03a.jpg",
+      "credit": "Photo : Gabon Media Time · 23/12/2026",
+      "focus": [
+        0.45,
+        0.45
+      ],
+      "kicker": "3 · TES FÊTES",
+      "headline": "NOËL : FÉRIÉ,\nCHÔMÉ ET PAYÉ",
+      "problem": "Les agences SEEG ferment le 24 décembre à 11 h",
+      "clear": "25 décembre et 1er janvier fériés ; paie la SEEG par mobile money",
+      "images": [
+        "shots/03b.jpg"
+      ],
+      "image_credits": [
+        "Photo : SEEG / Gabonreview · 23/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.5
+        ]
+      ],
+      "voice": "Troisième info, tes fêtes. C'est officiel : le vendredi 25 décembre est férié, chômé et payé dans tout le pays. Pareil pour le vendredi 1er janvier. Attention : les agences de la S E E G ferment jeudi à 11 heures et rouvrent samedi à 8 heures. Pour payer ou acheter tes unités, passe par le mobile money.",
+      "cover": "NOËL : FÉRIÉ ET PAYÉ"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04b.jpg",
+      "credit": "Photo : Gabonactu · 23/12/2026",
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "kicker": "4 · LA RADIO",
+      "headline": "AFRICA N°1 :\nL'ÉTAT À 87 %",
+      "problem": "La radio historique est en difficulté depuis des années",
+      "clear": "Le Gabon devient l'actionnaire principal et prépare sa relance",
+      "images": [
+        "shots/04c.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 22/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.55,
+          0.45
+        ]
+      ],
+      "voice": "Quatrième info, la radio. Africa numéro 1, la grande radio panafricaine née à Libreville, repasse sous le contrôle du Gabon. Le partenaire libyen a cédé ses parts, lors d'une réunion au Caire. L'État gabonais détient désormais 87 % de la radio. Prochaine étape : remettre de l'ordre dans ses finances et moderniser ses équipements pour la relancer.",
+      "cover": "AFRICA N°1 : L'ÉTAT À 87 %"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1678221895477-5eb594f6aa4f?w=2400&q=85",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "kicker": "5 · L'ÉCOLE",
+      "headline": "VACATIONS DU BAC :\nFAUSSE ANNONCE",
+      "problem": "Un message promet la paie des vacations les 24 et 28 décembre",
+      "clear": "Le ministère dément : attends ses annonces officielles",
+      "images": [
+        "https://images.unsplash.com/photo-1678221895477-5eb594f6aa4f?w=2400&q=85"
+      ],
+      "image_credits": [
+        ""
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "voice": "Cinquième info, l'école. Un message circule sur les réseaux : les vacations du bac seraient payées le 24 et le 28 décembre. C'est faux. Le ministère de l'Éducation nationale dément cette annonce. Les enseignants attendent toujours cet argent, après les examens. Alors avant de partager une info, vérifie qu'elle vient d'une source officielle.",
+      "cover": "VACATIONS : FAUSSE ANNONCE"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Ton assiette : lancement de la vente du « Poulet du Gabon » (POUFA) le 24/12/2026, premier stock de 500 tonnes, 1 350 FCFA le kg à la ferme et 1 750 FCFA le poulet entier abattu (prix subventionné), vente au marché de la Centrale d'achats du Gabon du 24 au 31/12 dans le Grand Libreville, arrêt des importations de poulet de chair au 01/01/2027 : https://directinfosgabon.com/poulet-made-in-gabon-la-volaille-disponible-a-partir-du-24-decembre-a-la-centrale-dachats-du-gabon/ (Direct Infos Gabon, 22/12/2026) | https://gabonmediatime.com/souverainete-alimentaire-le-poulet-du-gabon-debarque-sur-les-etals-des-le-24-decembre/ (Gabon Media Time, 18/12/2026) | https://fr.infosgabon.com/poufa-au-gabon-500-tonnes-de-poulet-attendues-sur-le-marche-des-le-24-decembre-cap-sur-la-souverainete-alimentaire/ (Infos Gabon, 18/12/2026)",
+    "Chef de l'État / électricité : inauguration le 23/12/2026 par Brice Clotaire Oligui Nguema de la centrale hydroélectrique de Kinguélé Aval (Komo-Kango, Estuaire), puissance installée de 35 MW pour le réseau du Grand Libreville : https://agpgabon.ga/gabon-electricite-oligui-nguema-inaugurera-ce-mercredi-la-centrale-hydroelectrique-de-kinguele-aval-dans-le-komo-kango/ (AGP, 23/12/2026) | https://www.gabonreview.com/kinguele-aval-le-raccordement-acheve-35-mw-attendus-sur-le-reseau-electrique-en-decembre/ (Gabonreview, 20/11/2026) | https://www.union.sonapresse.com/fr/la-seeg-sous-pression-et-kinguele-aval-comme-test-general (L'Union, 11/11/2026)",
+    "Tes fêtes : communiqué du ministère du Travail publié dans L'Union, 25/12/2026 et 01/01/2027 fériés, chômés et payés ; communiqué SEEG, agences fermées du 24/12 à 11 h au 25/12, réouverture le 26/12 à 8 h, paiements et achats EDAN via partenaires agréés, Airtel Money, Moov Money et BGFIMobile : https://gabonmediatime.com/gabon-le-25-decembre-declare-ferie-chome-et-paye/ (Gabon Media Time, 23/12/2026) | https://www.gabonreview.com/communique-seeg-fermeture-exceptionnelle-des-agences-commerciales-pour-noel/ (Gabonreview, 23/12/2026) | https://gabonactu.com/blog/2026/12/23/seeg-fermeture-exceptionnelle-des-agences-commerciales-2/ (Gabonactu, 23/12/2026)",
+    "La radio : communiqué du ministère de la Communication et des Médias, transfert des 5 200 actions (52 %) de la LAIP libyenne approuvé les 20 et 21/12/2026 au Caire, l'État gabonais passe de 35 à 87 % du capital d'Africa N°1 : https://agpgabon.ga/gabon-medias-letat-gabonais-porte-sa-participation-a-87-du-capital-de-la-radio-africa-n1/ (AGP, 22/12/2026) | https://gabonactu.com/blog/2026/12/23/medias-letat-gabonais-reprend-le-controle-dafrica-n1-avec-87-du-capital/ (Gabonactu, 23/12/2026)",
+    "L'école : démenti du ministère de l'Éducation nationale et de l'Instruction civique (Cellule Com) sur un supposé paiement des vacations du baccalauréat général et technologique les 24 et 28/12/2026 : https://gabonmediatime.com/education-nationale-dementi-autour-dun-suppose-paiement-des-vacations-les-24-et-28-decembre/ (Gabon Media Time, 23/12/2026, visuel officiel du ministère)"
+  ],
+  "credits": "Photos : Gabonactu (ferme avicole de Nkolayop ; délégation gabonaise d'Africa N°1 au Caire), AGP (barrage de Kinguélé Aval ; signature au Caire), Gabonreview (vue aérienne de Kinguélé Aval ; agence SEEG de Nzeng-Ayong, © SEEG), L'Union (barrage de Kinguélé Aval), Gabon Media Time (fêtes de Noël), Unsplash (Libreville ; tableau noir)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #PouletDuGabon #MadeInGabon #KingueleAval #Electricite #SEEG #Noel #AfricaN1 #Education"
+}

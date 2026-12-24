@@ -1,0 +1,186 @@
+{
+  "type": "info",
+  "date": "24 DÉC. 2026",
+  "title": "Bus CNT : les prix des abonnements, coupure d'eau samedi à Libreville, audit complet de l'Agasa, le Médiateur de la République prête serment devant Oligui Nguema, accord État-patronat pour l'emploi : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02a.jpg",
+      "credit": "Photo : Infos Gabon · 22/12/2026",
+      "focus": [
+        0.55,
+        0.55
+      ],
+      "kicker": "1 · LE TRANSPORT",
+      "headline": "BUS CNT :\nLES PRIX SONT LÀ",
+      "problem": "Se déplacer coûte cher aux familles du Grand Libreville",
+      "clear": "Pass mensuel de 3 000 à 35 000 F selon ton profil",
+      "images": [
+        "shots/02c.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 24/05/2026"
+      ],
+      "image_focus": [
+        [
+          0.62,
+          0.5
+        ]
+      ],
+      "voice": "Première info, le transport. Les bus de la C N T, la Compagnie nationale de transport, ont leurs abonnements. Par mois : 3 000 francs pour le pass social, 5 000 pour un élève, 8 000 pour un étudiant, 17 000 pour le pass urbain. Pour une famille, 35 000 francs. La date de départ n'est pas encore fixée.",
+      "cover": "BUS CNT : LES PRIX DES PASS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01a.jpg",
+      "credit": "Photo : Gabon Media Time · 24/12/2026",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "2 · L'EAU",
+      "headline": "SAMEDI :\nCOUPURE D'EAU",
+      "problem": "Travaux sur une grosse conduite du front de mer",
+      "clear": "Pas d'eau de 8 h 30 à 15 h 30 : fais tes réserves",
+      "images": [
+        "shots/01a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 24/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.35,
+          0.45
+        ]
+      ],
+      "voice": "Deuxième info, l'eau. Ce samedi 26 décembre, pas d'eau de 8 heures 30 à 15 heures 30 dans plusieurs quartiers de Libreville : Camp de Police, Prix Import, Mbolo, Montée de Louis, Maringa et une partie de Batterie 4. La S E E G déplace une conduite pour le chantier de l'échangeur Jeanne Ebori. Fais tes réserves dès vendredi.",
+      "cover": "COUPURE D'EAU CE SAMEDI"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03b.jpg",
+      "credit": "Photo : Gabonactu · 23/12/2026",
+      "focus": [
+        0.45,
+        0.35
+      ],
+      "kicker": "3 · TON ASSIETTE",
+      "headline": "AGASA :\nAUDIT COMPLET",
+      "problem": "L'affaire de l'huile Cuisin'Or a semé le doute sur les contrôles",
+      "clear": "Une équipe va vérifier comptes, organisation et méthodes",
+      "images": [
+        "shots/03a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 24/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "lower_third": {
+        "name": "Pacôme Kossy",
+        "role": "Ministre de l'Agriculture",
+        "at": 2.5
+      },
+      "voice": "Troisième info, ton assiette. Après l'affaire de l'huile Cuisin'Or, le ministre de l'Agriculture, Pacôme Kossy, annonce un audit complet de l'Agasa. C'est l'agence qui contrôle ce que tu manges. Son directeur général est suspendu. Ses comptes, son organisation et ses méthodes seront vérifiés. Le but : que tu puisses de nouveau faire confiance aux contrôles.",
+      "cover": "AGASA : AUDIT COMPLET"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04b.jpg",
+      "credit": "Photo : Gabonreview · 23/12/2026",
+      "focus": [
+        0.62,
+        0.35
+      ],
+      "kicker": "4 · TES DROITS",
+      "headline": "MÉDIATEUR :\nIL PRÊTE SERMENT",
+      "problem": "Beaucoup restent bloqués face à l'administration",
+      "clear": "Le Médiateur reçoit tes plaintes contre les services publics",
+      "images": [
+        "shots/04c.jpg",
+        "shots/04a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 23/12/2026",
+        "Photo : Gabon Media Time · 24/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.4
+        ],
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "lower_third": {
+        "name": "Guy Rossatanga-Rignault",
+        "role": "Médiateur de la République",
+        "at": 2.5
+      },
+      "voice": "Quatrième info, tes droits. Mercredi, devant le président Brice Clotaire Oligui Nguema, Guy Rossatanga-Rignault a prêté serment comme Médiateur de la République. Son adjoint est Franck Ndjimbi. Leur rôle : recevoir tes plaintes si un service public te bloque ou te traite mal, et chercher une solution à l'amiable. Leur mandat dure cinq ans.",
+      "cover": "LE MÉDIATEUR PRÊTE SERMENT"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05b.jpg",
+      "credit": "Photo : Gabonreview · 24/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "kicker": "5 · L'EMPLOI",
+      "headline": "ÉTAT ET PATRONS :\nACCORD SIGNÉ",
+      "problem": "Le plan 2026-2030 compte sur les entreprises pour investir",
+      "clear": "Plus de contrats pour les PME gabonaises et des formations",
+      "images": [
+        "shots/05a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 24/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "voice": "Cinquième info, l'emploi. Ce jeudi, le gouvernement et la Fédération des entreprises du Gabon ont signé un accord. Le plan du pays jusqu'en 2030 attend environ 27 000 milliards de francs d'investissements. Près des deux tiers doivent venir des entreprises. Promesse : plus de contrats pour les petites entreprises gabonaises, plus de formations et plus d'emplois.",
+      "cover": "ÉTAT ET PATRONS : ACCORD SIGNÉ"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Le transport : grille tarifaire de la Compagnie nationale de transport (CNT) dévoilée par le ministère des Transports, abonnements mensuels : pass social 3 000 FCFA, pass élève 5 000 FCFA, pass étudiant 8 000 FCFA, pass urbain 17 000 FCFA, pass famille 35 000 FCFA (un bénéficiaire et deux ayants droit), date de démarrage non précisée : https://agpgabon.ga/gabon-transport-urbain-la-cnt-fixe-ses-abonnements-mensuels-entre-3-000-et-35-000-fcfa/ (AGP, 23/12/2026) | https://fr.infosgabon.com/gabon-de-200-fcfa-le-trajet-a-35-000-fcfa-le-pass-familial-la-cnt-deploie-son-offre-tarifaire-dans-le-grand-libreville-et-vers-linterieur-du-pays (Infos Gabon, 22/12/2026)",
+    "L'eau : communiqué SEEG, travaux de déviation de la conduite DN200 du front de mer pour le chantier de l'échangeur Jeanne Ebori, eau coupée le samedi 26/12/2026 de 8 h 30 à 15 h 30 à Camp de Police, Prix Import, Mbolo, Hôtel des Affaires étrangères, Montée de Louis, Maringa et une partie de Batterie 4 : https://gabonmediatime.com/interruption-deau-le-26-decembre-suite-aux-travaux-de-deviation-de-la-conduite-dn200/ (Gabon Media Time, 24/12/2026) | https://directinfosgabon.com/seeg-travaux-de-maintenance-plusieurs-quartiers-sans-eau-le-samedi-26-decembre/ (Direct Infos Gabon, 24/12/2026)",
+    "Ton assiette : le 22/12/2026, le ministre de l'Agriculture Pacôme Kossy annonce un audit complet (financier, administratif, organisationnel, ressources humaines, processus) de l'Agasa après l'affaire Cuisin'Or ; DG Jean Delors Biyogue Bi Ntougou suspendu à titre conservatoire, intérim confié au commandant Guy Oscar Sadibi Mapangou : https://gabonmediatime.com/gabon-vers-un-audit-complet-de-lagasa/ (Gabon Media Time, 24/12/2026) | https://gabonactu.com/blog/2026/12/23/affaire-dhuile-cuisinor-place-desormais-a-laudit-de-lagasa/ (Gabonactu, 23/12/2026)",
+    "Chef de l'État / tes droits : le 23/12/2026 au Palais Rénovation, Brice Clotaire Oligui Nguema reçoit le serment de Guy Rossatanga-Rignault, Médiateur de la République, Défenseur des droits, et de Franck Ndjimbi, Médiateur adjoint ; mandat de cinq ans renouvelable une fois ; mission : recevoir et traiter les réclamations des personnes lésées par le fonctionnement des services publics : https://www.gabonreview.com/mediateur-de-la-republique-le-tandem-rossatanga-ndjimbi-investi/ (Gabonreview, 23/12/2026) | https://gabonmediatime.com/mediature-de-la-republique-guy-rossatanga-rignault-et-franck-ndjimbi-pretent-serment-devant-oligui-nguema/ (Gabon Media Time, 24/12/2026) | https://gabonactu.com/blog/2026/12/23/mediateur-de-la-republique-rossatanga-rignault-prete-serment-devant-oligui-nguema-et-prend-les-commandes/ (Gabonactu, 23/12/2026)",
+    "L'emploi : le 24/12/2026, accord-cadre de partenariat entre le gouvernement et la Fédération des entreprises du Gabon (FEG), sous la présidence du vice-président du gouvernement Hermann Immongault, pour le PNCD 2026-2030 ; environ 27 000 milliards de FCFA d'investissements prévus, dont près des deux tiers attendus du secteur privé ; sous-traitance pour les PME-PMI, accès au financement, formation : https://www.gabonreview.com/gabon-le-gouvernement-et-le-secteur-prive-sengagent-pour-concretiser-les-ambitions-du-pncd/ (Gabonreview, 24/12/2026) | https://gabonmediatime.com/pncd-2026-2030-letat-et-la-feg-scellent-un-accord-cadre-pour-propulser-linvestissement-prive/ (Gabon Media Time, 24/12/2026)"
+  ],
+  "credits": "Photos : Infos Gabon (bus de la CNT), Gabon Media Time (bus de la CNT ; agents de la SEEG sur une conduite DN200 ; Pacôme Kossy à l'Agasa ; photo de famille de la prestation de serment ; signature de l'accord État-FEG), Gabonactu (Pacôme Kossy), Gabonreview (Guy Rossatanga-Rignault prêtant serment et le président entre le Médiateur et son adjoint, © Communication présidentielle ; signature PNCD, © Com. VPG), Unsplash (Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CNT #Transport #SEEG #Eau #AGASA #CuisinOr #Mediateur #PNCD #Emploi"
+}

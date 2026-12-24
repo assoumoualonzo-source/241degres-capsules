@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "24 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Guy Rossatanga-Rignault prête serment : le Médiateur de la République entre en fonction",
+  "cover_title": "UN SOUCI\nAVEC L'ÉTAT ?\nIL PEUT AIDER",
+  "cover_name": "Guy Rossatanga-Rignault · Médiateur",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 23/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "UN SOUCI\nAVEC L'ÉTAT ?",
+      "headline_size": 130,
+      "voice": "Un souci avec une administration ? Le nouveau Médiateur peut t'aider. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Guy Rossatanga-Rignault",
+        "role": "Médiateur de la République",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 23/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A JURÉ",
+      "headline": "SERMENT\nPRÊTÉ",
+      "voice": "Mercredi, Guy Rossatanga-Rignault a prêté serment devant le président Oligui Nguema. Il devient Médiateur de la République et défenseur des droits, pour cinq ans. Il a juré d'agir en toute indépendance, avec honnêteté et impartialité. Son adjoint : Franck Ndjimbi."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/grm.jpg",
+      "credit": "Photo : Gabonreview · 23/12/2026",
+      "focus": [
+        0.2,
+        0.4
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TU T'ESTIMES\nLÉSÉ ?",
+      "problem": "Lésé par une administration ou une mairie ?",
+      "clear": "Le Médiateur reçoit ta réclamation",
+      "voice": "Concrètement, tu t'estimes lésé par un service public, une administration ou une mairie ? Le Médiateur reçoit les réclamations. Il les porte aux autorités et cherche un règlement à l'amiable. Reste à voir comment le saisir en pratique."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 23/12/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Prestation de serment le 23/12/2026 au Palais Rénovation, devant Brice Clotaire Oligui Nguema, de Guy Rossatanga-Rignault, Médiateur de la République, Défenseur des droits, et de Franck Ndjimbi, Médiateur adjoint ; mandat de cinq ans renouvelable une fois ; mission : recevoir et traiter les réclamations des personnes lésées par le fonctionnement des services publics (administrations, collectivités locales, établissements publics), règlement à l'amiable des différends entre l'administration et les administrés : https://gabonactu.com/blog/2026/12/23/mediateur-de-la-republique-rossatanga-rignault-prete-serment-devant-oligui-nguema-et-prend-les-commandes/ (Gabonactu, 23/12/2026) | https://www.gabonreview.com/mediateur-de-la-republique-le-tandem-rossatanga-ndjimbi-investi/ (Gabonreview, 23/12/2026) | https://agpgabon.ga/gabon-institutions-guy-rossatanga-rignault-et-son-adjoint-pretent-serment-devant-le-chef-de-letat/ (AGP, 23/12/2026)",
+    "Photos : Guy Rossatanga-Rignault prêtant serment (AGP, 23/12/2026, Communication présidentielle) | le président entre le Médiateur et son adjoint (Gabonreview, 23/12/2026)"
+  ],
+  "credits": "Photos : AGP (Guy Rossatanga-Rignault, 23/12/2026), Gabonreview (23/12/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Médiateur #DroitsDesCitoyens #ServicePublic"
+}

@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "24 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Kinguélé Aval : Oligui Nguema inaugure 35 MW de plus pour le Grand Libreville",
+  "cover_title": "35 MW DE PLUS\nMOINS DE\nCOUPURES ?",
+  "cover_name": "Brice Clotaire Oligui Nguema · Président",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 23/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "35 MW\nDE PLUS",
+      "headline_size": 140,
+      "voice": "Un nouveau barrage pour Libreville. Moins de coupures de courant ? On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "L'Union · 24/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A INAUGURÉ",
+      "headline": "KINGUÉLÉ AVAL\nEN SERVICE",
+      "voice": "Mercredi, le président Brice Clotaire Oligui Nguema a inauguré le barrage de Kinguélé Aval, près de Kango. Trente-cinq mégawatts de plus pour le Grand Libreville. Il l'a rappelé : le dernier barrage pour la capitale datait de mille neuf cent quatre-vingts."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/union.webp",
+      "credit": "Photo : L'Union · 24/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "MOINS DE\nDÉLESTAGES ?",
+      "problem": "Délestages et baisses de tension à Libreville",
+      "clear": "Objectif : environ 13 % des besoins couverts",
+      "voice": "Concrètement, ce barrage doit couvrir environ treize pour cent des besoins en électricité de la capitale. Le but : moins de délestages et moins de baisses de tension dans les quartiers. Reste à voir si tu le sentiras chez toi."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 23/12/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Inauguration le 23/12/2026 par Brice Clotaire Oligui Nguema de la centrale hydroélectrique de Kinguélé Aval (rivière Mbei, Kango, environ 90 km de Libreville), 35 MW, environ 13 % des besoins du Grand Libreville, dernier barrage pour Libreville en 1980, objectif d'atténuer délestages et baisses de tension : https://www.gabonreview.com/kinguele-aval-35-mw-de-plus-pour-le-grand-libreville-quarante-six-ans-apres-le-dernier-barrage/ (Gabonreview, 24/12/2026) | https://union.sonapresse.com/fr/kinguele-aval-oligui-nguema-inaugure-une-infrastructure-qui-vaut-35-mw (L'Union, 24/12/2026) | https://agpgabon.ga/gabon-energie-brice-clotaire-oligui-nguema-inaugure-le-barrage-hydroelectrique-de-kinguele-aval/ (AGP, 23/12/2026) | https://gabonmediatime.com/gabon-oligui-nguema-inaugure-le-barrage-de-kinguele-aval-et-ses-35-mw/ (Gabon Media Time, 23/12/2026)",
+    "Photos : Brice Clotaire Oligui Nguema (AGP, 23/12/2026, Communication présidentielle) : https://agpgabon.ga/gabon-institutions-guy-rossatanga-rignault-et-son-adjoint-pretent-serment-devant-le-chef-de-letat/ | le président devant le barrage : L'Union (24/12/2026)"
+  ],
+  "credits": "Photos : AGP (Brice Clotaire Oligui Nguema, 23/12/2026), L'Union (barrage de Kinguélé Aval, 24/12/2026). Capture d'écran : L'Union.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #KingueleAval #Electricite #Delestages #SEEG"
+}

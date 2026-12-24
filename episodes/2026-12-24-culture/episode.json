@@ -1,0 +1,53 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "24 DÉC. 2026",
+  "title": "Noël en live à Libreville 🎄🎤 Kiddo Biro et Lexical Flow en concert ce vendredi 25 décembre au Village culturel d'Ondogo, entrée à 1 000 FCFA !",
+  "cover_title": "NOËL EN LIVE\nÀ ONDOGO",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "NOËL\nEN LIVE\nÀ ONDOGO",
+      "voice": "Ce vendredi, jour de Noël, Libreville fait la fête en musique. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Gabon Media Time · 20/12/2026",
+      "kicker": "VENDREDI 25",
+      "headline": "KIDDO BIRO\nLEXICAL FLOW",
+      "focus": [0.5, 0.35],
+      "voice": "Ce vendredi 25 décembre, le Gabonais Lexical Flow partage la scène avec Kiddo Biro, figure montante venue de Guinée équatoriale. Un concert de Noël en plein air, entre deux pays voisins !"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1713592231622-34097be8e1e1?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Vendredi 25 décembre, Village culturel d'Ondogo",
+      "clear": "Entrée 1 000 FCFA, VIP 5 000 FCFA",
+      "voice": "Rendez-vous au Village culturel d'Ondogo, à Ondogo Pavé. L'entrée coûte 1 000 francs CFA, et 5 000 en V I P. Les réservations se font par téléphone."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (date, lieu, tarifs, réservations) : Gabon Media Time, « Libreville : Kiddo Biro et Lexical Flow enflamment le Village Culturel d'Ondogo ce 25 décembre », 20/12/2026 (mis à jour le 23/12/2026) : https://gabonmediatime.com/libreville-kiddo-biro-et-lexical-flow-enflamment-le-village-culturel-dondogo-ce-25-decembre/"
+  ],
+  "credits": "Photo de l'article : Gabon Media Time (Kiddo Biro et Lexical Flow, D.R.). Photos d'illustration : Unsplash (eldhose kuriyan, Kusuma, Tijs van Leur).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #Noël #ConcertDeNoël #MusiqueGabonaise #pourtoi",
+  "cover_shot_scene": 1
+}

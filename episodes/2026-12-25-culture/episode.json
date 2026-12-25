@@ -1,0 +1,56 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "25 DÉC. 2026",
+  "title": "Fally Ipupa vient finir l'année à Libreville 🎤🔥 Mercredi 30 décembre, 20 h au Palais des Congrès, billets dès 30 000 FCFA !",
+  "cover_title": "FALLY IPUPA\nLE 30 DÉCEMBRE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "FALLY\nIPUPA\nLE 30",
+      "voice": "Fally Ipupa vient finir l'année à Libreville. Voici tout ce qu'il faut savoir."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "Strong2kin Moov · 22/11/2026",
+      "kicker": "MERCREDI 30",
+      "headline": "FALLY IPUPA\nÀ LIBREVILLE",
+      "focus": [0.5, 0.3],
+      "voice": "Le mercredi 30 décembre, la veille du réveillon, la superstar congolaise Fally Ipupa monte sur la scène du Palais des Congrès de Libreville. Au programme : un grand show de fin d'année et ses grands classiques."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Mercredi 30 décembre, Palais des Congrès de Libreville",
+      "clear": "Show à 20 h, billets dès 30 000 FCFA sur events.ga",
+      "voice": "Le show commence à 20 heures, et les portes de la salle ouvrent à 18 heures. Les billets sont à partir de 30 000 francs CFA, en vente en ligne."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1758550445758-165aeab5b26e?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu vas voir Fally ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Date, lieu et billetterie : Gabon Media Time, « Libreville : Tayc et Fally Ipupa, deux dates à retenir pour les fêtes de fin d'année », 02/12/2026 : https://gabonmediatime.com/libreville-tayc-et-fally-ipupa-deux-dates-a-retenir-pour-les-fetes-de-fin-dannee/",
+    "Photo, programme (show de fin d'année, grands classiques) : Strong2kin Moov, « Fally Ipupa en concert à Libreville : rendez-vous le 30 décembre 2026 au Palais des Congrès », 22/11/2026 : https://www.strong2kinmoov.com/2026/11/22/fally-ipupa-en-concert-a-libreville-rendez-vous-le-30-decembre-2026-au-palais-des-congres/",
+    "Horaires (portes 18 h, show 20 h) et prix (dès 30 000 FCFA) : Le Pratique du Gabon, fiche « Fally Ipupa », consultée le 25/12/2026 : https://lepratiquedugabon.com/evenements/fally-ipupa/",
+    "Date et lieu (confirmation) : Mbote, « Fally Ipupa attendu le 30 décembre au Palais des Congrès de Libreville », 23/11/2026 : https://mbote.cd/a-la-une/fally-ipupa-attendu-le-30-decembre-au-palais-des-congres-de-libreville/209343/"
+  ],
+  "credits": "Photo de l'article : Strong2kin Moov (Fally Ipupa, D.R.). Photos d'illustration : Unsplash (Samuel Regan-Asante, eldhose kuriyan, Marcel Strauß).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #FallyIpupa #ConcertLibreville #PalaisDesCongrès #pourtoi",
+  "cover_shot_scene": 1
+}

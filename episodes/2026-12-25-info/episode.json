@@ -1,0 +1,180 @@
+{
+  "type": "info",
+  "date": "25 DÉC. 2026",
+  "title": "Rougeole : 86 cas confirmés et une vaccination annoncée, handicap : l'allocation 2026 payée jusqu'au 29 janvier, Oligui Nguema lance 11 km de routes à Mitzic, pétrole : la grève du 29 décembre suspendue, sans-papiers : près de 100 retours d'ici le 31 décembre : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01a.jpg",
+      "credit": "Photo : Gabon Mail Infos · 23/12/2026",
+      "focus": [
+        0.4,
+        0.4
+      ],
+      "kicker": "1 · TA SANTÉ",
+      "headline": "ROUGEOLE :\n86 CAS CONFIRMÉS",
+      "problem": "Trois enfants non vaccinés sont morts, Ntoum est le premier foyer",
+      "clear": "Vaccination bientôt pour les 6-59 mois : vérifie le carnet",
+      "images": [
+        "shots/01a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Mail Infos · 23/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.2,
+          0.35
+        ]
+      ],
+      "lower_third": {
+        "name": "Elsa Nkana Ayo ép. Bivigou",
+        "role": "Ministre de la Santé",
+        "at": 2.5
+      },
+      "voice": "Première info, ta santé. La rougeole progresse au Gabon. Le ministère de la Santé compte 86 cas confirmés, surtout à Ntoum et à Libreville. Trois enfants sont morts, et aucun n'était vacciné. Une campagne de vaccination arrive dans les prochains jours pour les enfants de 6 à 59 mois. Vérifie dès maintenant le carnet de vaccination de tes enfants.",
+      "cover": "ROUGEOLE : 86 CAS CONFIRMÉS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02b.jpg",
+      "credit": "Photo : Gabon Media Time · 25/12/2026",
+      "focus": [
+        0.55,
+        0.6
+      ],
+      "kicker": "2 · LA SOLIDARITÉ",
+      "headline": "HANDICAP :\nL'ALLOCATION PAYÉE",
+      "problem": "Beaucoup de personnes handicapées comptent sur cette aide de l'État",
+      "clear": "Jusqu'au 29 janvier, avec ta carte CNAMGS et ta pièce d'identité",
+      "images": [
+        "shots/02a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 24/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.6,
+          0.5
+        ]
+      ],
+      "voice": "Deuxième info, la solidarité. Le paiement des allocations 2026 pour les personnes vivant avec un handicap a commencé le 23 décembre. Il dure dans tout le pays jusqu'au 29 janvier. À Libreville, ça se passe notamment au Trésor de Nzeng-Ayong. Prends ta carte C N A M G S et une pièce d'identité valide. Beaucoup trouvent le montant trop faible.",
+      "cover": "HANDICAP : L'ALLOCATION PAYÉE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03a.jpg",
+      "credit": "Photo : Gabonreview · 23/12/2026",
+      "focus": [
+        0.62,
+        0.5
+      ],
+      "kicker": "3 · LES ROUTES",
+      "headline": "MITZIC :\n11 KM DE ROUTES",
+      "problem": "Des rues abîmées freinent les déplacements et le commerce",
+      "clear": "Routes en béton sur deux ans et un nouveau marché inauguré",
+      "images": [
+        "shots/03c.jpg"
+      ],
+      "image_credits": [
+        "Photo : L'Union · 23/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.4
+        ]
+      ],
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 2.5
+      },
+      "voice": "Troisième info, les routes. À Mitzic, dans le Woleu-Ntem, le président Brice Clotaire Oligui Nguema a lancé mardi l'aménagement de 11 kilomètres de routes en béton dans la ville. Le chantier est confié à une entreprise gabonaise et doit durer deux ans. Il a aussi inauguré le nouveau marché municipal, avec des chambres froides pour garder les produits frais.",
+      "cover": "MITZIC : 11 KM DE ROUTES"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04b.jpg",
+      "credit": "Photo : Gabonactu · 25/12/2026",
+      "focus": [
+        0.45,
+        0.4
+      ],
+      "kicker": "4 · LE PÉTROLE",
+      "headline": "PÉTROLE :\nGRÈVE SUSPENDUE",
+      "problem": "Une grève chez TotalEnergies menaçait un secteur clé du pays",
+      "clear": "Médiation du ministre du Travail lundi 28 décembre à Libreville",
+      "images": [
+        "shots/04c.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonactu · 25/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.5
+        ]
+      ],
+      "voice": "Quatrième info, le pétrole. La grève prévue le 29 décembre chez TotalEnergies E P Gabon est suspendue. Le ministre du Travail, Adrien Nguema Mba, convoque le syndicat Onep et la direction lundi 28 décembre à Libreville, pour une médiation. Sept revendications seront discutées. Le but : éviter un blocage dans un secteur clé pour l'argent du pays.",
+      "cover": "PÉTROLE : LA GRÈVE SUSPENDUE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05b.jpg",
+      "credit": "Photo : Gabon Media Time · 24/12/2026",
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "kicker": "5 · L'IMMIGRATION",
+      "headline": "SANS-PAPIERS :\nRETOURS ACCÉLÉRÉS",
+      "problem": "392 étrangers en situation irrégulière attendent leur retour",
+      "clear": "Près de 100 départs du 24 au 31 décembre, avec l'appui de l'OIM",
+      "images": [
+        "shots/05b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 24/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.72,
+          0.45
+        ]
+      ],
+      "voice": "Cinquième info, l'immigration. Le gouvernement accélère le retour de 392 étrangers en situation irrégulière, interpellés lors des contrôles. Près de cent départs sont prévus entre le 24 et le 31 décembre. Les ministres des Affaires étrangères et de l'Intérieur promettent de respecter les lois et les conventions internationales, avec l'aide de l'Organisation internationale pour les migrations.",
+      "cover": "SANS-PAPIERS : 100 RETOURS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Ta santé : réunion de coordination du 21/12/2026 présidée par la ministre de la Santé, Pr Elsa Nkana Joséphine Ayo épouse Bivigou, avec l'OMS, l'UNICEF, Africa CDC et la Croix-Rouge : 86 cas de rougeole confirmés en laboratoire sur 426 cas suspects, trois décès d'enfants non vaccinés, Ntoum premier foyer devant Libreville 3, 2 et 1, campagne de vaccination prévue pour les enfants de 6 à 59 mois, 7 structures désignées pour les cas compliqués : https://gabonmediatime.com/gabon-86-cas-de-rougeole-confirmes-par-le-ministere-de-la-sante/ (Gabon Media Time, 24/12/2026) | https://gabonmailinfos.com/rougeole-au-gabon-86-cas-confirmes-et-3-enfants-decedes/ (Gabon Mail Infos, 23/12/2026)",
+    "La solidarité : paiement des allocations annuelles 2026 aux personnes vivant avec un handicap par le ministère des Affaires sociales et la CNAMGS depuis le 23/12/2026, dans toutes les provinces jusqu'au 29/01/2027, sur présentation de la carte CNAMGS et d'une pièce d'identité en cours de validité ; paiement constaté au Trésor de Nzeng-Ayong ; montant jugé insuffisant par des bénéficiaires : https://www.gabonreview.com/aide-sociale-les-allocations-annuelles-2026-aux-personnes-handicapees-en-cours-de-paiement/ (Gabonreview, 24/12/2026) | https://gabonmediatime.com/allocation-annuelle-les-personnes-vivant-avec-un-handicap-passent-a-la-caisse/ (Gabon Media Time, 25/12/2026)",
+    "Chef de l'État / les routes : le 22/12/2026 à Mitzic (Okano, Woleu-Ntem), Brice Clotaire Oligui Nguema lance les travaux d'aménagement de 11 km de voiries urbaines en béton armé, confiés à l'entreprise Le Roi des Chantiers (LRC) pour deux ans, et inaugure le marché municipal (176 étals, 32 box, 2 chambres froides) : https://www.gabonreview.com/mitzic-oligui-nguema-lance-les-travaux-damenagement-des-voiries-urbaines/ (Gabonreview, 23/12/2026) | https://fr.infosgabon.com/gabon-mitzic-accelere-sa-transformation-urbaine-oligui-nguema-mise-sur-les-routes-et-le-commerce-local (Infos Gabon, 23/12/2026) | https://union.sonapresse.com/fr/mitzic-oligui-nguema-inaugure-le-marche-municipal-et-lance-les-travaux-de-voirie (L'Union, 23/12/2026)",
+    "Le pétrole : par une correspondance du 24/12/2026, le ministre du Travail Adrien Nguema Mba convoque l'ONEP et la direction de TotalEnergies EP Gabon à une médiation le lundi 28/12/2026 à 10 h à Libreville, après l'échec de la conciliation du 21/12 à Port-Gentil ; la grève annoncée pour le 29/12 est suspendue ; sept points de revendication : https://gabonactu.com/blog/2026/12/25/petrole-la-greve-du-29-decembre-suspendue/ (Gabonactu, 25/12/2026) | https://www.info241.com/greve-chez-totalenergies-gabon-le-gouvernement-s-en-meme-et-desamorce-la-crise-du-29,12949 (Info241, 25/12/2026)",
+    "L'immigration : le 24/12/2026, séance de travail coprésidée par la ministre des Affaires étrangères Marie-Édith Tassyla-Ye-Doumbeneny et le ministre de l'Intérieur Edgar Moukoumbi, en présence de la coordonnatrice résidente du Système des Nations unies Fatou Aminata Lo, sur le retour volontaire ou l'éloignement de 392 ressortissants étrangers en situation irrégulière ; près d'une centaine de départs programmés par la DGDI du 24 au 31/12, avec l'appui de l'OIM : https://agpgabon.ga/gabon-immigration-392-ressortissants-etrangers-en-situation-irreguliere-concernes-par-des-operations-de-rapatriement/ (AGP, 24/12/2026) | https://gabonmediatime.com/immigration-clandestine-pres-de-100-rapatriements-prevus-entre-le-24-et-le-31-decembre/ (Gabon Media Time, 24/12/2026) | https://gabonactu.com/blog/2026/12/25/immigration-irreguliere-pres-de-100-retours-programmes-du-24-au-31-decembre/ (Gabonactu, 25/12/2026)"
+  ],
+  "credits": "Photos : Gabon Mail Infos (la ministre de la Santé et les experts en réunion de coordination), Gabon Media Time (paiement des allocations au Trésor de Nzeng-Ayong ; les ministres des Affaires étrangères et de l'Intérieur), Gabonreview (paiement des allocations, © D.R. ; le président lançant les travaux à Mitzic, © Com. présidentielle), L'Union (inauguration du marché de Mitzic), Gabonactu (TotalEnergies et siège de l'ONEP), Unsplash (Libreville)",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Rougeole #Vaccination #Handicap #CNAMGS #Mitzic #WoleuNtem #TotalEnergies #ONEP #Immigration"
+}

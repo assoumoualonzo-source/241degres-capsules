@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "25 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Représentativité syndicale : Adrien Nguema Mba reconnaît de possibles erreurs et promet un examen des dossiers de la CGSL",
+  "cover_title": "SYNDICATS :\nDES ERREURS ?\nIL VÉRIFIE",
+  "cover_name": "Adrien Nguema Mba · Ministre du Travail",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 13/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "SYNDICATS :\nDES ERREURS ?",
+      "headline_size": 132,
+      "voice": "Classement des syndicats contesté : le ministre du Travail promet de vérifier. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Adrien Nguema Mba",
+        "role": "Ministre du Travail et du Dialogue social",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 25/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "DES ERREURS\nPOSSIBLES",
+      "voice": "Le 23 décembre, Adrien Nguema Mba a reçu la C G S L, une confédération syndicale. Elle dit avoir présenté dix fédérations, mais sept seulement ont été retenues. Le ministre reconnaît de possibles erreurs ou oublis dans l'enquête, et promet un examen des dossiers."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/anm_gr.jpg",
+      "credit": "Photo : Gabonreview · 24/12/2026",
+      "focus": [
+        0.45,
+        0.3
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "QUI PARLE\nPOUR TOI ?",
+      "problem": "Qui porte la voix des travailleurs face aux patrons ?",
+      "clear": "Le ministre promet des réponses fondées sur le droit",
+      "voice": "Pourquoi c'est important ? Ce classement dit quels syndicats peuvent porter les demandes des travailleurs et négocier avec les patrons. C'est la base du dialogue social au Gabon. Le ministre promet des réponses fondées sur le droit."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 13/12/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Audience du 23/12/2026 entre Adrien Nguema Mba, ministre du Travail, du Plein emploi et du Dialogue social, et la Confédération générale des syndicats libres (CGSL) sur l'arrêté de représentativité syndicale (décret n°0043) : dix fédérations présentées, sept retenues selon la CGSL ; le ministre reconnaît de possibles erreurs ou omissions et annonce un examen des dossiers : https://gabonactu.com/blog/2026/12/25/representativite-syndicale-la-cgsl-reclame-des-eclaircissements-sur-le-classement-des-organisations/ (Gabonactu, 25/12/2026) | https://www.gabonreview.com/representativite-syndicale-la-cgsl-interpelle-adrien-nguema-mba/ (Gabonreview, 24/12/2026)",
+    "Photo du ministre : https://www.gabonreview.com/emploi-local-climat-social-le-ministre-du-travail-recoit-la-direction-dowendo-container-terminal/ (Gabonreview, 13/12/2026)"
+  ],
+  "credits": "Photos : Gabonreview (Adrien Nguema Mba, 13/12/2026 ; audience avec la CGSL, 24/12/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Syndicats #DialogueSocial #Travail #AdrienNguemaMba"
+}

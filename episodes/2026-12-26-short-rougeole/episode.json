@@ -1,0 +1,65 @@
+{
+  "type": "short",
+  "date": "26 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Rougeole : 86 cas confirmés au Gabon, trois enfants non vaccinés décédés, une campagne de vaccination se prépare (réunion du 21/12 avec la ministre de la Santé Elsa Ayo Bivigou)",
+  "cover_title": "ROUGEOLE :\n86 CAS. ET\nTON ENFANT ?",
+  "cover_name": "Elsa Ayo Bivigou · Ministre de la Santé",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 05/03/2026",
+      "kicker": "ACTU GABON",
+      "headline": "ROUGEOLE :\n86 CAS",
+      "headline_size": 136,
+      "voice": "Rougeole : quatre-vingt-six cas confirmés au Gabon, trois enfants décédés. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Pr Elsa Ayo épouse Bivigou",
+        "role": "Ministre de la Santé",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 24/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "LE NOUVEAU BILAN",
+      "headline": "86 CAS SUR\n426 SUSPECTS",
+      "voice": "Le 21 décembre, une réunion s'est tenue en présence de la ministre de la Santé, Elsa Ayo Bivigou. Bilan : quatre-vingt-six cas confirmés sur quatre cent vingt-six suspects. Ntoum est le premier foyer. Les trois enfants décédés n'avaient reçu aucun vaccin."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/rougeole_gmt.jpg",
+      "credit": "Photo : Gabon Media Time · 24/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TON ENFANT\nEST VACCINÉ ?",
+      "problem": "Trois enfants décédés : aucun n'était vacciné",
+      "clear": "Vaccination prévue pour les 6 à 59 mois",
+      "voice": "Ce que ça change pour toi ? Une campagne de vaccination est prévue dans les prochains jours, pour les enfants de six à cinquante-neuf mois. Vérifie le carnet de ton enfant. Fièvre, boutons, toux : va vite au centre de santé."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 05/03/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Réunion du 21/12/2026 en présence de la ministre de la Santé, Pr Elsa Ayo épouse Bivigou : 86 cas de rougeole confirmés sur 426 suspects, Ntoum principal foyer, 3 décès d'enfants non vaccinés, campagne de vaccination des 6-59 mois envisagée, 7 structures pour les cas compliqués : https://gabonmediatime.com/gabon-86-cas-de-rougeole-confirmes-par-le-ministere-de-la-sante/ (Gabon Media Time, 24/12/2026) | https://gabonmailinfos.com/rougeole-au-gabon-86-cas-confirmes-et-3-enfants-decedes/ (Gabon Mail Infos, 23/12/2026)",
+    "Symptômes (fièvre, éruption, toux) et déclaration de flambée du 10/12/2026 : https://www.gabonreview.com/rougeole-le-gabon-declare-une-flambee-epidemique-dans-le-grand-libreville/ (Gabonreview, 11/12/2026)",
+    "Photo de la ministre : https://www.gabonreview.com/le-patient-ne-doit-plus-avoir-peur-de-se-rendre-a-lhopital-estime-pr-elsa-nkana-ayo-bivigou/ (Gabonreview, 05/03/2026)"
+  ],
+  "credits": "Photos : Gabonreview (Elsa Ayo Bivigou, 05/03/2026), Gabon Media Time (illustration rougeole, 24/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Rougeole #Vaccination #Santé #Ntoum"
+}

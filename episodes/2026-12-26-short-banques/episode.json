@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "26 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Banques et microfinances : dès le 1er janvier 2027, 23 services deviennent gratuits (règlement de la COBAC, présidée par le gouverneur de la BEAC Yvon Sana Bangui)",
+  "cover_title": "TA BANQUE :\n23 SERVICES\nGRATUITS !",
+  "cover_name": "Yvon Sana Bangui · Président de la COBAC",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 30/11/2025",
+      "kicker": "ACTU GABON",
+      "headline": "COMPTE\nGRATUIT !",
+      "headline_size": 136,
+      "voice": "Dès le premier janvier, ta banque ne pourra plus te facturer vingt-trois services. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Yvon Sana Bangui",
+        "role": "Gouverneur de la BEAC, président de la COBAC",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Direct Infos Gabon · 24/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QUI EST DÉCIDÉ",
+      "headline": "23 SERVICES\nGRATUITS",
+      "voice": "La COBAC, le gendarme des banques d'Afrique centrale, est présidée par le gouverneur de la B E A C, Yvon Sana Bangui. Elle a adopté un nouveau règlement. Dès le premier janvier, vingt-trois services deviennent gratuits, dans les banques et les microfinances."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/banque_gmt.jpg",
+      "credit": "Photo : Gabon Media Time · 22/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "ZÉRO FRAIS\nPOUR ÇA",
+      "problem": "Ouverture et tenue de compte, RIB, retraits au GAB",
+      "clear": "Attention : SMS et cartes pourront rester payants",
+      "voice": "Concrètement : ouvrir et tenir ton compte, avoir ton R I B, domicilier ton salaire, retirer au distributeur de ta banque, voir ton solde sur l'appli : c'est gratuit. Attention, les alertes SMS et certains paiements par carte pourront encore être facturés."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 30/11/2025",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Règlement COBAC R-2026-01 adopté le 29/10/2026 à Libreville : 23 services bancaires obligatoirement gratuits dès le 1er janvier 2027 dans les banques, microfinances et établissements de paiement de la CEMAC (ouverture et tenue de compte, RIB, domiciliation de salaire, retraits aux GAB de sa banque, consultation du solde sur appli…), frais possibles pour SMS et certains paiements par carte : https://directinfosgabon.com/banques-emf-louverture-et-la-tenue-de-compte-gratuits-des-janvier-2027/ (Direct Infos Gabon, 24/12/2026) | https://gabonmediatime.com/cemac-des-le-1er-janvier-2027-23-services-bancaires-deviennent-obligatoirement-gratuits/ (Gabon Media Time, 22/12/2026) | https://ecomatin.net/cemac-la-cobac-revise-la-liste-des-services-bancaires-gratuits-a-compter-du-1er-janvier-2027 (EcoMatin, 18/12/2026)",
+    "Yvon Sana Bangui, gouverneur de la BEAC et président de la COBAC : https://ecomatin.net/microfinance-le-president-de-la-cobac-instruit-un-audit-independant-des-caisses-mutuelles-de-centrafrique (EcoMatin) | photo : https://www.gabonreview.com/abaca-2025-2026-elu-president-yvon-sana-bangui-erige-linstitut-monetaire-africain-en-priorite-absolue/ (Gabonreview, 30/11/2025)"
+  ],
+  "credits": "Photos : Gabonreview (Yvon Sana Bangui, 30/11/2025), Gabon Media Time (agence bancaire, 22/12/2026). Capture d'écran : Direct Infos Gabon.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Banque #COBAC #CEMAC #FraisBancaires #Argent"
+}

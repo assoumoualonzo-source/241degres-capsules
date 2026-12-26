@@ -1,0 +1,69 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 2,
+  "date": "26 DÉC. 2026",
+  "title": "De Mbigou à Orléans : Tita Nzebi fait voyager la France avec sa voix 🇬🇦🎶",
+  "cover_title": "TITA NZEBI\nFAIT VOYAGER",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "TITA NZEBI\nCHANTE LE\nGABON",
+      "voice": "Une voix gabonaise fait voyager le public en France. Écoute bien, c'est Tita Nzebi !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "image": "shots/01.jpg",
+      "focus": [0.55, 0.32],
+      "source": "Gabon Media Time · 15/12/2026",
+      "kicker": "ORLÉANS",
+      "headline": "1RE PARENTHÈSE\nMUSICALE",
+      "voice": "À Orléans, en France, la diva gabonaise Tita Nzebi a ouvert la toute première Parenthèse musicale. Une soirée intimiste, avec le soutien de la diaspora africaine et des autorités consulaires du Gabon."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "image": "shots/02.jpg",
+      "focus": [0.33, 0.35],
+      "images": ["shots/02b.jpg"],
+      "image_focus": [[0.5, 0.35]],
+      "image_credits": ["Photo : Les Echos du Congo-Brazzaville · 16/11/2026"],
+      "source": "Les Echos du Congo-Brazzaville · 16/11/2026",
+      "kicker": "15 NOVEMBRE",
+      "headline": "DE MBIGOU\nÀ VINCENNES",
+      "voice": "Originaire de Mbigou, elle avait déjà conquis l'Espace Sorano, à Vincennes, le 15 novembre. Elle y présentait l'univers de Réminiscence, son album chanté surtout en nzebi, sa langue."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1625786682948-2168238883d2?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "OÙ L'ÉCOUTER ?",
+      "problem": "Une voix de Mbigou qui fait voyager la France",
+      "clear": "Album « Réminiscence », dispo sur Spotify",
+      "voice": "Pour l'écouter, cherche Réminiscence sur Spotify. L'album est sorti le 20 février, enregistré à Paris et mixé aux Real World Studios."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton titre préféré en commentaire !",
+      "voice": "Et toi, tu connais Tita Nzebi ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (Orléans, première Parenthèse musicale, soirée intimiste, soutiens) : Gabon Media Time, « Orléans : le public en voyage dans l'univers de Tita Nzebi », 15/12/2026 : https://gabonmediatime.com/orleans-le-public-en-voyage-dans-lunivers-de-tita-nzebi/",
+    "Photos et infos (concert du 15/11/2026 à l'Espace Sorano de Vincennes, originaire de Mbigou, univers de Réminiscence) : Les Echos du Congo-Brazzaville, « Tita Nzebi à l'Espace Sorano : Veni, vidi, vici, la chanteuse gabonaise a conquis Vincennes », 16/11/2026 : https://lesechos-congobrazza.com/culture/12520-tita-nzebi-a-l-espace-sorano-veni-vidi-vici-la-chanteuse-gabonaise-a-conquis-vincennes",
+    "Album (sortie le 20/02/2026, chanté surtout en nzebi, enregistré à Paris, mixé aux Real World Studios, lecteur Spotify) : Iggy Magazine, « Tita Nzebi : Réminiscence, un album entre mémoire, identité et spiritualité », 23/02/2026 : https://www.iggymagazine.com/tita-nzebi-reminiscence-un-album-entre-memoire-identite-et-spiritualite/"
+  ],
+  "credits": "Photos des articles : Gabon Media Time (Tita Nzebi à Orléans, D.R.), Les Echos du Congo-Brazzaville (Tita Nzebi sur scène à Vincennes). Photos d'illustration : Unsplash (eldhose kuriyan, Jair Medina Nossa, Tijs van Leur).",
+  "hashtags": "#Gabon #241degres #CultureGabon #TitaNzebi #Reminiscence #MusiqueGabonaise #Nzebi #pourtoi",
+  "cover_shot_scene": 2
+}

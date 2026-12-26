@@ -1,0 +1,187 @@
+{
+  "type": "info",
+  "date": "26 DÉC. 2026",
+  "title": "Cuisin'Or : Olam répond aux vidéos, eau : 11 000 compteurs pour les ménages, inondations : alerte maintenue jusqu'au 27 décembre, santé mentale : le numéro vert 1324, emploi : l'Observatoire national de l'emploi se met en place : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01a.jpg",
+      "credit": "Photo : Gabon Media Time · 25/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "kicker": "1 · TON ASSIETTE",
+      "headline": "CUISIN'OR :\nOLAM RÉPOND",
+      "problem": "Des vidéos d'installations sales inquiètent les consommateurs",
+      "clear": "Produit suspendu, audit de l'Agasa annoncé",
+      "images": [
+        "shots/01a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 25/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "voice": "Première info, ton assiette. L'huile Cuisin'Or fait encore parler. Des vidéos d'installations sales tournent sur les réseaux. Olam Palm Gabon répond : ces images montrent l'extraction de l'huile brute, pas le raffinage fait à Lambaréné. Mais le gouvernement a suspendu le produit par précaution, et un audit de l'Agasa est annoncé. Suis bien les annonces officielles.",
+      "cover": "CUISIN'OR : OLAM RÉPOND AUX VIDÉOS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02c.jpg",
+      "credit": "Photo : Gabon Media Time · 23/12/2026",
+      "focus": [
+        0.4,
+        0.45
+      ],
+      "kicker": "2 · L'EAU",
+      "headline": "EAU : 11 000\nCOMPTEURS",
+      "problem": "Beaucoup de familles attendent un compteur depuis des mois",
+      "clear": "Priorité aux familles modestes : guette le communiqué SEEG",
+      "images": [
+        "shots/02c.jpg",
+        "shots/02b.jpg",
+        "shots/02a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 23/12/2026",
+        "Photo : L'Union · 23/12/2026",
+        "Photo : Gabonactu · 26/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.4,
+          0.45
+        ],
+        [
+          0.35,
+          0.5
+        ],
+        [
+          0.8,
+          0.75
+        ]
+      ],
+      "voice": "Deuxième info, l'eau. Le programme présidentiel « Un Gabonais, un compteur » avance. 11 000 compteurs d'eau ont été remis à la S E E G à Owendo. Ils serviront à équiper les ménages, d'abord ceux qui attendent depuis des mois, les familles modestes et les zones enclavées. La S E E G doit annoncer comment s'inscrire. Guette son communiqué.",
+      "cover": "EAU : 11 000 COMPTEURS POUR LES MÉNAGES"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03a.jpg",
+      "credit": "Photo : Gabon Media Time · 26/12/2026",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "3 · TA SÉCURITÉ",
+      "headline": "INONDATIONS :\nALERTE JUSQU'AU 27",
+      "problem": "De fortes pluies restent possibles",
+      "clear": "Vigilance en zone inondable. Urgence : 181, 182, 183",
+      "images": [
+        "shots/03a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 26/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "voice": "Troisième info, ta sécurité. Le ministère de l'Intérieur maintient l'alerte aux inondations dans le Grand Libreville jusqu'au 27 décembre, c'est demain. Si tu vis en zone inondable ou sur un terrain en pente, reste vigilant. En cas d'urgence, appelle le 181, le 182 ou le 183. Jeudi, des sinistrés du troisième arrondissement ont reçu des kits d'aide.",
+      "cover": "INONDATIONS : ALERTE JUSQU'AU 27 DÉCEMBRE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04b.jpg",
+      "credit": "Photo : Gabonreview · 23/12/2026",
+      "focus": [
+        0.15,
+        0.4
+      ],
+      "kicker": "4 · LA SANTÉ MENTALE",
+      "headline": "ERRANCE :\nAPPELLE LE 1324",
+      "problem": "Des personnes malades errent seules dans la rue",
+      "clear": "Numéro vert gratuit 1324, jour et nuit",
+      "images": [
+        "shots/04b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 23/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.15,
+          0.4
+        ]
+      ],
+      "voice": "Quatrième info, la santé mentale. Jusqu'au 3 janvier, le Centre national de santé mentale mène une opération dans le Grand Libreville. Son unité mobile repère les personnes en errance et les conduit vers les soins. Tu vois quelqu'un en détresse dans ton quartier ? Appelle le numéro vert gratuit, le 13 24. Il répond jour et nuit.",
+      "cover": "ERRANCE : UN NUMÉRO VERT, LE 1324"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05a.jpg",
+      "credit": "Photo : Gabonreview · 23/12/2026",
+      "focus": [
+        0.52,
+        0.4
+      ],
+      "kicker": "5 · L'EMPLOI",
+      "headline": "EMPLOI :\nL'ONEF SE MET EN PLACE",
+      "problem": "Sans chiffres fiables, difficile de lutter contre le chômage",
+      "clear": "L'ONEF suivra l'emploi et les besoins des entreprises",
+      "images": [
+        "shots/05a.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 23/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.52,
+          0.4
+        ]
+      ],
+      "lower_third": {
+        "name": "Alexandre Barro Chambrier",
+        "role": "Vice-président de la République",
+        "at": 3.0
+      },
+      "voice": "Cinquième info, l'emploi. L'Observatoire national de l'emploi et de la formation va enfin fonctionner. Le vice-président de la République, Alexandre Barro Chambrier, a réuni les ministres concernés. Son rôle : rassembler les chiffres de l'emploi et rapprocher les formations des besoins des entreprises. Le but : mieux lutter contre le chômage des jeunes.",
+      "cover": "EMPLOI : L'OBSERVATOIRE SE MET EN PLACE"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Ton assiette : Olam Palm Gabon répond aux photos et vidéos d'installations souillées : elles montrent l'extraction de l'huile brute (deux unités dans la Ngounié, une dans l'Estuaire), pas le raffinage fait à la raffinerie de Lambaréné (certifiée ISO 22000) ; contexte : rappel ordonné par l'AGASA le 18/12, produit suspendu à titre conservatoire par le gouvernement et audit de l'AGASA annoncé : https://gabonmediatime.com/gabon-olam-reaffirme-son-engagement-en-faveur-du-respect-des-normes-dhygiene-sur-des-sites/ (Gabon Media Time, 25/12/2026) | https://gabonactu.com/blog/2026/12/26/cuisinor-olam-palm-repond-a-la-polemique-sur-la-qualite-de-son-huile (Gabonactu, 26/12/2026)",
+    "Chef de l'État / l'eau : programme présidentiel « Un Gabonais, un compteur » : 11 000 compteurs d'eau remis à la SEEG à Owendo le 22/12/2026 par le ministère de l'Accès universel à l'eau et à l'énergie ; priorité aux demandes en attente, aux ménages défavorisés et aux zones enclavées ; modalités d'inscription à venir par communiqué de la SEEG : https://gabonactu.com/blog/2026/12/26/un-gabonais-un-compteur-11-000-compteurs-deau-mobilises-pour-les-menages (Gabonactu, 26/12/2026) | https://union.sonapresse.com/fr/eau-11-000-compteurs-remis-la-seeg (L'Union, 23/12/2026) | https://gabonmediatime.com/gabon-11-000-compteurs-deau-receptionnes-par-la-seeg/ (Gabon Media Time, 23/12/2026)",
+    "Ta sécurité : communiqué du ministère de l'Intérieur du 19/12/2026 : alerte aux inondations maintenue dans le Grand Libreville du 22 au 27/12/2026, vigilance en zones inondables et terrains en pente, urgences 181, 182, 183 ; remise de kits (congélateurs, gazinières, ventilateurs, ustensiles, enveloppes) aux sinistrés du 3e arrondissement le 24/12 par la Protection civile : https://gabonmediatime.com/grand-libreville-le-ministere-de-linterieur-maintient-lalerte-aux-inondations-du-22-au-27-decembre/ (Gabon Media Time, 20/12/2026) | https://beninwebtv.bj/gabon-lalerte-aux-inondations-maintenue-dans-le-grand-libreville-du-22-au-27-decembre/ (Benin Web TV) | https://gabonmediatime.com/libreville-le-ministere-de-linterieur-au-chevet-des-sinistres-du-3%e1%b5%89-arrondissement/ (Gabon Media Time, 26/12/2026)",
+    "La santé mentale : opération de transfert des personnes en errance du CNSM dans le Grand Libreville du 24/12/2026 au 03/01/2027, unité mobile, numéro vert gratuit 1324 accessible 24 h/24 : https://gabonmediatime.com/libreville-une-operation-de-transfert-des-personnes-errantes-du-24-decembre-au-3-janvier/ (Gabon Media Time, 26/12/2026) | https://www.gabonreview.com/sante-mentale-le-cnsm-mobilise-une-unite-mobile-pour-secourir-les-personnes-en-errance/ (Gabonreview, 23/12/2026)",
+    "L'emploi : séance de travail du 22/12/2026 présidée par le vice-président de la République Alexandre Barro Chambrier, sur instruction du chef de l'État, sur l'opérationnalisation de l'Observatoire national de l'emploi et de la formation (ONEF), dont les statuts ont été adoptés en Conseil des ministres le 15/12 : https://www.gabonreview.com/chomage-le-gabon-accelere-la-mise-en-place-de-son-observatoire-national-de-lemploi/ (Gabonreview, 23/12/2026) | https://union.sonapresse.com/index.php/fr/emplois-lexecutif-active-lonef (L'Union, 26/12/2026)"
+  ],
+  "credits": "Info 1 : photo Gabon Media Time (25/12/2026) ; Info 2 : photos Gabon Media Time (23/12/2026), L'Union (23/12/2026), Gabonactu (26/12/2026) ; Info 3 : photo Gabon Media Time (26/12/2026) ; Info 4 : photo Gabonreview (23/12/2026) ; Info 5 : photo Gabonreview (23/12/2026) ; Ouverture et fin : Unsplash",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CuisinOr #SEEG #Inondations #SantéMentale #Emploi"
+}

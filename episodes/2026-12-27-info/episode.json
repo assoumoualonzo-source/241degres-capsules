@@ -1,0 +1,203 @@
+{
+  "type": "info",
+  "date": "27 DÉC. 2026",
+  "title": "Bus CNT : les papiers pour l'abonnement mensuel, Port-Gentil : des taxis Gab vandalisés, Woleu-Ntem : 106 emplois annoncés après la tournée d'Oligui Nguema, l'humoriste Ma Nkoma est décédé, foot : Alex Moucketou-Moussounda agressé en Israël : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/01a.jpg",
+      "credit": "Photo : AGP · 27/12/2026",
+      "focus": [
+        0.55,
+        0.55
+      ],
+      "kicker": "1 · LE TRANSPORT",
+      "headline": "BUS CNT :\nLES PAPIERS",
+      "problem": "Sans le bon papier, pas d'abonnement mensuel",
+      "clear": "Élève, étudiant, GEF : chacun sa pièce. Siège ou agence PK8",
+      "images": [
+        "shots/01a.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 27/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.55,
+          0.55
+        ]
+      ],
+      "voice": "Première info, le transport. Pour l'abonnement mensuel des bus de la C N T, voici les papiers. Élève : carte scolaire. Étudiant : carte d'étudiant. Gabonais économiquement faible : carte C N A M G S. Les autres : carte d'identité, passeport ou acte de naissance. Inscription les jours ouvrés, au siège du Camp de Police ou à l'agence du PK 8.",
+      "cover": "BUS CNT : LES PAPIERS À FOURNIR"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/02a.jpg",
+      "credit": "Photo : AGP · 26/12/2026",
+      "focus": [
+        0.42,
+        0.5
+      ],
+      "kicker": "2 · TA SÉCURITÉ",
+      "headline": "TAXIS GAB\nVANDALISÉS",
+      "problem": "Vitres cassées la nuit : des frais imprévus pour les chauffeurs",
+      "clear": "Les chauffeurs demandent aux autorités de les protéger",
+      "images": [
+        "shots/02a.jpg",
+        "shots/02b.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 26/12/2026",
+        "Photo : Gabonreview · 27/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.42,
+          0.5
+        ],
+        [
+          0.3,
+          0.55
+        ]
+      ],
+      "voice": "Deuxième info, ta sécurité. À Port-Gentil, plus de dix taxis Gab ont été vandalisés entre le 24 et le 26 décembre. La nuit, quelqu'un casse la vitre côté chauffeur, sans rien voler. Les quartiers Matanda et Massuku sont touchés. Samedi, les chauffeurs se sont rassemblés pour alerter les autorités. Ils demandent des mesures pour protéger leurs véhicules.",
+      "cover": "PORT-GENTIL : TAXIS VANDALISÉS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/03b.jpg",
+      "credit": "Photo : L'Union · 26/12/2026",
+      "focus": [
+        0.42,
+        0.4
+      ],
+      "kicker": "3 · L'EMPLOI",
+      "headline": "WOLEU-NTEM :\n106 EMPLOIS",
+      "problem": "Le Nord attend des emplois et de quoi manger produit sur place",
+      "clear": "Ferme avicole de Nkolayop : des embauches dès janvier 2027",
+      "images": [
+        "shots/03b.jpg",
+        "shots/03a.jpg"
+      ],
+      "image_credits": [
+        "Photo : L'Union · 26/12/2026",
+        "Photo : Gabonreview · 23/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.42,
+          0.4
+        ],
+        [
+          0.5,
+          0.6
+        ]
+      ],
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.5
+      },
+      "voice": "Troisième info, l'emploi. Après la tournée du président Brice Clotaire Oligui Nguema dans le Woleu-Ntem, le gouvernement a fait le bilan. À Nkolayop, une ferme de poulets annonce 106 emplois directs dès janvier 2027. Il y a aussi de nouveaux marchés à Oyem et à Mitzic, des routes bitumées. Le but : produire ici ce qu'on mange.",
+      "cover": "WOLEU-NTEM : 106 EMPLOIS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/04a.jpg",
+      "credit": "Photo : Gabon Media Time · 27/12/2026",
+      "focus": [
+        0.52,
+        0.35
+      ],
+      "kicker": "4 · L'HUMOUR",
+      "headline": "MA NKOMA\nNOUS A QUITTÉS",
+      "problem": "Le Gabon du web perd l'une de ses voix les plus drôles",
+      "clear": "Le programme des obsèques sera annoncé dans les prochains jours",
+      "images": [
+        "shots/04a.jpg",
+        "shots/04b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 27/12/2026",
+        "Photo : AGP · 27/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.52,
+          0.35
+        ],
+        [
+          0.72,
+          0.35
+        ]
+      ],
+      "lower_third": {
+        "name": "Curtis Ossounda, « Ma Nkoma »",
+        "role": "Humoriste",
+        "at": 1.5
+      },
+      "voice": "Quatrième info, l'humour en deuil. L'humoriste Ma Nkoma, de son vrai nom Curtis Ossounda, est décédé ce dimanche. Il faisait rire le Gabon avec son personnage de l'épouse Ogandaga, à Port-Gentil. Derrière le rire, il dénonçait aussi les galères du quotidien. La cause du décès n'a pas été communiquée. Le programme des obsèques sera annoncé bientôt.",
+      "cover": "DEUIL : L'HUMORISTE MA NKOMA"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/05b.jpg",
+      "credit": "Photo : Gabonactu · 27/12/2026",
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "kicker": "5 · LE FOOT",
+      "headline": "MOUCKETOU\nAGRESSÉ",
+      "problem": "Un Panthère pris à partie par les supporters de son club",
+      "clear": "Il voudrait quitter l'Hapoel Petah Tikva tout de suite",
+      "images": [
+        "shots/05b.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonactu · 27/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.35
+        ]
+      ],
+      "lower_third": {
+        "name": "Alex Moucketou-Moussounda",
+        "role": "Défenseur des Panthères",
+        "at": 1.5
+      },
+      "voice": "Cinquième info, le foot. Le défenseur des Panthères Alex Moucketou-Moussounda a été agressé par des supporters de son propre club, l'Hapoel Petah Tikva, en Israël. C'était le 25 décembre, pendant un match de coupe arrêté par l'arbitre. Selon la presse, il aurait demandé à quitter le club tout de suite. La police israélienne a fait trois arrestations.",
+      "cover": "FOOT : MOUCKETOU AGRESSÉ"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Le transport : la CNT précise les pièces à fournir et les points de souscription des abonnements mensuels du réseau du Grand Libreville (élèves : carte scolaire ou certificat de scolarité ; étudiants : carte d'étudiant ou attestation d'inscription ; GEF : carte CNAMGS ; autres usagers : CNI, passeport, NIP, acte de naissance, permis, carte consulaire ou de séjour ; jours ouvrés au siège du Camp de Police, agence du PK8 et autres points de proximité), communication officielle de la CNT : https://agpgabon.ga/gabon-transport-la-cnt-precise-les-pieces-a-fournir-pour-labonnement-mensuel/ (AGP, 27/12/2026) | contexte réseau CNT : https://gabonactu.com/blog/2026/12/22/transport-terrestre-dix-lignes-annoncees-pour-le-reseau-de-la-cnt-dans-le-grand-libreville/ (Gabonactu, 22/12/2026)",
+    "Ta sécurité : plus d'une dizaine de taxis Gab vandalisés à Port-Gentil entre le 24 et le 26/12/2026 (vitre côté conducteur brisée la nuit, quartiers Matanda et Massuku), rassemblement des chauffeurs le samedi 26/12 : https://agpgabon.ga/gabon-insecurite-plus-dune-dizaine-de-taxis-gab-victimes-dactes-de-vandalisme-a-port-gentil/ (AGP, 26/12/2026) | https://www.gabonreview.com/port-gentil-devant-le-gouvernorat-les-chauffeurs-de-taxi-gab-reclament-la-fin-du-vandalisme/ (Gabonreview, 27/12/2026)",
+    "Chef de l'État / l'emploi : déclaration du porte-parole du gouvernement Emmanuel Eyeghe Nze sur les retombées du séjour du président Oligui Nguema dans le Woleu-Ntem (20-22/12/2026) : ferme avicole de Nkolayop (106 emplois directs dès janvier 2027), marchés d'Oyem et Mitzic, pont de Mbolezock, voiries d'Oyem et Mitzic : https://union.sonapresse.com/fr/woleu-ntem-le-gouvernement-salue-les-retombees-du-sejour-presidentiel (L'Union) | https://www.gabonreview.com/woleu-ntem-le-gouvernement-met-en-avant-les-retombees-economiques-de-la-tournee-presidentielle/ (Gabonreview, 23/12/2026)",
+    "L'humour : décès le dimanche 27/12/2026 de l'humoriste Curtis Ossounda Ossavou, alias « Ma Nkoma » (personnage de l'épouse Ogandaga, Port-Gentil), causes non communiquées, programme des obsèques à venir : https://agpgabon.ga/gabon-necrologie-deces-de-lhumoriste-curtis-ossounda-alias-ma-nkoma/ (AGP, 27/12/2026) | https://gabonmediatime.com/necrologie-deces-du-web-humoriste-ma-nkoma/ (Gabon Media Time, 27/12/2026)",
+    "Le foot : Alex Moucketou-Moussounda agressé par des supporters de l'Hapoel Petah Tikva le 25/12/2026 lors d'un match de Coupe d'Israël interrompu ; il aurait demandé à quitter le club ; trois arrestations : https://gabonactu.com/blog/2026/12/27/football-agresse-par-des-supporters-alex-moussounda-demande-a-quitter-son-club-en-israel/ (Gabonactu, 27/12/2026) | https://gabonmediatime.com/football-agresse-par-des-supporters-alex-moucketou-moussounda-veut-quitter-israel/ (Gabon Media Time, 27/12/2026)"
+  ],
+  "credits": "Info 1 : photo AGP (27/12/2026) ; Info 2 : photos AGP (26/12/2026) et Gabonreview (27/12/2026) ; Info 3 : photos L'Union et Gabonreview (Communication présidentielle) ; Info 4 : photos Gabon Media Time et AGP (27/12/2026) ; Info 5 : photo Gabonactu (27/12/2026) ; Ouverture et fin : Unsplash",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CNT #PortGentil #TaxiGab #WoleuNtem #MaNkoma #Panthères"
+}

@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "27 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Ordre des médecins : dès le 1er janvier 2027, les médecins non inscrits au tableau ne pourront plus prescrire (Dr Maël Ndao Eteno, président du CNOM)",
+  "cover_title": "MÉDECIN SANS\nORDRE : PLUS\nD'ORDONNANCE",
+  "cover_name": "Dr Maël Ndao Eteno · Ordre des médecins",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 22/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "DÈS LE\n1ER JANVIER",
+      "headline_size": 136,
+      "voice": "Dès le premier janvier, certains médecins ne pourront plus te faire d'ordonnance. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Dr Maël Ndao Eteno",
+        "role": "Président de l'Ordre des médecins",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonreview · 22/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QUE DIT L'ORDRE",
+      "headline": "FIN DU DÉLAI\nJEUDI 13 H",
+      "voice": "L'Ordre des médecins, présidé par le docteur Maël Ndao Eteno, met fin au délai de six mois accordé pour se régulariser. Fin jeudi trente et un décembre, à treize heures. Après, un médecin qui n'est pas inscrit au tableau de l'Ordre ne pourra plus prescrire."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/eteno_clic.jpg",
+      "credit": "Photo : Gabonclic · 01/06/2026",
+      "focus": [
+        0.42,
+        0.2
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "QUI A LE DROIT\nDE PRESCRIRE ?",
+      "problem": "Un médecin non inscrit ne pourra plus prescrire",
+      "clear": "Pharmacies et assurances pourront vérifier la liste",
+      "voice": "Concrètement : la liste des médecins autorisés sera ouverte aux pharmacies, aux assurances et aux laboratoires, pour vérifier qui a le droit de prescrire. Et les médecins déjà inscrits doivent payer leur cotisation d'ici le trente mars."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 22/12/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Conseil national de l'Ordre des médecins du Gabon (CNOM), communiqué du 22/12/2026 : fin du moratoire le 31/12/2026 à 13 h, plus de prescription pour les médecins non inscrits au tableau dès le 1er janvier 2027, cotisations des inscrits avant le 30/03/2027, registre accessible aux assureurs, laboratoires, pharmacies et établissements de soins : https://www.gabonreview.com/ordre-des-medecins-au-gabon-les-medecins-non-inscrits-au-tableau-bientot-prives-de-prescriptions/ (Gabonreview, 22/12/2026) | https://gabonmediatime.com/gabon-les-medecins-non-inscrits-a-lordre-interdits-de-prescription-des-le-1er-janvier-2027/ (Gabon Media Time, 22/12/2026) | https://gabonactu.com/blog/2026/12/24/gabon-des-le-1er-janvier-2027-les-medecins-non-inscrits-a-lordre-ne-pourront-plus-prescrire/ (Gabonactu, 24/12/2026) | https://directinfosgabon.com/sante-les-medecins-non-inscrits-a-lordre-des-medecins-du-gabon-interdits-de-prescrire-des-janvier-2027/ (Direct Infos Gabon, 24/12/2026)",
+    "Dr Maël Ndao Eteno, président du CNOM depuis le 30/05/2026 : https://lamediane.info/2026/05/31/gabon-le-neurologue-mael-ndao-eteno-prend-les-renes-de-lordre-des-medecins/ (La Médiane) | https://gabonclic.info/gabon-le-dr-mael-ndao-eteno-prend-les-commandes-dun-ordre-des-medecins-face-a-des-defis-majeurs/ (Gabonclic, 01/06/2026)"
+  ],
+  "credits": "Photos : Gabonreview (Dr Maël Ndao Eteno, 22/12/2026), Gabonclic (Dr Maël Ndao Eteno, 01/06/2026). Capture d'écran : Gabonreview.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Santé #Médecins #OrdreDesMédecins #Ordonnance"
+}

@@ -1,0 +1,64 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 2,
+  "date": "27 DÉC. 2026",
+  "title": "C'est aujourd'hui 🎤🇬🇦 Prince Massimba, l'enfant de Lébamba, en concert inédit à 14 h à la Baie des Rois de Libreville !",
+  "cover_title": "AUJOURD'HUI :\nMASSIMBA LIVE",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "14 H :\nMASSIMBA\nEN LIVE",
+      "voice": "C'est aujourd'hui ! À 14 heures, l'enfant de Lébamba monte sur scène à Libreville."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "image": "shots/01.jpg",
+      "focus": [0.5, 0.33],
+      "source": "Gabonews · 07/12/2026",
+      "kicker": "LÉBAMBA",
+      "headline": "PRINCE\nMASSIMBA",
+      "voice": "Lui, c'est Prince Massimba, jeune artiste originaire de Lébamba. Cet après-midi, il offre un concert inédit à la Baie des Rois, pour célébrer en musique la fin de l'année 2026."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02.jpg",
+      "image": "shots/02.jpg",
+      "focus": [0.38, 0.45],
+      "source": "Gabonews · 07/12/2026",
+      "kicker": "LOUÉTSI-WANO",
+      "headline": "TOUS À LA\nBAIE DES ROIS",
+      "voice": "Fier de ses origines, il lance une invitation spéciale à tous les amoureux de musique gabonaise, et à toute la communauté de Lébamba et de la Louétsi-Wano. Viens le soutenir !"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1609793086026-7d951bc9dc02?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Prince Massimba en concert inédit pour finir 2026",
+      "clear": "Aujourd'hui, 14 h, Baie des Rois, Libreville",
+      "voice": "Rendez-vous aujourd'hui à 14 heures, à la Baie des Rois, à Libreville. Le prix des places n'a pas été communiqué : renseigne-toi sur place."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (27 décembre, 14 h, Baie des Rois à Libreville, jeune artiste originaire de Lébamba, concert inédit pour célébrer la fin de l'année 2026, invitation aux mélomanes et à la communauté de Lébamba et de la Louétsi-Wano ; prix non indiqué), page relue le 27/12/2026 : Gabonews, « Prince Massimba : la Baie des Rois s'apprête à vibrer au rythme du talent louvanois », 07/12/2026 : https://www.gabonews.com/fr/actus/arts-culture/article/prince-massimba-la-baie-des-rois-s-apprete-a"
+  ],
+  "credits": "Photos de l'article : Gabonews (Prince Massimba, affiche du concert et portrait). Photos d'illustration : Unsplash (eldhose kuriyan, Leo_Visions, Tijs van Leur).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #PrinceMassimba #Lébamba #BaieDesRois #MusiqueGabonaise #pourtoi",
+  "cover_shot_scene": 1
+}

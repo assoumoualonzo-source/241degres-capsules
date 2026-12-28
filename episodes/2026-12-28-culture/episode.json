@@ -1,0 +1,55 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "28 DÉC. 2026",
+  "title": "Mardi 29 décembre, grand concert gratuit à Mayumba 🎶🇬🇦 Le Festival culturel de Mayumba fête sa 2e édition : rendez-vous à 20 h, place des Fêtes !",
+  "cover_title": "MARDI 29 :\nFÊTE À MAYUMBA",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1713592231622-34097be8e1e1?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "MARDI :\nMAYUMBA\nEN FÊTE",
+      "voice": "Mardi soir, grand concert gratuit à Mayoumba, dans la Nyanga. On t'explique tout !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "image": "shots/01_bg.jpg",
+      "focus": [0.5, 0.45],
+      "source": "ZoomHebdo · 22/12/2026",
+      "kicker": "2E ÉDITION",
+      "headline": "LE GRAND\nCONCERT",
+      "voice": "C'est le Festival culturel de Mayoumba, qui fête sa deuxième édition. Mardi, grand concert avec Big Row, Secousse, Taxi Jaune et plein d'autres artistes, plus les groupes traditionnels de la ville."
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1609793086026-7d951bc9dc02?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "COMMENT\nY ALLER ?",
+      "problem": "Le grand concert du Festival culturel de Mayumba",
+      "clear": "Mardi 29 déc., 20 h, place des Fêtes. Gratuit !",
+      "voice": "C'est ce mardi 29 décembre à 20 heures, place des Fêtes, à Mayoumba. Et l'entrée est gratuite ! Tu viens d'ailleurs ? Il existe des forfaits transport et hébergement."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y vas ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y vas ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Infos (2e édition du Festival culturel de Mayumba, ouverture le 26 décembre ; grand concert le 29 décembre à Mayumba avec Big Row et plusieurs autres artistes), page lue le 28/12/2026 : L'Union, « Fin d'année : au rythme des festivités culturelles », 27/12/2026 : https://union.sonapresse.com/fr/fin-dannee-au-rythme-des-festivites-culturelles",
+    "Affiche et infos pratiques (mardi 29/12/2026, 20 h, Place des Fêtes de Mayumba, concert gratuit, artistes dont Big Row, Secousse, Taxi Jaune, groupes traditionnels locaux, forfaits transport et hébergement dès 150 000 FCFA), annonce relayée, page lue le 28/12/2026 : ZoomHebdo, « Le grand concert du Festival culturel de Mayumba », 22/12/2026 : https://www.zoomhebdo.com/annonce/343825/le-grand-concert-du-festival-culturel-de-mayumba"
+  ],
+  "credits": "Affiche du concert : via ZoomHebdo (annonce du 22/12/2026). Photos d'illustration : Unsplash (Kusuma, Leo_Visions, Tijs van Leur).",
+  "hashtags": "#Gabon #Mayumba #Nyanga #241degres #CultureGabon #FESCUMA #ConcertGratuit #MusiqueGabonaise #pourtoi",
+  "cover_shot_scene": 1
+}

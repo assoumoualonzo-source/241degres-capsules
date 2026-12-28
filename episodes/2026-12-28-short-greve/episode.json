@@ -1,0 +1,65 @@
+{
+  "type": "short",
+  "date": "28 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Ministère des Transports : le SAMTAC de Michel N'Nang Methogo annonce une grève illimitée dès ce lundi 28 décembre 2026",
+  "cover_title": "PERMIS, CARTE\nGRISE : GRÈVE\nCE LUNDI ?",
+  "cover_name": "Michel N'Nang Methogo · SAMTAC",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 26/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "GRÈVE\nCE LUNDI",
+      "headline_size": 140,
+      "voice": "Au ministère des Transports, le syndicat annonce une grève dès ce lundi. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Michel N'Nang Methogo",
+        "role": "Président du SAMTAC",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 26/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A ANNONCÉ",
+      "headline": "GRÈVE\nILLIMITÉE",
+      "voice": "Michel N'Nang Methogo préside le Samtac, le syndicat des agents du ministère des Transports. Il dénonce des primes de 2026 jamais payées et des textes bloqués au cabinet du ministre. Sa décision : grève illimitée dès lundi, avec un service minimum."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gq_samtac.jpg",
+      "credit": "Photo : Gabon Quotidien · 27/12/2026",
+      "focus": [0.5, 0.45],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TES PAPIERS\nEN RETARD ?",
+      "problem": "Permis et papiers des véhicules : retards possibles",
+      "clear": "Un service minimum est promis par le syndicat",
+      "voice": "Ce ministère gère les permis de conduire et les papiers des véhicules. Avec la grève, ces démarches pourraient prendre du retard. Un service minimum est promis. Pour arrêter, le syndicat demande que les textes bloqués avancent enfin."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 26/12/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Entretien de Michel N'Nang Methogo, président du Syndicat des agents du ministère des Transports (SAMTAC), à l'AGP : grève générale illimitée votée en assemblée générale, « Lundi, il n'y aura pas de travail. Nous entrons en grève, avec un service minimum » ; primes de rendement 2026 non payées, frais de mission de la Marine marchande, textes en attente au cabinet du ministre : https://agpgabon.ga/gabon-ministere-des-transports-nous-entrons-en-greve-ce-lundi-28-decembre-2026-dixit-michel-nnang-methogo/ (AGP, 26/12/2026)",
+    "Le SAMTAC annonce une grève à partir du lundi 28 décembre ; services touchés et taux de suivi encore inconnus : https://gabon-quotidien.com/transports-le-samtac-annonce-une-greve-a-partir-du-lundi-28-decembre/ (Gabon Quotidien, 27/12/2026)"
+  ],
+  "credits": "Photos : AGP (Michel N'Nang Methogo, 26/12/2026), Gabon Quotidien (le bureau du SAMTAC, 27/12/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Grève #Transports #PermisDeConduire #SAMTAC"
+}

@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "28 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Fête de la Libération 2027 : à Lastourville, le ministre des Travaux publics Lambert Mouvinde Millot exige des chantiers livrés avant le 30 août 2027",
+  "cover_title": "LASTOURVILLE\nPRÊTE POUR\nLE 30 AOÛT ?",
+  "cover_name": "Lambert Mouvinde Millot · Ministre",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 24/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "PRÊTE LE\n30 AOÛT ?",
+      "headline_size": 136,
+      "voice": "Lastourville sera-t-elle prête pour la fête de la Libération ? On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Lambert Mouvinde Millot",
+        "role": "Ministre des Travaux publics",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 24/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "TOUT LIVRÉ\nAVANT LE 30/08",
+      "voice": "Jeudi, le ministre des Travaux publics, Lambert Mouvinde Millot, a inspecté les chantiers de Lastourville. Son constat : des retards et des travaux mal faits. Il exige que tout soit livré avant le trente août 2027, et promet des visites régulières."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/IMG-20261224-WA0292.jpg",
+      "credit": "Photo : AGP · 24/12/2026",
+      "focus": [0.45, 0.45],
+      "images": ["shots/gr_tp1.jpg"],
+      "image_credits": ["Photo : Gabonreview · 27/12/2026"],
+      "image_focus": [[0.5, 0.45]],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "DU NEUF POUR\nLASTOURVILLE",
+      "problem": "Retards et travaux mal faits sur plusieurs chantiers",
+      "clear": "Tout doit être livré avant le 30 août 2027",
+      "voice": "Pour Lastourville, c'est un marché, une préfecture, un commissariat, une agence de la C N S S, un hôtel et une station-service. Le commissariat est presque fini. Mais le marché n'en est qu'à quarante pour cent."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 24/12/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Inspection des chantiers de la fête de la Libération (30 août 2027, Ogooué-Lolo) à Lastourville le jeudi 24/12/2026 : station-service GOC, hôtel de 40 chambres, complexe scolaire de Paon, commissariat (plus de 90 %), marché municipal (40 %), préfecture (plus de 40 %), agence CNSS, site SNI ; retards et insuffisances relevés, livraison exigée avant le 30 août 2027, visites régulières annoncées : https://agpgabon.ga/gabon-travaux-publics-millot-lambert-mouvinde-inspecte-les-chantiers-de-la-fete-de-la-liberation-2027-a-lastourville/ (AGP, 24/12/2026) | https://www.gabonreview.com/fete-de-la-liberation-2027-les-chantiers-de-lastourville-sous-haute-surveillance/ (Gabonreview, 27/12/2026)",
+    "Suite de la tournée à Koulamoutou le 25/12/2026 : https://agpgabon.ga/gabon-koulamoutou-le-ministre-des-travaux-publics-boucle-sa-tournee-dinspection-des-chantiers-du-30-aout-2027/ (AGP, 25/12/2026). Nom du ministre selon la composition officielle du gouvernement du 11/10/2026 (Lambert Mouvinde Millot ; les médias écrivent aussi Millot Lambert Mouvinde) : https://www.gabonreview.com/gabon-la-composition-complete-du-gouvernement-du-11-octobre-2026/"
+  ],
+  "credits": "Photos : AGP (Lambert Mouvinde Millot à la mairie de Lastourville et sur les chantiers, 24/12/2026), Gabonreview (le ministre sur le terrain à Lastourville, 27/12/2026). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Lastourville #OgoouéLolo #FêteDeLaLibération #TravauxPublics"
+}

@@ -1,0 +1,202 @@
+{
+  "type": "info",
+  "date": "28 DÉC. 2026",
+  "title": "Carburant : 200 francs de plus le litre au 1er janvier, grève au ministère des Transports, couveuses : une réparation pensée au Gabon, Noël Ensemble dans les provinces, Église évangélique : deux présidents : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/1ma.jpg",
+      "credit": "Photo : Gabon Media Time · 28/12/2026",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "1 · TON PORTEFEUILLE",
+      "headline": "CARBURANT :\n200 F DE PLUS",
+      "problem": "Le 1er janvier, le litre d'essence et de gasoil augmente",
+      "clear": "Le parti EPG demande à l'État de réduire d'abord ses dépenses",
+      "images": [
+        "shots/1ma.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 28/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "voice": "Première info, ton portefeuille. Le 1er janvier, le litre d'essence et de gasoil coûtera 200 francs de plus. Ce lundi, le parti d'opposition E P G a réagi : selon lui, tout va augmenter, sauf les salaires. Il craint des hausses sur le transport et la nourriture, et demande à l'État de réduire d'abord son propre train de vie.",
+      "cover": "CARBURANT : 200 F DE PLUS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/2aa.jpg",
+      "credit": "Photo : AGP · 26/12/2026",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "kicker": "2 · TES DÉMARCHES",
+      "headline": "TRANSPORTS :\nLA GRÈVE",
+      "problem": "Permis, papiers des véhicules : des retards sont possibles",
+      "clear": "Service minimum : renseigne-toi avant de te déplacer",
+      "images": [
+        "shots/2aa.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 26/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.38
+        ]
+      ],
+      "lower_third": {
+        "name": "Michel N'Nang Methogo",
+        "role": "Président du SAMTAC",
+        "at": 1.5
+      },
+      "voice": "Deuxième info, tes démarches. Le syndicat des agents du ministère des Transports, le Samtac, lance une grève illimitée à partir de ce lundi, avec un service minimum. Il réclame les primes de 2026, jamais payées, et des frais de mission en retard. Pour ton permis ou les papiers de ta voiture, renseigne-toi avant de te déplacer.",
+      "cover": "GRÈVE AUX TRANSPORTS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/3aa.jpg",
+      "credit": "Photo : AGP · 25/12/2026",
+      "focus": [
+        0.72,
+        0.42
+      ],
+      "kicker": "3 · TA SANTÉ",
+      "headline": "COUVEUSES :\nSOLUTION LOCALE",
+      "problem": "Selon lui, plus de la moitié des couveuses du pays sont en panne",
+      "clear": "Une carte électronique faite ici pour les réparer, moins cher",
+      "images": [
+        "shots/3aa.jpg",
+        "shots/3ma.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 25/12/2026",
+        "Photo : Gabon Media Time · 28/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.72,
+          0.42
+        ],
+        [
+          0.72,
+          0.45
+        ]
+      ],
+      "lower_third": {
+        "name": "Daniel Wora Mitto",
+        "role": "Ingénieur biomédical, CHREM",
+        "at": 1.5
+      },
+      "voice": "Troisième info, ta santé. Les couveuses gardent au chaud les bébés nés trop tôt. Selon l'ingénieur Daniel Wora Mitto, plus de la moitié de celles du pays sont en panne. Cet étudiant d'E M Gabon Université a créé une carte électronique, avec des pièces achetées ici, pour les réparer. Une réparation coûterait environ quatre fois moins cher qu'un appareil neuf.",
+      "cover": "SANTÉ : SAUVER LES COUVEUSES"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/4ra.jpg",
+      "credit": "Photo : AGP · 22/12/2026",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "kicker": "4 · LA SOLIDARITÉ",
+      "headline": "NOËL ENSEMBLE :\nLES PROVINCES",
+      "problem": "Pour beaucoup de familles, les fêtes coûtent cher",
+      "clear": "Des cadeaux pour les enfants, à Bitam, Tchibanga et ailleurs",
+      "images": [
+        "shots/4ra.jpg",
+        "shots/4za.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 22/12/2026",
+        "Photo : AGP · 23/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.6,
+          0.45
+        ]
+      ],
+      "lower_third": {
+        "name": "Brice Clotaire et Zita Oligui Nguema",
+        "role": "Couple présidentiel",
+        "at": 1.5
+      },
+      "voice": "Quatrième info, la solidarité. Après Libreville, l'opération Noël Ensemble du président Brice Clotaire Oligui Nguema et de la Première dame, Zita Oligui Nguema, se déploie dans les neuf provinces. À Bitam, 300 enfants de familles modestes ont reçu des cadeaux. À Tchibanga, des milliers d'enfants ont eu les leurs. Le but : que chaque enfant fête Noël.",
+      "cover": "NOËL ENSEMBLE EN PROVINCE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/5ga.jpg",
+      "credit": "Photo : Gabonreview · 28/12/2026",
+      "focus": [
+        0.45,
+        0.3
+      ],
+      "kicker": "5 · LA FOI",
+      "headline": "ÉGLISE :\nDEUX PRÉSIDENTS",
+      "problem": "Après un synode contesté, l'Église évangélique est divisée",
+      "clear": "Un président installé dimanche, l'autre attendu en janvier",
+      "images": [
+        "shots/5ga.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonreview · 28/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.45,
+          0.3
+        ]
+      ],
+      "lower_third": {
+        "name": "Moïse Ovono Menie",
+        "role": "Président installé de l'EEG",
+        "at": 1.5
+      },
+      "voice": "Cinquième info, la foi. L'Église évangélique du Gabon a maintenant deux présidents. Dimanche, à Baraka, le révérend Moïse Ovono Menie a été installé et appelle à l'unité. Mais son rival, le révérend Jean-Daniel Allogho Essimengane, élu lors du même synode contesté, prévoit sa propre installation début janvier. Les fidèles attendent une solution.",
+      "cover": "ÉGLISE ÉVANGÉLIQUE : 2 PRÉSIDENTS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Ton portefeuille : hausse de 200 FCFA du litre d'essence (595 à 795 FCFA) et de gasoil (575 à 775 FCFA) au 1er janvier 2027 ; communiqué d'Ensemble pour le Gabon (EPG) du 28/12/2026 « Tout va augmenter, sauf les salaires » demandant des économies sur le train de vie de l'État : https://www.gabonreview.com/gabon-tout-va-augmenter-sauf-les-salaires-lalerte-depg/ (Gabonreview, 28/12/2026) | https://gabonmediatime.com/vie-chere-epg-exige-la-publication-des-mesures-de-reduction-du-train-de-vie-de-letat/ (Gabon Media Time, 28/12/2026) | prix : https://gabonmediatime.com/carburants-le-prix-de-lessence-fixe-a-795-fcfa-et-celui-du-gasoil-a-775-fcfa-a-partir-du-1er-janvier-2027/ (Gabon Media Time)",
+    "Tes démarches : le SAMTAC (Michel N'Nang Methogo) lance une grève générale illimitée au ministère des Transports à partir du lundi 28/12/2026, avec service minimum (primes de rendement 2026 impayées, frais de mission de la Marine marchande) : https://agpgabon.ga/gabon-ministere-des-transports-nous-entrons-en-greve-ce-lundi-28-decembre-2026-dixit-michel-nnang-methogo/ (AGP, 26/12/2026) | https://fr.infosgabon.com/gabon-transports-primes-impayees-et-conditions-precaires-mettent-le-ministere-au-bord-de-la-paralysie/ (Infos Gabon, 28/12/2026)",
+    "Ta santé : Daniel Wora Mitto (CHREM, Association gabonaise des ingénieurs biomédicaux), étudiant en Master à EM-Gabon Université, présente une carte électronique pour réparer les couveuses néonatales ; plus de la moitié des couveuses hors service selon lui ; réparation environ 500 000 FCFA contre près de 2 millions pour un appareil neuf : https://agpgabon.ga/gabon-reparation-des-couveuses-neonatales-une-solution-developpee-a-em-gabon/ (AGP, 25/12/2026) | https://gabonmediatime.com/gabon-un-etudiant-met-en-place-un-dispositif-pour-rehabiliter-les-couveuses-neonatales-en-panne/ (Gabon Media Time, 28/12/2026)",
+    "Chef de l'État / la solidarité : 4e édition de « Noël Ensemble », l'arbre de Noël du couple présidentiel (2 600 enfants au Palais Rénovation), déployée dans les neuf provinces : https://presidence.ga/2026/12/21/noel-ensemble-le-couple-presidentiel-partage-la-magie-de-noel-avec-2-600-enfants-2/ (Présidence de la République, 21/12/2026) | 300 enfants à Bitam : https://agpgabon.ga/gabon-noel-300-enfants-de-familles-demunies-recoivent-des-cadeaux-du-couple-presidentiel-a-bitam/ (AGP, 27/12/2026) | Tchibanga : https://fr.infosgabon.com/gabon-a-tchibanga-noel-ensemble-place-les-enfants-au-coeur-de-la-solidarite-dans-la-nyanga/ (Infos Gabon, 28/12/2026)",
+    "La foi : installation le 27/12/2026 à Baraka-Mission du révérend Moïse Ovono Menie à la présidence de l'Église évangélique du Gabon ; le révérend Jean-Daniel Allogho Essimengane, élu au grand temple, annonce sa propre installation début janvier 2027 : https://www.gabonreview.com/eglise-evangelique-du-gabon-installe-moise-ovono-menie-appelle-a-lunite/ (Gabonreview, 28/12/2026) | https://gabonmediatime.com/eglise-evangelique-du-gabon-deux-presidents-pour-un-trone-la-crise-senfonce-dans-le-bicephalisme/ (Gabon Media Time, 28/12/2026) | https://agpgabon.ga/gabon-religion-le-reverend-moise-ovono-menie-installe-a-la-tete-de-leglise-evangelique-du-gabon/ (AGP, 27/12/2026)"
+  ],
+  "credits": "Info 1 : photo Gabon Media Time ; Info 2 : photo AGP (26/12/2026) ; Info 3 : photos AGP (25/12/2026) et Gabon Media Time (28/12/2026) ; Info 4 : photos AGP (22 et 23/12/2026, Communication présidentielle) ; Info 5 : photos Gabon Media Time et Gabonreview (28/12/2026) ; Ouverture et fin : Unsplash",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #VieChère #Grève #Santé #NoëlEnsemble #ÉgliseÉvangélique"
+}

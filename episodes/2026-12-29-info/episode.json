@@ -1,0 +1,115 @@
+{
+  "type": "info",
+  "date": "29 DÉC. 2026",
+  "title": "Carburant : l'État promet des garde-fous, poulet importé interdit dès le 1er janvier, Akanda : accord pour les cités Alhambra, Mégador : le site inspecté, hommage national à Pierre Duro : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/1cb.jpg",
+      "credit": "Photo : Gabonactu · 29/12/2026",
+      "focus": [0.45, 0.4],
+      "kicker": "1 · TON PORTEFEUILLE",
+      "headline": "CARBURANT :\nL'ÉTAT RASSURE",
+      "problem": "Les transporteurs annoncent une hausse du prix des courses",
+      "clear": "Eau et électricité : pas de hausse, promet le gouvernement",
+      "images": ["shots/1ca.jpg"],
+      "image_credits": ["Photo : Gabonactu · 29/12/2026"],
+      "image_focus": [[0.4, 0.35]],
+      "voice": "Première info, ton portefeuille. Le 1er janvier, le litre d'essence et de gasoil prend 200 francs. Le gouvernement promet que l'eau et l'électricité ne bougeront pas, et que l'État paiera encore une partie du prix du litre. Mais les transporteurs annoncent déjà une hausse du prix des courses. Le nouveau tarif sera fixé en assemblée générale.",
+      "cover": "CARBURANT : L'ÉTAT RASSURE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/2ia.jpg",
+      "credit": "Photo : Infos Gabon · 28/12/2026",
+      "focus": [0.6, 0.5],
+      "kicker": "2 · TON ASSIETTE",
+      "headline": "POULET :\nSTOP AUX IMPORTS",
+      "problem": "Dès le 1er janvier, plus de poulet de chair importé",
+      "clear": "Le poulet gabonais : 1 750 F le kilo à Akanda pour l'instant",
+      "images": ["shots/2ga.jpg"],
+      "image_credits": ["Photo : Gabonreview · 29/12/2026"],
+      "image_focus": [[0.55, 0.4]],
+      "voice": "Deuxième info, ton assiette. Dès le 1er janvier, le Gabon interdit l'entrée des poulets de chair venus de l'étranger. Pour prendre le relais, des fermes de tout le pays sont mobilisées. Les premiers poulets gabonais sont vendus à 1 750 francs le kilo à Akanda. Et le ministère de la Santé a remis du matériel pour protéger les élevages.",
+      "cover": "POULET IMPORTÉ : C'EST FINI"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/3da.jpg",
+      "credit": "Photo : Direct Infos Gabon · 28/12/2026",
+      "focus": [0.5, 0.4],
+      "kicker": "3 · TON LOGEMENT",
+      "headline": "AKANDA :\nACCORD À ALHAMBRA",
+      "problem": "Eau, électricité, insécurité : des années de tension avec la SNI",
+      "clear": "1 078 familles vont avoir un vrai contrat de bail",
+      "images": ["shots/3ma.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 29/12/2026"],
+      "image_focus": [[0.6, 0.45]],
+      "voice": "Troisième info, ton logement. À Akanda, les cités Alhambra vivaient des années de tension entre les habitants et la S N I, la Société nationale immobilière. Après des mois de discussion, avec la mairie comme médiateur, un accord est signé. Il concerne 1 078 familles. Elles attendent maintenant du concret : l'eau, l'électricité, la propreté et la sécurité.",
+      "cover": "ALHAMBRA : ACCORD SIGNÉ"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/4aa.jpg",
+      "credit": "Photo : AGP · 29/12/2026",
+      "focus": [0.5, 0.5],
+      "kicker": "4 · TON CADRE DE VIE",
+      "headline": "MÉGADOR :\nLE SITE INSPECTÉ",
+      "problem": "Bruit, poussière de ciment : les riverains se plaignent depuis 2024",
+      "clear": "Le ministère voit des progrès, le suivi doit continuer",
+      "images": ["shots/4ia.jpg"],
+      "image_credits": ["Photo : Infos Gabon · 29/12/2026"],
+      "image_focus": [[0.5, 0.5]],
+      "voice": "Quatrième info, ton cadre de vie. À Akanda, les riverains de l'usine de béton Mégador se plaignent du bruit et de la poussière de ciment depuis 2024. Le ministre de l'Environnement, Stanislas Stephen Mouba, a inspecté le site. Il parle de progrès, avec des travaux en cours. Mais les habitants de Marseille 2 et d'Angondjé attendent des preuves concrètes.",
+      "cover": "MÉGADOR : LE SITE INSPECTÉ"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/5pa.jpg",
+      "credit": "Photo : Présidence · 28/12/2026",
+      "focus": [0.55, 0.4],
+      "kicker": "5 · LA NATION",
+      "headline": "HOMMAGE :\nPIERRE DURO",
+      "problem": "54 ans au Gabon, chargé de vérifier les dettes de l'État",
+      "clear": "Décoré après sa mort de l'Ordre national de la Libération",
+      "images": ["shots/5ia.jpg", "shots/5ga.jpg"],
+      "image_credits": ["Photo : Infos Gabon · 29/12/2026", "Photo : Gabonreview · 29/12/2026"],
+      "image_focus": [[0.4, 0.4], [0.37, 0.45]],
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.5
+      },
+      "voice": "Cinquième info, la Nation. Ce lundi, le président Brice Clotaire Oligui Nguema a présidé l'hommage national à Pierre Duro, mort le 17 décembre. Installé au Gabon depuis 1972, cet ingénieur dirigeait l'équipe chargée de vérifier les dettes de l'État. Il a fondé la Fédération gabonaise de rugby. Le président l'a décoré, après sa mort, de l'Ordre national de la Libération.",
+      "cover": "HOMMAGE NATIONAL À PIERRE DURO"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Ton portefeuille : hausse de 200 FCFA du litre au 1er janvier 2027 (essence 595 à 795 FCFA, gasoil 575 à 775 FCFA) ; le porte-parole du gouvernement Emmanuel Eyeghe Nze (Gabon 1ère, 28/12/2026) annonce le maintien d'une partie de la subvention (265 F/l d'essence, 535 F/l de gasoil), pas de hausse de l'eau ni de l'électricité, moins de barrages et une brigade mixte contre les hausses abusives : https://www.gabonreview.com/carburants-le-gouvernement-promet-des-garde-fous-face-a-la-hausse-de-200-francs/ (Gabonreview, 29/12/2026) | https://fr.infosgabon.com/gabon-carburants-en-hausse-de-200-fcfa-des-janvier-le-gouvernement-promet-de-proteger-le-pouvoir-dachat/ (Infos Gabon, 29/12/2026) | transporteurs (CNTG, Fegasta) : nouveau barème fixé en assemblée générale après le 1er janvier : https://gabonactu.com/blog/2026/12/29/gabon-les-transporteurs-preparent-une-hausse-des-tarifs/ (Gabonactu, 29/12/2026)",
+    "Ton assiette : interdiction des importations de poulet de chair au 1er janvier 2027 ; environ 150 fermes mobilisées (POUFA) ; premiers poulets gabonais vendus à 1 750 FCFA le kilo à Akanda ; dotation d'équipements de protection du ministère de la Santé aux services de l'Élevage (28/12/2026) : https://fr.infosgabon.com/gabon-150-fermes-mobilisees-pour-relever-le-defi-de-lautosuffisance-en-poulets-de-chair/ (Infos Gabon, 28/12/2026) | https://www.gabonreview.com/biosecurite-le-gabon-muscle-la-protection-sanitaire-de-sa-filiere-avicole/ (Gabonreview, 29/12/2026)",
+    "Ton logement : convention d'accord signée entre la SNI (Jean-Pierre Ondounda) et le collectif des résidents des cités Alhambra (Joël Zeg Zeg Meyong) à Akanda, médiation de la mairie du 2e arrondissement (Michel Léandre Delbrah Ndassy), 1 078 familles : https://directinfosgabon.com/cites-alhambra-a-akanda-la-sni-et-les-residents-tournent-la-page-des-tensions/ (Direct Infos Gabon, 28/12/2026) | https://gabonmediatime.com/akanda-la-sni-et-les-residents-des-cites-alhambra-scellent-un-accord-au-benefice-de-1-078-familles/ (Gabon Media Time, 29/12/2026)",
+    "Ton cadre de vie : inspection du site Mégador Béton (Akanda) par le ministre de l'Environnement et du Climat Stanislas Stephen Mouba, « évolution encourageante », suivi à poursuivre ; plaintes des riverains de Marseille 2 et d'Angondjé depuis 2024 : https://agpgabon.ga/gabon-gestion-environnementale-megador-inspectee-apres-les-plaintes-des-riverains/ (AGP, 29/12/2026) | https://fr.infosgabon.com/affaire-megador-beton-le-gouvernement-annonce-des-avancees-les-riverains-attendent-des-preuves-concretes/ (Infos Gabon, 29/12/2026)",
+    "Chef de l'État / la Nation : le président Brice Clotaire Oligui Nguema préside le 28/12/2026 au Prytanée militaire l'hommage national à Pierre Duro (décédé le 17/12/2026 à 77 ans, au Gabon depuis 1972, chef de la Task Force sur la dette depuis 2023, fondateur de la Fédération gabonaise de rugby), distingué à titre posthume dans l'Ordre national de la Libération : https://presidence.ga/2026/12/28/hommage-national-a-pierre-duro/ (Présidence de la République, 28/12/2026) | https://www.gabonreview.com/pierre-duro-54-ans-au-service-du-gabon-la-nation-lui-rend-hommage/ (Gabonreview, 29/12/2026) | https://fr.infosgabon.com/pierre-duro-le-gabon-rend-un-hommage-national-a-54-annees-dengagement-au-service-de-la-nation/ (Infos Gabon, 29/12/2026)"
+  ],
+  "credits": "Info 1 : photos Gabonactu (29/12/2026) ; Info 2 : photos Infos Gabon (28/12/2026) et Gabonreview (Com. ministère de la Santé, 29/12/2026) ; Info 3 : photos Direct Infos Gabon (28/12/2026) et Gabon Media Time (29/12/2026) ; Info 4 : photos AGP et Infos Gabon (29/12/2026) ; Info 5 : photos Communication présidentielle (28/12/2026), Infos Gabon et Gabonreview (29/12/2026) ; Ouverture et fin : Unsplash",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #VieChère #Poulet #Akanda #Logement #Environnement #PierreDuro"
+}

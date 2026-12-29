@@ -1,0 +1,63 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "29 DÉC. 2026",
+  "title": "Emma'a veut faire un concert « rien qu'à nous » à Libreville 🎤🇬🇦 2027 ? Institut français, Palais des congrès ou Palais des sports : c'est toi qui choisis !",
+  "cover_title": "EMMA'A :\nCONCERT 2027 ?",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "EMMA'A\nCHEZ NOUS\nEN 2027 ?",
+      "voice": "Emma'a rêve d'un concert rien qu'à nous, à Libreville. Et c'est toi qui choisis !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "image": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?w=2400&q=85",
+      "source": "Gabon Media Time · 28/12/2026",
+      "kicker": "SUR FACEBOOK",
+      "headline": "UN CONCERT\nEN 2027 ?",
+      "voice": "Sur Facebook, la chanteuse gabonaise lance l'idée : un concert à Libreville, peut-être en 2027. Elle propose trois salles : l'Institut français, le Palais des congrès ou le Palais des sports."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/02c.jpg",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "source": "Gabon Media Time · 23/09/2026",
+      "kicker": "AFRIMMA 2026",
+      "headline": "MEILLEURE\nARTISTE",
+      "voice": "Et du public, elle en a ! En septembre, aux Afrimma, au Texas, elle a été sacrée meilleure artiste féminine d'Afrique centrale. Une belle fierté pour le Gabon !"
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "TON CHOIX\nCOMPTE",
+      "problem": "Emma'a veut un concert rien qu'à nous à Libreville",
+      "clear": "Rien n'est fixé : choisis la salle en commentaire",
+      "voice": "Attention, rien n'est encore fixé : ni la date, ni la salle. Emma'a dit : je vous écoute. Alors à toi de jouer, donne-lui ton avis !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1565035010268-a3816f98589a?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Quelle salle ? Dis-le en commentaire !",
+      "voice": "Et toi, Institut français, Palais des congrès ou Palais des sports ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (appel d'Emma'a sur Facebook : « Libreville, et si on faisait un concert rien qu'à nous ? », « 2027 ? », trois lieux proposés : Institut français, Palais des congrès, Palais des sports ; aucune date ni salle fixée), page lue le 29/12/2026 : Gabon Media Time, « Emma'a : « Libreville, et si on faisait un concert rien qu'à nous ? » », 28/12/2026 : https://gabonmediatime.com/emmaa-libreville-et-si-on-faisait-un-concert-rien-qua-nous/",
+    "Photo et infos (Emma'a meilleure artiste féminine d'Afrique centrale aux AFRIMMA, cérémonie au Texas, 12/09/2026), page lue le 29/12/2026 : Gabon Media Time, « AFRIMMA 2026 : Emma'a s'impose comme meilleure artiste féminine de l'Afrique centrale », 23/09/2026 : https://gabonmediatime.com/afrimma-2026-emmaa-simpose-comme-meilleure-artiste-feminine-de-lafrique-centrale/"
+  ],
+  "credits": "Photos des articles : Gabon Media Time (Emma'a, D.R.). Photos d'illustration : Unsplash (Samuel Regan-Asante, eldhose kuriyan, Tijs van Leur).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #Emmaa #MusiqueGabonaise #Concert2027 #pourtoi",
+  "cover_shot_scene": 1
+}

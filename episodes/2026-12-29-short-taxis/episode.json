@@ -1,0 +1,68 @@
+{
+  "type": "short",
+  "date": "29 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Carburant à 795 F au 1er janvier : l'OGC d'Ibrahim Tsendjiet Mboulou demande le gel des tarifs des taxis, taxis-bus et clandos",
+  "cover_title": "TAXIS : GELER\nLES PRIX AU\n1ER JANVIER ?",
+  "cover_name": "Ibrahim Tsendjiet Mboulou · OGC",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 28/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "TAXI :\nPRIX GELÉ ?",
+      "headline_size": 140,
+      "voice": "Carburant plus cher en janvier : les consommateurs veulent bloquer le prix du taxi. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Ibrahim Tsendjiet Mboulou",
+        "role": "Président de l'OGC (consommateurs)",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 28/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL DEMANDE",
+      "headline": "GELER LES\nTARIFS",
+      "voice": "Ibrahim Tsendjiet Mboulou préside l'O G C, l'Organisation gabonaise des consommateurs. Avec un autre réseau de consommateurs, elle demande de geler les tarifs des taxis, taxis-bus et clandos, malgré les 200 francs de plus sur le litre au premier janvier."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gmt_taxi.jpg",
+      "credit": "Photo : Gabon Media Time · 28/12/2026",
+      "focus": [
+        0.45,
+        0.55
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TON TAXI\nPLUS CHER ?",
+      "problem": "Carburant : 200 F de plus le litre au 1er janvier",
+      "clear": "Demande : tarifs gelés et fin du « demi-terrain »",
+      "voice": "Pour toi, le transport pèse lourd chaque jour. Les associations veulent aussi en finir avec le demi-terrain, ce trajet coupé en deux pour te faire payer plus. Elles demandent des contrôles aux carrefours, et plus de bus de la C N T."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 28/12/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Communiqué de l'Organisation gabonaise des consommateurs (OGC) et du Réseau pour la protection des consommateurs du Gabon (RPCG), 26/12/2026 : gel des tarifs des taxis, taxis-bus, clandos et transports urbains, périurbains et interurbains malgré la hausse des carburants au 1er janvier 2027, fin du « demi-terrain », brigades mixtes, renforcement de la CNT : https://gabonmediatime.com/vie-chere-les-consommateurs-exigent-lencadrement-des-prix-des-transports/ (Gabon Media Time, 28/12/2026)",
+    "Plaidoyer des organisations de consommateurs par la voix de leur président Ibrahim Tsendjiet Mboulou : https://gabonactu.com/blog/2026/12/28/gabon-les-associations-de-consommateurs-reclament-leur-place-dans-les-decisions/ (Gabonactu, 28/12/2026) ; hausse de 200 FCFA par litre au 1er janvier 2027 (essence de 595 à 795 FCFA, gasoil de 575 à 775 FCFA) : https://gabonactu.com/blog/2026/12/29/gabon-les-transporteurs-preparent-une-hausse-des-tarifs/ (Gabonactu, 29/12/2026) et https://gabonmediatime.com/hausse-des-prix-du-carburant-lexecutif-veut-verrouiller-les-tarifs-des-transports/ (Gabon Media Time, 19/12/2026, Conseil des ministres du 15/12/2026)"
+  ],
+  "credits": "Photos : Gabonactu (Ibrahim Tsendjiet Mboulou, 28/12/2026), Gabon Media Time (taxis à Libreville, 28/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #Taxi #VieChère #Consommateurs"
+}

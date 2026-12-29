@@ -1,0 +1,69 @@
+{
+  "type": "short",
+  "date": "29 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "TotalEnergies Gabon : le ministre du Travail Adrien Nguema Mba ouvre une médiation, la grève de l'ONEP prévue le 29 décembre n'aura pas lieu",
+  "cover_title": "GRÈVE CHEZ\nTOTAL : SUITE\nCE MARDI",
+  "cover_name": "Adrien Nguema Mba · Ministre du Travail",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 13/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "GRÈVE\nÉVITÉE ?",
+      "headline_size": 140,
+      "voice": "Chez Total Énergies Gabon, une grève menaçait. Le ministre du Travail s'en mêle. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Adrien Nguema Mba",
+        "role": "Ministre du Travail",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 29/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "MÉDIATION\nOUVERTE",
+      "voice": "Adrien Nguema Mba a écrit au syndicat du pétrole, l'Onep : il ouvre une médiation, donc la grève prévue ce mardi n'aura pas lieu. Lundi, il a réuni le syndicat et la direction. Les discussions reprennent ce mardi."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/ga_reunion.jpg",
+      "credit": "Photo : Gabonactu · 29/12/2026",
+      "focus": [
+        0.52,
+        0.4
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "POURQUOI\nÇA COMPTE",
+      "problem": "Un licenciement contesté et sept revendications",
+      "clear": "Médiation ouverte : discussions reprises ce mardi",
+      "voice": "Au cœur du conflit : le licenciement contesté d'un salarié, et sept revendications du syndicat. Le pétrole est un secteur clé pour l'économie du pays. Le ministre veut préserver la paix sociale, et que le travail continue."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 13/12/2026",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Réunion du 28/12/2026 au cabinet du ministre du Travail Adrien Nguema Mba entre l'ONEP et la direction de TotalEnergies Gabon, sept revendications, licenciement contesté, séance suspendue, reprise annoncée le 29/12 : https://gabonactu.com/blog/2026/12/29/totalenergies-gabon-lonep-et-la-direction-face-a-larbitrage-du-ministre-du-travail/ (Gabonactu, 29/12/2026) | https://www.gabonreview.com/bras-de-fer-social-a-totalenergies-gabon-vers-une-sortie-de-crise-negociee/ (Gabonreview, 28/12/2026)",
+    "Lettre ministérielle du 24/12/2026 ouvrant la médiation (article 39 du Code du travail) : la grève prévue le 29 décembre n'aura pas lieu : https://www.gabonreview.com/greve-a-totalenergies-nguema-mba-eteint-la-meche-pas-lincendie/ (Gabonreview, 27/12/2026) | https://directinfosgabon.com/onep-la-greve-est-ecartee-mais-pas-le-conflit/ (Direct Infos Gabon, 28/12/2026)",
+    "Photo du ministre : https://www.gabonreview.com/emploi-local-climat-social-le-ministre-du-travail-recoit-la-direction-dowendo-container-terminal/ (Gabonreview, 13/12/2026)"
+  ],
+  "credits": "Photos : Gabonreview (Adrien Nguema Mba, 13/12/2026), Gabonactu (réunion au ministère du Travail, 29/12/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #TotalEnergies #Grève #Pétrole #DialogueSocial"
+}

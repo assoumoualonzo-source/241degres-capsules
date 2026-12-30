@@ -1,0 +1,157 @@
+{
+  "type": "info",
+  "date": "30 DÉC. 2026",
+  "title": "Banques : 23 services gratuits au 1er janvier, CNT : 125 bus neufs et le ticket à 200 F, Cuba : les 35 étudiants gabonais rassurés, 31 décembre : le discours d'Oligui Nguema attendu, Igoumié : 20 000 emplois promis : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/1d.jpg",
+      "credit": "Photo : Direct Infos Gabon · 24/12/2026",
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "kicker": "1 · TON PORTEFEUILLE",
+      "headline": "BANQUE : 23\nSERVICES GRATUITS",
+      "problem": "Frais de tenue de compte, de RIB, de relevé : ça coûte chaque mois",
+      "clear": "Dès le 1er janvier : compte, RIB et solde gratuits",
+      "images": [
+        "shots/1g.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 22/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ]
+      ],
+      "voice": "Première info, ton portefeuille. Dès le 1er janvier, les banques et les microfinances ne pourront plus faire payer 23 services de base. Ouvrir ton compte, le garder, avoir ton R I B, consulter ton solde sur ton téléphone ou retirer au guichet de ta banque : c'est gratuit. Attention, la carte et les alertes S M S peuvent rester payantes.",
+      "cover": "BANQUE : 23 SERVICES GRATUITS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/2b.jpg",
+      "credit": "Photo : AGP · 27/12/2026",
+      "focus": [
+        0.6,
+        0.5
+      ],
+      "kicker": "2 · TES TRANSPORTS",
+      "headline": "CNT : 125 BUS\nNEUFS EN ROUTE",
+      "problem": "Le litre de carburant prend 200 francs le 1er janvier",
+      "clear": "Ticket à 200 F, 610 arrêts dans le Grand Libreville",
+      "images": [
+        "shots/2c.jpg"
+      ],
+      "image_credits": [
+        "Photo : Infos Gabon · 22/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.65,
+          0.5
+        ]
+      ],
+      "voice": "Deuxième info, tes transports. La Compagnie nationale des transports, la C N T, se prépare à rouler. Elle remplace la Sogatra et Trans'Urb. Elle a 125 bus neufs et prévoit 610 arrêts dans le Grand Libreville. Le ticket coûtera 200 francs. Pour le gouvernement, c'est une aide face à la hausse du carburant. Et les 1 284 emplois sont gardés.",
+      "cover": "CNT : 125 BUS, TICKET À 200 F"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/3g.jpg",
+      "credit": "Photo : Gabon Media Time · 30/12/2026",
+      "focus": [
+        0.5,
+        0.55
+      ],
+      "kicker": "3 · NOS ÉTUDIANTS",
+      "headline": "CUBA : NOS\nÉTUDIANTS RASSURÉS",
+      "problem": "Frappes américaines sur La Havane : les familles s'inquiètent",
+      "clear": "Les 35 étudiants gabonais sont suivis par l'ambassade",
+      "voice": "Troisième info, nos étudiants. Après les frappes américaines sur La Havane, à Cuba, beaucoup de familles s'inquiétaient. Le ministère des Affaires étrangères rassure : les 35 étudiants gabonais recensés sur l'île sont en sécurité. L'ambassadeur du Gabon les a réunis dès le 28 décembre. Ils ont maintenant un contact permanent avec l'ambassade.",
+      "cover": "CUBA : NOS 35 ÉTUDIANTS RASSURÉS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/4i.jpg",
+      "credit": "Photo : Infos Gabon · 28/12/2026",
+      "focus": [
+        0.62,
+        0.38
+      ],
+      "kicker": "4 · LA NATION",
+      "headline": "31 DÉCEMBRE :\nLE PRÉSIDENT PARLE",
+      "problem": "Carburant, emploi, vie chère : les Gabonais attendent des réponses",
+      "clear": "Demain : le bilan de 2026 et le cap pour 2027",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.5
+      },
+      "voice": "Quatrième info, la Nation. Demain, 31 décembre, le président Brice Clotaire Oligui Nguema doit s'adresser aux Gabonais, comme chaque fin d'année. Il va faire le bilan de 2026 et présenter ses projets pour 2027. Les attentes sont fortes : la hausse du carburant au 1er janvier, l'emploi, la vie chère, le logement et la sécurité.",
+      "cover": "31 DÉCEMBRE : LE PRÉSIDENT PARLE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/5a.jpg",
+      "credit": "Photo : AGP · 30/12/2026",
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "kicker": "5 · L'INDUSTRIE",
+      "headline": "IGOUMIÉ : 20 000\nEMPLOIS PROMIS",
+      "problem": "Le Gabon vend surtout son manganèse brut, sans le transformer",
+      "clear": "Une usine à 3 milliards de dollars, accord en cours",
+      "images": [
+        "shots/5g.jpg",
+        "shots/5i.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabon Media Time · 30/12/2026",
+        "Photo : Infos Gabon · 30/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.45
+        ],
+        [
+          0.45,
+          0.5
+        ]
+      ],
+      "voice": "Cinquième info, l'industrie. À Igoumié, dans l'Estuaire, le groupe chinois Liyou Power veut construire une grande usine pour transformer le manganèse sur place. Le projet coûte 3 milliards de dollars et promet environ 20 000 emplois directs. Ce mardi, le ministre de l'Industrie, Emmanuel Eyeghe Nze, a reçu ses dirigeants pour finaliser l'accord. Reste à passer des promesses aux actes.",
+      "cover": "IGOUMIÉ : 20 000 EMPLOIS PROMIS"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Ton portefeuille : règlement COBAC R-2026/01 adopté le 29/10/2026 à Libreville, 23 services du service bancaire minimum garanti gratuits dès le 1er janvier 2027 dans les banques, microfinances et établissements de paiement de la CEMAC (ouverture et tenue de compte, RIB, domiciliation du salaire, retraits aux GAB de sa banque, consultation du solde) ; frais possibles pour paiements par carte et alertes SMS : https://gabonmediatime.com/cemac-des-le-1er-janvier-2027-23-services-bancaires-deviennent-obligatoirement-gratuits/ (Gabon Media Time, 22/12/2026) | https://directinfosgabon.com/banques-emf-louverture-et-la-tenue-de-compte-gratuits-des-janvier-2027/ (Direct Infos Gabon, 24/12/2026) | https://fr.infosgabon.com/banques-au-gabon-23-services-desormais-gratuits-des-le-1er-janvier-2027/ (Infos Gabon, 28/12/2026)",
+    "Tes transports : séance de travail présidée le 29/12/2026 par le Vice-président du gouvernement Hermann Immongault sur le lancement de la CNT (fusion Sogatra et Trans'Urb) : 100 bus de grande capacité et 25 bus de 28 places neufs, 610 points d'arrêt, ticket à 200 FCFA, 1 284 emplois préservés : https://gabonmediatime.com/gabon-la-cnt-se-prepare-a-son-lancement-avec-125-bus-neufs-et-un-ticket-a-200-fcfa/ (Gabon Media Time, 30/12/2026) | https://agpgabon.ga/gabon-transport-hermann-immongault-regle-les-derniers-details-avant-le-lancement-officiel-de-la-compagnie-nationale-des-transports/ (AGP, 29/12/2026)",
+    "Nos étudiants : communiqué du ministère des Affaires étrangères (29/12/2026) après les frappes américaines sur La Havane (nuit du 27 au 28/12/2026) ; 35 étudiants gabonais recensés à Cuba, réunis par l'ambassadeur le 28/12, canal de communication permanent avec l'ambassade : https://gabonmediatime.com/cuba-libreville-rassure-sur-la-securite-des-35-etudiants-gabonais-apres-lattaque-des-usa-contre-la-havane/ (Gabon Media Time, 30/12/2026) | https://fr.infosgabon.com/cuba-35-etudiants-gabonais-sous-suivi-diplomatique-apres-les-evenements-de-la-havane/ (Infos Gabon, 30/12/2026) | https://agpgabon.ga/gabon-cuba-le-gouvernement-rassure-sur-la-securite-des-ressortissants-gabonais/ (AGP, 29/12/2026)",
+    "Chef de l'État / la Nation : discours à la Nation du président Brice Clotaire Oligui Nguema attendu le 31/12/2026 (bilan 2026, perspectives 2027 ; attentes sur le carburant, l'emploi, la vie chère, le logement, la sécurité) : https://fr.infosgabon.com/gabon-le-31-decembre-de-verite-pour-oligui-nguema-face-aux-attentes-dune-population-en-quete-de-reponses/ (Infos Gabon, 28/12/2026) | tradition du discours de fin d'année (31/12/2025 depuis Koulamoutou) : https://www.gabonreview.com/nouvel-an-historique-oligui-rompt-avec-la-tradition-et-parle-aux-gabonais-depuis-koulamoutou/ (Gabonreview) — une seule source pour l'édition 2026, à confirmer par la Présidence",
+    "L'industrie : le ministre du Commerce et de l'Industrie Emmanuel Eyeghe Nze reçoit le 29/12/2026 une délégation de LIYU Power (PDG Wang Yuefang) pour finaliser la convention d'investissement du complexe métallurgique d'Igoumié (Estuaire) : 3 milliards de dollars, transformation locale du manganèse, environ 20 000 emplois directs : https://agpgabon.ga/gabon-industrie-le-gouvernement-accelere-la-finalisation-de-la-convention-dinvestissement-du-projet-liyu-a-igoumie/ (AGP, 30/12/2026) | https://www.gabonreview.com/igoumie-un-investissement-de-3-milliards-de-dollars-pour-accelerer-la-transformation-du-manganese/ (Gabonreview, 30/12/2026) | https://gabonmediatime.com/complexe-metallurgique-digoumie-libreville-et-liyu-power-finalisent-la-convention-de-1-800-milliards-de-fcfa/ (Gabon Media Time, 30/12/2026)"
+  ],
+  "credits": "Info 1 : photos Direct Infos Gabon (24/12/2026) et Gabon Media Time (22/12/2026) ; Info 2 : photos AGP (27/12/2026) et Infos Gabon (22/12/2026) ; Info 3 : photo Gabon Media Time (30/12/2026) ; Info 4 : photo Infos Gabon (28/12/2026) ; Info 5 : photos AGP, Gabon Media Time et Infos Gabon (30/12/2026) ; Ouverture et fin : Unsplash",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Banque #CNT #Transport #Cuba #Etudiants #DiscoursALaNation #Igoumie #Emploi"
+}

@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "30 DÉC. 2026",
+  "title": "CNT : fin du bus gratuit, ticket à 200 F et abonnements de 3 000 à 17 000 F, annonce le ministre d'État aux Transports Ulrich Manfoumbi Manfoumbi",
+  "cover_style": "portrait",
+  "cover_title": "FIN DU BUS\nGRATUIT :\nTICKET 200 F",
+  "cover_name": "Ulrich Manfoumbi Manfoumbi · Transports",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 29/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "FIN DU BUS\nGRATUIT :\nTICKET 200 F",
+      "headline_size": 130,
+      "voice": "Les bus Sogatra et Transurb, c'était gratuit. Avec la C N T, tu vas payer. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Ulrich Manfoumbi Manfoumbi",
+        "role": "Ministre d'État aux Transports",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonreview · 29/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A ANNONCÉ",
+      "headline": "TICKET :\n200 FRANCS",
+      "voice": "Le ministre d'État aux Transports, Ulrich Manfoumbi Manfoumbi, a fait le point à quelques jours du lancement. Le ticket coûtera deux cents francs. Les abonnements iront de trois mille à dix-sept mille francs. Il parle de tarifs « défiant toute concurrence »."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/cnt_gmt.jpg",
+      "credit": "Photo : Gabon Media Time · 29/12/2026",
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TON BUDGET\nTRANSPORT",
+      "problem": "Fin du bus gratuit : 200 F le trajet en ville",
+      "clear": "Libreville-Lambaréné : 5 000 F en bus CNT",
+      "voice": "Concrètement, chaque trajet en ville va te coûter deux cents francs. Un aller-retour, c'est quatre cents francs. Pour voyager, Libreville-Lambaréné sera à cinq mille francs. Le défi : des bus réguliers et à l'heure."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Ministre d'État aux Transports Ulrich Manfoumbi Manfoumbi, derniers réglages avant le lancement de la CNT (fusion Sogatra et Trans'Urb) : ticket à 200 FCFA, abonnements de 3 000 à 17 000 FCFA, Libreville-Lambaréné à 5 000 FCFA (29/12/2026) : https://www.gabonreview.com/cnt-ulrich-manfoumbi-manfoumbi-detaille-les-derniers-reglages-avant-le-lancement/",
+    "Ticket urbain à 200 FCFA, abonnement mensuel à 17 000 FCFA, fin de la gratuité des transports publics (29/12/2026) : https://gabonmediatime.com/cnt-au-dela-des-tarifs-attractifs-la-question-de-la-viabilite-economique-demeure-entiere/"
+  ],
+  "credits": "Photos : Gabonreview / Com. VPG (Ulrich Manfoumbi Manfoumbi), Gabon Media Time (bus de la CNT). Capture d'écran : Gabonreview.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #CNT #Transport #Bus #Sogatra #Transurb"
+}

@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "30 DÉC. 2026",
+  "title": "Médiature de la République : Guy Rossatanga-Rignault installé, l'institution défend désormais aussi les droits et libertés des citoyens",
+  "cover_style": "portrait",
+  "cover_title": "TES DROITS :\nLE NOUVEAU\nDÉFENSEUR",
+  "cover_name": "Guy Rossatanga-Rignault · Médiateur",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 23/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "TES DROITS :\nLE NOUVEAU\nDÉFENSEUR",
+      "headline_size": 130,
+      "voice": "Un problème avec l'administration ? Le Gabon a un nouveau défenseur de tes droits. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Guy Rossatanga-Rignault",
+        "role": "Médiateur de la République",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonreview · 29/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QUI A CHANGÉ",
+      "headline": "DÉFENDRE\nTES DROITS",
+      "voice": "Le professeur Guy Rossatanga-Rignault a pris ses fonctions lundi vingt-huit décembre. Il est désormais Médiateur de la République et Défenseur des droits. Une loi de deux mille vingt-six élargit sa mission : défendre les droits et libertés face aux ratés des administrations."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/guy_gr.jpg",
+      "credit": "Photo : L'Union · 28/12/2026",
+      "focus": [
+        0.23,
+        0.32
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "TU PEUX\nRÉCLAMER",
+      "problem": "Démarche bloquée, pas de réponse de l'administration ?",
+      "clear": "La Médiature reçoit les réclamations des citoyens",
+      "voice": "Concrètement, si un service public te bloque, ne répond pas ou prend une décision que tu contestes, tu peux saisir la Médiature. Elle examine ta réclamation et cherche une solution à l'amiable, avec les ministères, les mairies et les services publics."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Installation de Guy Rossatanga-Rignault à la tête de la Médiature le 28/12/2026, missions élargies à la défense des droits et libertés (loi 019/2026) face aux administrations, collectivités locales et services publics (29/12/2026) : https://www.gabonreview.com/mediature-de-la-republique-rossatanga-rignault-veut-renforcer-la-defense-des-droits-des-citoyens/",
+    "Serment du Médiateur de la République, Défenseur des droits, le 23/12/2026 ; réclamations des citoyens contre l'administration, solutions amiables (24/12/2026) : https://fr.infosgabon.com/gabon-rossatanga-rignault-prend-les-commandes-de-la-mediature-avec-un-defi-majeur-restaurer-la-confiance-des-citoyens/ | https://7joursinfo.com/actualites/le-chef-de-letat-recoit-le-serment-du-nouveau-mediateur-de-la-republique-et-de-son-adjoint/"
+  ],
+  "credits": "Photos : Gabonreview (prestation de serment, 23/12/2026), L'Union via Gabonreview (passation de charges). Capture d'écran : Gabonreview.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Médiateur #DroitsDesCitoyens #Administration"
+}

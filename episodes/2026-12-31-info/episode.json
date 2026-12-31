@@ -1,0 +1,161 @@
+{
+  "type": "info",
+  "date": "31 DÉC. 2026",
+  "title": "Benguié : appel au don de sang après l'accident, Carburant : l'essence à 795 F dès demain, Ce soir : les vœux du président Oligui Nguema, Médecins non inscrits : plus d'ordonnance dès demain, Éléphants : des clôtures électriques gratuites : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/1b.jpg",
+      "credit": "Photo : Gabonreview · 31/12/2026",
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "images": [
+        "shots/1a.jpg"
+      ],
+      "image_credits": [
+        "Photo : AGP · 31/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.42,
+          0.45
+        ]
+      ],
+      "kicker": "1 · TA SÉCURITÉ",
+      "headline": "BENGUIÉ : APPEL\nAU DON DE SANG",
+      "problem": "Collision de deux minibus : 11 morts et 20 blessés",
+      "clear": "Donne ton sang au CNTS de Libreville ou à l'hôpital régional",
+      "voice": "Première info, ta sécurité. Mercredi, deux minibus se sont percutés de face à Benguié 4, près de Bifoun. Le bilan du gouvernement : 11 morts et 20 blessés. Les hôpitaux ont besoin de sang. Si tu peux donner, va au Centre national de transfusion sanguine, à Libreville, ou à l'hôpital régional le plus proche.",
+      "cover": "ACCIDENT : APPEL AU DON DE SANG"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/2b.jpg",
+      "credit": "Photo : Gabonreview · 31/12/2026",
+      "focus": [
+        0.5,
+        0.38
+      ],
+      "kicker": "2 · TON PORTEFEUILLE",
+      "headline": "ESSENCE À 795 F\nDÈS DEMAIN",
+      "problem": "Le litre prend 200 francs : essence à 795 F, gasoil à 775 F",
+      "clear": "Stocks assurés, l'armée peut aider à livrer les stations",
+      "lower_third": {
+        "name": "Clotaire Kondja",
+        "role": "Ministre du Pétrole et du Gaz",
+        "at": 4.0
+      },
+      "voice": "Deuxième info, ton portefeuille. Dès demain, premier janvier, le litre d'essence passe à 795 francs, et le gasoil à 775 francs. Le ministre du Pétrole, Clotaire Kondja, assure que les stocks sont là. Le vrai défi, c'est de livrer les stations avec les camions-citernes. L'armée pourrait aider. Le gouvernement veut aussi éviter la ruée vers les pompes ce soir.",
+      "cover": "ESSENCE À 795 F DÈS DEMAIN"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/3e.jpg",
+      "credit": "Photo : AGP · 31/12/2026",
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "images": [
+        "shots/3d.jpg"
+      ],
+      "image_credits": [
+        "Photo : L'Union · 31/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.5,
+          0.4
+        ]
+      ],
+      "kicker": "3 · LA NATION",
+      "headline": "CE SOIR, LE\nPRÉSIDENT PARLE",
+      "problem": "Carburant, eau, électricité, emploi : les Gabonais attendent",
+      "clear": "Ce soir : le bilan de 2026 et le cap pour 2027",
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.5
+      },
+      "voice": "Troisième info, la Nation. Ce soir, le président Brice Clotaire Oligui Nguema présente ses vœux aux Gabonais. Il doit faire le bilan de 2026. Les attentes sont fortes : le carburant, l'eau et l'électricité, l'emploi. Hier, il a lancé officiellement la Compagnie nationale des transports, la C N T, avec ses nouveaux bus.",
+      "cover": "CE SOIR, LE PRÉSIDENT PARLE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/4a.jpg",
+      "credit": "Photo : Gabonreview · 22/12/2026",
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "kicker": "4 · TA SANTÉ",
+      "headline": "MÉDECINS :\nFIN DU DÉLAI",
+      "problem": "Des médecins exercent sans être inscrits à l'Ordre",
+      "clear": "Dès demain : pas d'inscription, pas d'ordonnance",
+      "lower_third": {
+        "name": "Dr Maël Ndao Eteno",
+        "role": "Président de l'Ordre des médecins",
+        "at": 1.5
+      },
+      "voice": "Quatrième info, ta santé. Dès demain, un médecin qui n'est pas inscrit à l'Ordre des médecins n'a plus le droit de te faire une ordonnance. Le délai pour se mettre en règle s'est fermé aujourd'hui, à 13 heures. Les pharmacies, les assurances et les laboratoires pourront vérifier la liste des médecins autorisés. Objectif : stopper l'exercice illégal.",
+      "cover": "MÉDECINS NON INSCRITS : STOP"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/5c.jpg",
+      "credit": "Photo : Gabonreview · 30/12/2026",
+      "focus": [
+        0.45,
+        0.5
+      ],
+      "images": [
+        "shots/5e.jpg"
+      ],
+      "image_credits": [
+        "Photo : Gabonactu · 31/12/2026"
+      ],
+      "image_focus": [
+        [
+          0.55,
+          0.45
+        ]
+      ],
+      "kicker": "5 · TES CHAMPS",
+      "headline": "ÉLÉPHANTS : DES\nCLÔTURES GRATUITES",
+      "problem": "Les éléphants ravagent les plantations des villages",
+      "clear": "9e base à Lambaréné : clôtures électriques posées gratuitement",
+      "voice": "Cinquième info, tes champs. Les éléphants qui détruisent les plantations, c'est un vrai problème dans les villages. À Lambaréné, le ministre des Eaux et Forêts, Maurice Ntossui Allogo, a ouvert une nouvelle base pour aider les paysans. C'est la neuvième du pays. Elle installe gratuitement des clôtures électriques autour des champs. Près de 3 000 sont déjà posées.",
+      "cover": "ÉLÉPHANTS : CLÔTURES GRATUITES"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Ta sécurité : collision frontale de deux minibus le 30/12/2026 vers midi à Benguié 4, près de Bifoun (Moyen-Ogooué) ; communiqué du gouvernement du 31/12/2026 : 11 morts, 20 blessés, appel au don de sang au Centre national de transfusion sanguine de Libreville et dans les unités transfusionnelles des centres hospitaliers régionaux : https://gabonmediatime.com/accident-de-benguie-le-gouvernement-lance-un-appel-au-don-de-sang/ (Gabon Media Time, 31/12/2026) | https://agpgabon.ga/gabon-accident-a-benguie-4-le-bilan-salourdit-a-11-morts/ (AGP, 31/12/2026) | https://www.gabonreview.com/benguie-4-huit-morts-et-24-blesses-dans-une-collision-frontale-entre-deux-minibus/ (Gabonreview, 31/12/2026, bilan provisoire) | https://union.sonapresse.com/fr/benguie-4-une-collision-entre-deux-bus-fait-huit-morts (L'Union)",
+    "Ton portefeuille : nouveaux prix au 1er janvier 2027, essence de 595 à 795 FCFA, gazole de 575 à 775 FCFA ; réunion de coordination du 29/12/2026 autour du Vice-président du gouvernement Hermann Immongault ; le ministre du Pétrole et du Gaz Clotaire Kondja : autonomie de 3 à 4 jours à la SGEPP, goulot d'étranglement du transport par camions-citernes, appui possible de l'armée ; gestion de l'affluence dans les stations : https://agpgabon.ga/gabon-carburants-le-gouvernement-finalise-les-derniers-reglages-avant-lentree-en-vigueur-des-nouveaux-tarifs-a-la-pompe/ (AGP, 30/12/2026) | https://www.gabonreview.com/carburant-le-transport-par-camions-citernes-principal-defi-avant-le-changement-des-prix/ (Gabonreview, 31/12/2026) | https://gabonmediatime.com/gabon-voeux-a-la-nation-les-4-dossiers-qui-attendent-oligui-nguema/ (Gabon Media Time, 31/12/2026, prix)",
+    "Chef de l'État / la Nation : discours de vœux à la Nation du président Brice Clotaire Oligui Nguema le jeudi 31/12/2026 au soir (bilan 2026 ; attentes sur le carburant, l'eau et l'électricité, l'emploi) : https://agpgabon.ga/gabon-voeux-a-la-nation-le-discours-du-president-oligui-nguema-tres-attendu-ce-jeudi-soir/ (AGP, 31/12/2026) | https://gabonmediatime.com/gabon-voeux-a-la-nation-les-4-dossiers-qui-attendent-oligui-nguema/ (Gabon Media Time, 31/12/2026) ; lancement officiel de la CNT par le chef de l'État le 30/12/2026 : https://www.gabonreview.com/transport-public-au-gabon-la-cnt-entre-officiellement-en-service-avec-des-tarifs-sociaux/ (Gabonreview, 31/12/2026) | https://union.sonapresse.com/fr/transports-la-cnt-entre-en-activite-avec-223-vehicules (L'Union, 31/12/2026)",
+    "Ta santé : communiqué du Conseil national de l'Ordre des médecins (22/12/2026) : fin du moratoire le 31/12/2026 à 13 h, plus de prescription pour les médecins non inscrits au tableau dès le 1er janvier 2027, registre accessible aux assureurs, laboratoires, pharmacies et établissements de soins : https://www.gabonreview.com/ordre-des-medecins-au-gabon-les-medecins-non-inscrits-au-tableau-bientot-prives-de-prescriptions/ (Gabonreview, 22/12/2026) | https://gabonactu.com/blog/2026/12/24/gabon-des-le-1er-janvier-2027-les-medecins-non-inscrits-a-lordre-ne-pourront-plus-prescrire/ (Gabonactu, 24/12/2026) | https://directinfosgabon.com/sante-les-medecins-non-inscrits-a-lordre-des-medecins-du-gabon-interdits-de-prescrire-des-janvier-2027/ (Direct Infos Gabon, 24/12/2026)",
+    "Tes champs : le ministre des Eaux et Forêts chargé du Conflit Homme-Faune, Maurice Ntossui Allogo, inaugure à Lambaréné la 9e base provinciale de gestion du conflit homme-faune ; installation gratuite de clôtures électriques mobiles ; 2 960 clôtures installées dans le pays : https://gabonactu.com/blog/2026/12/31/conflit-homme-faune-lambarene-se-dote-de-sa-9%e1%b5%89-base-provinciale-de-prevention/ (Gabonactu, 31/12/2026) | https://www.gabonreview.com/conflit-homme-faune-le-gabon-renforce-son-dispositif-de-protection-des-agriculteurs/ (Gabonreview, 30/12/2026)"
+  ],
+  "credits": "Info 1 : photos Gabonreview et AGP (31/12/2026) ; Info 2 : photo Gabonreview (31/12/2026) ; Info 3 : photos AGP et L'Union (31/12/2026) ; Info 4 : photo Gabonreview (22/12/2026) ; Info 5 : photos Gabonreview (30/12/2026) et Gabonactu (31/12/2026) ; Ouverture et fin : Unsplash",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Benguie #DonDeSang #SecuriteRoutiere #Carburant #VoeuxALaNation #OrdreDesMedecins #Sante #ConflitHommeFaune #Lambarene"
+}

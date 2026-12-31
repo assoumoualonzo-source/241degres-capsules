@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "31 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Carburant : essence à 795 F et gasoil à 775 F dès le 1er janvier 2027, le ministre Clotaire Kondja assure que les stocks sont sous contrôle",
+  "cover_title": "1ER JANVIER :\nL'ESSENCE\nÀ 795 F",
+  "cover_name": "Clotaire Kondja · Ministre du Pétrole",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 23/07/2026",
+      "kicker": "ACTU GABON",
+      "headline": "ESSENCE\nÀ 795 F",
+      "headline_size": 135,
+      "voice": "Dès demain, l'essence passe à 795 francs. Le ministre du Pétrole rassure. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Clotaire Kondja",
+        "role": "Ministre du Pétrole et du Gaz",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 31/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "STOCKS SOUS\nCONTRÔLE",
+      "voice": "Mardi, lors d'une réunion au gouvernement, Clotaire Kondja a assuré que les stocks de carburant sont sous contrôle : trois à quatre jours d'avance au dépôt. Si les camions ne suffisent pas, l'armée pourrait aider à livrer les stations."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/taxis.jpg",
+      "credit": "Photo : Gabon Media Time · 30/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "200 F DE PLUS\nLE LITRE",
+      "problem": "Essence 795 F, gasoil 775 F le litre dès le 1er janvier",
+      "clear": "Subvention réservée aux ménages, pas aux industriels",
+      "voice": "Dès vendredi, le litre d'essence passe de 595 à 795 francs, et le gasoil de 575 à 775. Le ministre rappelle que l'aide de l'État est pour les ménages. Les transporteurs, eux, parlent déjà d'augmenter leurs tarifs."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Réunion de coordination du 29/12/2026 présidée par le vice-président du gouvernement Hermann Immongault : Clotaire Kondja, ministre du Pétrole et du Gaz, stocks sous contrôle (3 à 4 jours d'autonomie à la SOGAP), appui possible de l'armée pour la logistique, subvention réservée aux ménages, prix de 575 à 775 F et de 595 à 795 F : https://gabonmediatime.com/hausse-des-prix-des-carburants-les-mecanismes-techniques-et-securitaires-se-dessinent/ (Gabon Media Time, 31/12/2026) | https://fr.infosgabon.com/gabon-hausse-des-carburants-le-gouvernement-mobilise-ses-moyens-pour-eviter-une-transition-sous-tension/ (Infos Gabon, 30/12/2026)",
+    "Nouveaux prix au 1er janvier 2027 (essence 595 → 795 F, gasoil 575 → 775 F) et projet de hausse des tarifs des transporteurs : https://www.gabonreview.com/hausse-du-carburant-les-transporteurs-preparent-la-riposte-tarifaire/ (Gabonreview, 30/12/2026) | https://gabonmediatime.com/hausse-des-carburants-les-syndicats-laissent-planer-la-menace-dune-flambee-des-tarifs-de-transport-des-janvier-2027/ (Gabon Media Time, 30/12/2026)",
+    "Photo de Clotaire Kondja : https://www.gabonreview.com/clotaire-kondja-attendu-a-lafrican-energy-week-2026-pour-promouvoir-le-potentiel-offshore-du-gabon/ (Gabonreview, 23/07/2026)"
+  ],
+  "credits": "Photos : Gabonreview (Clotaire Kondja, 23/07/2026), Gabon Media Time (taxis à Libreville, 30/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #PrixDuCarburant #Essence #Transport"
+}

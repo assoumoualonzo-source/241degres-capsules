@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "31 DÉC. 2026",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Frappes américaines sur Cuba : l'ambassadeur Faustin Yves N'Guiend-Mickolo a réuni les 35 étudiants gabonais, Libreville se veut rassurant",
+  "cover_title": "CUBA : NOS 35\nÉTUDIANTS\nEN SÉCURITÉ ?",
+  "cover_name": "F.Y. N'Guiend-Mickolo · Ambassadeur",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonreview · 14/05/2025",
+      "kicker": "ACTU GABON",
+      "headline": "CUBA : NOS\nÉTUDIANTS ?",
+      "headline_size": 130,
+      "voice": "Après les frappes américaines sur Cuba, que deviennent nos 35 étudiants ? On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Faustin Yves N'Guiend-Mickolo",
+        "role": "Ambassadeur du Gabon à Cuba",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 31/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A FAIT",
+      "headline": "IL A RÉUNI\nLES ÉTUDIANTS",
+      "voice": "Dès le 28 décembre, l'ambassadeur du Gabon à Cuba, Faustin Yves N'Guiend-Mickolo, a réuni les étudiants gabonais. Le 29, le ministère des Affaires étrangères a assuré qu'aucune inquiétude particulière n'est signalée dans la communauté."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/etudiants.jpg",
+      "credit": "Photo : Gabon Media Time · 30/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "UN CONTACT\nDIRECT",
+      "problem": "Frappes américaines sur le port de La Havane",
+      "clear": "Les 35 étudiants en lien direct avec l'ambassade",
+      "voice": "Les 35 étudiants sont tous en contact direct avec l'ambassade, pour un suivi régulier. Le conseil aux Gabonais de Cuba : garder son calme, suivre les annonces officielles, et appeler l'ambassade en cas de besoin."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Communiqué du ministère des Affaires étrangères du 29/12/2026 et rencontre de l'ambassadeur Faustin Yves N'Guiend-Mickolo avec les 35 étudiants gabonais (CEGC) le 28/12/2026 : https://gabonactu.com/blog/2026/12/31/cuba-pas-dinquietude-pour-les-35-etudiants-gabonais/ (Gabonactu, 31/12/2026) | https://fr.infosgabon.com/cuba-35-etudiants-gabonais-sous-suivi-diplomatique-apres-les-evenements-de-la-havane/ (Infos Gabon, 30/12/2026) | https://gabonmediatime.com/cuba-libreville-rassure-sur-la-securite-des-35-etudiants-gabonais-apres-lattaque-des-usa-contre-la-havane/ (Gabon Media Time, 30/12/2026)",
+    "Frappes américaines sur une installation militaire du port de La Havane (28/12/2026) : https://www.gabonreview.com/frappes-americaines-a-cuba-la-havane-denonce-une-agression-injustifiee-et-promet-de-riposter/ (Gabonreview, 29/12/2026)",
+    "Photo de l'ambassadeur (archive) : https://www.gabonreview.com/diplomatie-faustin-yves-nguiend-mickolo-prend-officiellement-ses-fonctions-dambassadeur-du-gabon-a-cuba/ (Gabonreview, 14/05/2025)"
+  ],
+  "credits": "Photos : Gabonreview (Faustin Yves N'Guiend-Mickolo, archive du 14/05/2025), Gabon Media Time (communauté gabonaise à l'ambassade, 30/12/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Cuba #EtudiantsGabonais #Diplomatie"
+}

@@ -1,0 +1,112 @@
+{
+  "type": "info",
+  "date": "1er JANV. 2027",
+  "title": "Carburant : l'essence à 795 F depuis ce matin, poulet importé interdit dès aujourd'hui, banques : 23 services gratuits, rougeole : les quartiers mobilisés avant la vaccination, journalistes étrangers : accréditations suspendues : les infos du jour",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ACTU GABON",
+      "headline": "LES INFOS\nDU JOUR",
+      "bands": true,
+      "voice": "Les infos du jour au Gabon. On t'explique."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/1c.jpg",
+      "credit": "Photo : Infos Gabon · 01/01/2027",
+      "focus": [0.45, 0.45],
+      "images": ["shots/1d.jpg", "shots/1b.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 01/01/2027", "Photo : AGP · 01/01/2027"],
+      "image_focus": [[0.52, 0.4], [0.6, 0.5]],
+      "kicker": "1 · TON PORTEFEUILLE",
+      "headline": "ESSENCE À 795 F\nDEPUIS CE MATIN",
+      "problem": "Depuis ce 1er janvier : essence à 795 F, gasoil à 775 F",
+      "clear": "L'État paie encore une partie, le gaz de cuisine ne bouge pas",
+      "voice": "Première info, ton portefeuille. Depuis ce matin, le litre d'essence coûte 795 francs, et le gasoil 775 francs. Hier soir, dans ses vœux, le président Brice Clotaire Oligui Nguema a expliqué cette hausse : aider les prix coûte trop cher à l'État. Mais l'État paie encore une partie du prix. Et le gaz de cuisine ne bouge pas.",
+      "cover": "ESSENCE À 795 F : C'EST PARTI"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/2a.jpg",
+      "credit": "Photo : Gabonactu · 01/01/2027",
+      "focus": [0.5, 0.5],
+      "images": ["shots/2b.jpg"],
+      "image_credits": ["Photo : Direct Infos Gabon · 29/12/2026"],
+      "image_focus": [[0.5, 0.55]],
+      "kicker": "2 · TON ASSIETTE",
+      "headline": "POULET IMPORTÉ :\nC'EST FINI",
+      "problem": "Le poulet de chair importé est interdit depuis ce 1er janvier",
+      "clear": "150 fermes locales aidées, poulet gabonais à 1 750 F le kilo",
+      "voice": "Deuxième info, ton assiette. Depuis aujourd'hui, le Gabon n'importe plus de poulet de chair. C'était décidé depuis mai 2025. Pour le remplacer, 150 fermes gabonaises sont aidées par l'État, dans les neuf provinces. Le poulet local se vend à 1 750 francs le kilo. Le défi : en produire assez, partout, à un bon prix.",
+      "cover": "POULET IMPORTÉ : C'EST FINI"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/3a.jpg",
+      "credit": "Photo : Gabon Media Time · 22/12/2026",
+      "focus": [0.45, 0.4],
+      "kicker": "3 · TA BANQUE",
+      "headline": "BANQUE : 23\nSERVICES GRATUITS",
+      "problem": "Nouvelle règle de la COBAC pour toute la CEMAC dès ce 1er janvier",
+      "clear": "Compte, RIB, salaire, solde, retraits dans ta banque : gratuit",
+      "voice": "Troisième info, ta banque. Depuis aujourd'hui, 23 services de base sont gratuits dans les banques et les microfinances de la zone CEMAC. Ouvrir et tenir ton compte, avoir ton R I B, recevoir ton salaire, regarder ton solde, retirer au guichet de ta banque : zéro franc. Regarde bien ton prochain relevé.",
+      "cover": "BANQUE : 23 SERVICES GRATUITS"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/4a.jpg",
+      "credit": "Photo : Gabonreview · 31/12/2026",
+      "focus": [0.5, 0.45],
+      "images": ["shots/4b.jpg"],
+      "image_credits": ["Photo : Gabon Media Time · 30/12/2026"],
+      "image_focus": [[0.5, 0.45]],
+      "kicker": "4 · TA SANTÉ",
+      "headline": "ROUGEOLE :\nVACCINATION EN VUE",
+      "problem": "La rougeole circule dans le Grand Libreville",
+      "clear": "Chefs de quartier mobilisés pour repérer les enfants non vaccinés",
+      "voice": "Quatrième info, ta santé. La rougeole circule dans le Grand Libreville. Le ministère de la Santé prépare une grande campagne de vaccination. Cette semaine, ses équipes ont rencontré le gouverneur de l'Estuaire, des maires et des chefs de quartier. Leur mission : repérer les enfants qui ne sont pas vaccinés. Ton enfant est malade ? Va au centre de santé.",
+      "cover": "ROUGEOLE : VACCINATION EN VUE"
+    },
+    {
+      "kind": "brief",
+      "image": "shots/5a.jpg",
+      "credit": "Photo : Infos Gabon · 01/01/2027",
+      "focus": [0.5, 0.35],
+      "images": ["shots/5b.jpg"],
+      "image_credits": ["Photo : L'Union · 31/12/2026"],
+      "image_focus": [[0.5, 0.4]],
+      "kicker": "5 · LES MÉDIAS",
+      "headline": "JOURNALISTES\nÉTRANGERS : PAUSE",
+      "problem": "Plus d'accréditation ni de tournage pour les journalistes étrangers",
+      "clear": "Le ministère revoit les règles, exceptions pour les urgences",
+      "lower_third": {
+        "name": "Germain Biahodjow",
+        "role": "Ministre de la Communication et des Médias",
+        "at": 4.5
+      },
+      "voice": "Cinquième info, les médias. Depuis le 31 décembre, le Gabon ne donne plus d'accréditation aux journalistes étrangers, ni d'autorisation de tournage. Le ministre de la Communication, Germain Biahodjow, parle d'une pause pour revoir les règles. Aucune date de reprise n'est donnée. Les médias étrangers déjà installés au Gabon peuvent continuer à diffuser.",
+      "cover": "PRESSE ÉTRANGÈRE : EN PAUSE"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1674212943761-167b76c22c13?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Abonne-toi pour recevoir nos capsules d'informations chaque jour ! Et dis-nous en commentaire ce que tu penses de ces actualités."
+    }
+  ],
+  "sources": [
+    "Ton portefeuille (info du chef de l'État) : hausse de 200 FCFA du litre au 1er janvier 2027, essence à 795 FCFA et gasoil à 775 FCFA ; dans son discours de vœux à la Nation du 31/12/2026, le président Brice Clotaire Oligui Nguema justifie un « rééquilibrage progressif » de la charge du soutien des prix, « l'État continuera néanmoins à subventionner une partie du prix des carburants », « le prix du gaz domestique restera inchangé », suivi des tarifs de transport et des prix de première nécessité : https://agpgabon.ga/gabon-hydrocarbures-la-hausse-de-200-fcfa-du-litre-de-carburant-justifiee-par-un-reequilibrage-budgetaire/ (AGP, 01/01/2027) | https://gabonmediatime.com/hausse-du-carburant-oligui-nguema-defend-un-reequilibrage-progressif-face-a-la-crainte-de-la-vie-chere/ (Gabon Media Time, 31/12/2026) | https://fr.infosgabon.com/gabon-carburant-plus-cher-des-janvier-2027-oligui-nguema-defend-un-choix-de-reequilibrage-budgetaire/ (Infos Gabon, 01/01/2027) ; prix : https://union.sonapresse.com/fr/emmanuel-eyeghe-nze-le-litre-dessence-passera-795-f-cfa-et-celui-du-gasoil-775-francs-cfa-des-le-1r (L'Union)",
+    "Ton assiette : interdiction des importations de poulet de chair à compter du 1er janvier 2027 (Conseil des ministres du 30/05/2025) ; 150 fermes accompagnées dans le cadre du POUFA, réparties dans les neuf provinces ; poulet local à 1 750 FCFA le kilo : https://gabonactu.com/blog/2027/01/01/production-avicole-oligui-nguema-mise-sur-les-fermes-gabonaises/ (Gabonactu, 01/01/2027) | https://directinfosgabon.com/filiere-avicole-150-fermes-mobilisees-pour-accelerer-la-production-locale/ (Direct Infos Gabon, 29/12/2026)",
+    "Ta banque : règlement COBAC R-2026-01 du 29/10/2026, 23 services du service bancaire minimum garanti gratuits dès le 1er janvier 2027 dans les banques, microfinances et établissements de paiement de la CEMAC (ouverture et tenue de compte, RIB, domiciliation du salaire, consultation du solde, retraits en agence et aux distributeurs de son établissement) : https://gabonmediatime.com/cemac-des-le-1er-janvier-2027-23-services-bancaires-deviennent-obligatoirement-gratuits/ (Gabon Media Time, 22/12/2026) | https://directinfosgabon.com/banques-emf-louverture-et-la-tenue-de-compte-gratuits-des-janvier-2027/ (Direct Infos Gabon, 24/12/2026) | https://fr.infosgabon.com/banques-au-gabon-23-services-desormais-gratuits-des-le-1er-janvier-2027/ (Infos Gabon, 28/12/2026)",
+    "Ta santé : flambée de rougeole déclarée le 10/12/2026 dans le Grand Libreville ; les 29 et 30/12/2026, le ministère de la Santé rencontre la gouverneure de l'Estuaire, les maires et les chefs de quartier des 3e et 4e arrondissements pour intensifier la vaccination et repérer les enfants non ou insuffisamment vaccinés, en prélude à une vaste campagne de vaccination : https://www.gabonreview.com/rougeole-le-ministere-de-la-sante-mobilise-les-autorites-locales-du-grand-libreville/ (Gabonreview, 31/12/2026) | https://gabonmediatime.com/rougeole-les-chefs-de-quartiers-du-3eme-arrondissement-sensibilises-sur-la-vaccination/ (Gabon Media Time, 30/12/2026)",
+    "Les médias : communiqué du ministère de la Communication et des Médias (Germain Biahodjow), suspension à compter du 31/12/2026 de l'enregistrement et de la délivrance des accréditations et autorisations de tournage des journalistes et professionnels étrangers des médias, pour réformer le dispositif ; examen dérogatoire des demandes urgentes (événements officiels, diplomatiques, humanitaires) ; pas d'effet sur la diffusion des médias étrangers régulièrement établis ; aucun calendrier de reprise (Infos Gabon) : https://union.sonapresse.com/fr/gabon-le-ministere-de-la-communication-suspend-la-delivrance-des-accreditations-aux-medias (L'Union, 31/12/2026) | https://fr.infosgabon.com/gabon-la-presse-etrangere-face-a-un-nouveau-verrou-administratif/ (Infos Gabon, 01/01/2027)"
+  ],
+  "credits": "Info 1 : photos Infos Gabon, Gabon Media Time (Communication présidentielle) et AGP (01/01/2027) ; Info 2 : photos Gabonactu (01/01/2027) et Direct Infos Gabon (29/12/2026) ; Info 3 : photo Gabon Media Time (22/12/2026) ; Info 4 : photos Gabonreview / ministère de la Santé (31/12/2026) et Gabon Media Time (30/12/2026) ; Info 5 : photos Infos Gabon (01/01/2027) et L'Union (31/12/2026) ; Ouverture et fin : Unsplash",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Carburant #Voeux2027 #Poulet #Banque #CEMAC #Rougeole #Vaccination #Medias"
+}

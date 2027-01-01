@@ -1,0 +1,55 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "1ER JANV. 2027",
+  "title": "Les neuf provinces du Gabon en fête à Libreville 🇬🇦🥁 Plus de 50 artistes pour « Notre Gabon, Nos Racines » à l'Entre Nous Bar, et d'autres rendez-vous promis en 2027 !",
+  "cover_title": "NOTRE GABON,\nNOS RACINES",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1768212566108-4ce4f329e4d2?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "NOS\nRACINES\nEN FÊTE",
+      "voice": "À Libreville, plus de 50 artistes ont fêté nos racines pour finir l'année. On t'explique."
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.jpg",
+      "source": "L'Union · 30/12/2026",
+      "kicker": "26 ET 27 DÉC.",
+      "headline": "NOTRE GABON,\nNOS RACINES",
+      "voice": "Les 26 et 27 décembre, l'Entre Nous Bar a vibré avec « Notre Gabon, Nos Racines ». Musique, cuisine et diversité culturelle : des gens des neuf provinces réunis dans la fraternité.",
+      "image": "shots/01.jpg",
+      "focus": [0.52, 0.4]
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1713592231622-34097be8e1e1?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "ET LA\nSUITE ?",
+      "problem": "26 et 27 déc., Entre Nous Bar, aux Charbonnages",
+      "clear": "De nouvelles activités annoncées pour 2027",
+      "voice": "Ça se passait aux Charbonnages, à Libreville. Sur les réseaux, beaucoup ont salué l'initiative, et l'organisateur annonce déjà de nouvelles activités en 2027."
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1526218626217-dc65a29bb444?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu y étais ? Dis-le en commentaire !",
+      "voice": "Et toi, tu y étais ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (les 26 et 27 décembre 2026 à l'Entre Nous Bar, aux Charbonnages, à Libreville : plus de 50 artistes, musique, diversité culturelle et art culinaire, personnes venues des neuf provinces autour de la fraternité, de la solidarité et du patriotisme, initiative saluée sur les réseaux sociaux, nouvelles activités annoncées par le promoteur pour 2027), page lue le 01/01/2027 : L'Union, « Entre Nous Bar : deux jours de festivités pour finir l'année en beauté », 30/12/2026 : https://union.sonapresse.com/fr/entre-nous-bar-deux-jours-de-festivites-pour-finir-lannee-en-beaute",
+    "Annonce du spectacle « Notre Gabon, Nos Racines » consacré aux neuf provinces, le 26 décembre à l'Entre Nous Bar, page lue le 01/01/2027 : L'Union, « Fin d'année : au rythme des festivités culturelles », 27/12/2026 : https://union.sonapresse.com/fr/fin-dannee-au-rythme-des-festivites-culturelles"
+  ],
+  "credits": "Photo de l'article : L'Union (« Notre Gabon, Nos Racines » à l'Entre Nous Bar). Photos d'illustration : Unsplash (WyteShot, Kusuma, Kamil Feczko).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #NotreGabonNosRacines #NeufProvinces #MusiqueGabonaise #pourtoi",
+  "cover_shot_scene": 1
+}

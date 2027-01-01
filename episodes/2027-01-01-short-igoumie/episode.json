@@ -1,0 +1,63 @@
+{
+  "type": "short",
+  "date": "1ER JANV. 2027",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Igoumié : le ministre Emmanuel Eyeghe Nze veut finaliser vite la convention du complexe de transformation du manganèse, 3 milliards de dollars et 20 000 emplois directs visés",
+  "cover_title": "20 000\nEMPLOIS À\nIGOUMIÉ ?",
+  "cover_name": "Emmanuel Eyeghe Nze · Ministre Industrie",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Infos Gabon · 12/10/2026",
+      "kicker": "ACTU GABON",
+      "headline": "20 000\nEMPLOIS ?",
+      "headline_size": 140,
+      "voice": "Vingt mille emplois promis près de Libreville. Le ministre de l'Industrie accélère. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Emmanuel Eyeghe Nze",
+        "role": "Ministre de l'Industrie, porte-parole du gouvernement",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 30/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL VEUT",
+      "headline": "SIGNER\nVITE",
+      "voice": "Mardi, le ministre de l'Industrie et porte-parole du gouvernement, Emmanuel Eyeghe Nze, a reçu un groupe chinois. Objectif : finaliser vite la convention pour un complexe de transformation du manganèse à Igoumié, dans l'Estuaire. Un projet de trois milliards de dollars."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/brief.jpg",
+      "credit": "Photo : Gabonreview · 30/12/2026",
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "DU TRAVAIL\nÀ LA CLÉ ?",
+      "problem": "Convention pas encore signée avec le groupe chinois",
+      "clear": "20 000 emplois directs visés à terme à Igoumié",
+      "voice": "L'idée : transformer le manganèse gabonais sur place, à Igoumié, près de Libreville. À terme, vingt mille emplois directs sont visés. Mais la convention n'est pas encore signée, et aucune date de début des travaux n'est annoncée."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Rencontre du 29/12/2026 entre Emmanuel Eyeghe Nze, ministre du Commerce, de l'Industrie et de la Transformation, porte-parole du gouvernement, et le groupe chinois LIYU Power (PDG Wang Yuefang) pour finaliser la convention du complexe métallurgique d'Igoumié (Estuaire) : 3 milliards de dollars, 20 000 emplois directs visés à terme : https://gabonmediatime.com/complexe-metallurgique-digoumie-libreville-et-liyu-power-finalisent-la-convention-de-1-800-milliards-de-fcfa/ (Gabon Media Time, 30/12/2026) | https://www.gabonreview.com/igoumie-un-investissement-de-3-milliards-de-dollars-pour-accelerer-la-transformation-du-manganese/ (Gabonreview, 30/12/2026)",
+    "Photo d'Emmanuel Eyeghe Nze : https://fr.infosgabon.com/gabon-emmanuel-eyeghe-nze-le-double-defi-du-commerce/ (Infos Gabon, 12/10/2026)"
+  ],
+  "credits": "Photos : Infos Gabon (Emmanuel Eyeghe Nze, 12/10/2026), Gabonreview (rencontre avec LIYU Power, 30/12/2026). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Igoumié #Manganèse #Emploi #Industrie"
+}

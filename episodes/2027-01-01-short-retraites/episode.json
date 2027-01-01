@@ -1,0 +1,64 @@
+{
+  "type": "short",
+  "date": "1ER JANV. 2027",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Vœux 2027 : Brice Clotaire Oligui Nguema annonce le paiement en janvier des droits gelés de 6 106 bénéficiaires restants, retraités et personnes vivant avec un handicap",
+  "cover_title": "DROITS GELÉS\nPAYÉS EN\nJANVIER ?",
+  "cover_name": "Brice Clotaire Oligui Nguema · Président",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabonactu · 31/12/2026",
+      "kicker": "ACTU GABON",
+      "headline": "PAYÉS EN\nJANVIER ?",
+      "headline_size": 135,
+      "voice": "Droits gelés : le président promet un paiement en janvier. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Brice Clotaire Oligui Nguema",
+        "role": "Président de la République",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabonactu · 31/12/2026",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A PROMIS",
+      "headline": "6 106\nBÉNÉFICIAIRES",
+      "voice": "Jeudi soir, dans ses vœux à la nation, Brice Clotaire Oligui Nguema l'a annoncé : les droits gelés de six mille cent six bénéficiaires restants seront payés au cours du mois de janvier 2027. Il parle des retraités et des personnes vivant avec un handicap."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gactu2.jpg",
+      "credit": "Photo : Gabonactu · 31/12/2026",
+      "focus": [0.7, 0.45],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "L'ARGENT\nATTENDU",
+      "problem": "Droits gelés : 6 106 bénéficiaires toujours en attente",
+      "clear": "Paiement promis au cours du mois de janvier 2027",
+      "voice": "Concrètement, ces personnes attendent des sommes qui leur sont dues. Ce paiement poursuit la régularisation des dossiers des retraités. Le montant n'a pas été précisé. Si tu es concerné, surveille ton compte en janvier. Fin janvier, on verra si la promesse est tenue."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Vœux à la nation du 31/12/2026, annonce du paiement des droits gelés de 6 106 bénéficiaires restants au cours du mois de janvier 2027 (retraités et personnes vivant avec un handicap) : https://gabonactu.com/blog/2026/12/31/oligui-nguema-annonce-le-paiement-des-droits-de-6-106-retraites-restants-pour-janvier-2027 (Gabonactu, 31/12/2026) | https://www.union.sonapresse.com/node/30300 (L'Union, texte du discours, 31/12/2026)",
+    "Texte intégral des vœux 2027 : https://gabonactu.com/blog/2026/12/31/discours-integral-des-voeux-2027-a-la-nation-de-brice-clotaire-oligui-nguema/ (Gabonactu, 31/12/2026)"
+  ],
+  "credits": "Photos : Gabonactu / Communication présidentielle (Brice Clotaire Oligui Nguema, 31/12/2026), Gabonactu (siège de la CNSS à Libreville, 31/12/2026). Capture d'écran : Gabonactu.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #OliguiNguema #Voeux2027 #Retraités #Retraite"
+}

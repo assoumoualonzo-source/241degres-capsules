@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "2 JANV. 2027",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Germain Biahodjow, ministre de la Communication et des Médias, suspend temporairement les nouvelles accréditations et autorisations de tournage des journalistes étrangers",
+  "cover_title": "PRESSE\nÉTRANGÈRE :\nACCÈS GELÉ ?",
+  "cover_name": "Germain Biahodjow · Min. Communication",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : Gabon Media Time · 01/01/2027",
+      "kicker": "ACTU GABON",
+      "headline": "ACCÈS\nGELÉ ?",
+      "headline_size": 135,
+      "voice": "Pour l'instant, plus de nouvelles accréditations pour la presse étrangère. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Germain Biahodjow",
+        "role": "Ministre de la Communication et des Médias",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Gabon Media Time · 01/01/2027",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DÉCIDÉ",
+      "headline": "PAUSE SANS\nDATE DE FIN",
+      "voice": "Jeudi 31 décembre, le ministre de la Communication et des Médias, Germain Biahodjow, a signé un arrêté. Il suspend, à titre temporaire, les nouvelles accréditations et autorisations de tournage des journalistes étrangers. Le ministère parle d'une réforme des procédures. Aucune date de reprise n'est fixée."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/gmt_b.jpg",
+      "credit": "Photo : Gabon Media Time · 01/01/2027",
+      "focus": [
+        0.43,
+        0.3
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "MOINS DE\nREPORTAGES ?",
+      "problem": "Nouvelles accréditations de la presse étrangère gelées",
+      "clear": "Dérogations possibles pour les événements officiels",
+      "voice": "Concrètement, les médias étrangers déjà installés peuvent continuer à diffuser. Des dérogations restent possibles pour les événements officiels ou humanitaires. La mesure tombe quatre jours après un reportage critique du journal Le Monde, mais le ministère ne fait pas le lien."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Arrêté du 31/12/2026 suspendant la délivrance des accréditations et autorisations de tournage aux journalistes et professionnels étrangers des médias : https://gabonmediatime.com/gabon-germain-biahodjow-suspend-la-delivrance-des-accreditations-aux-journalistes-etrangers/ (Gabon Media Time, 01/01/2027) | https://www.gabonreview.com/gabon-les-accreditations-des-journalistes-etrangers-suspendues-dans-un-climat-de-tension-mediatique/ (Gabonreview, 01/01/2027)",
+    "Orthographe du nom du ministre : https://agpgabon.ga/gabon-audition-parlementaire-germain-biahodjow-defend-le-texte-sur-la-reorganisation-de-la-hac-devant-les-deputes/ (AGP)"
+  ],
+  "credits": "Photos : Gabon Media Time (Germain Biahodjow, photo d'archive publiée le 01/01/2027). Capture d'écran : Gabon Media Time.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #Biahodjow #Presse #LibertéDeLaPresse #Médias"
+}

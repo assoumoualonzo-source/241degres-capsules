@@ -1,0 +1,67 @@
+{
+  "type": "short",
+  "date": "2 JANV. 2027",
+  "cover_style": "portrait",
+  "cover_pill": "ACTU GABON",
+  "cover_image_scene": 0,
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "voice_ref": "assets/voix/stephane_se.json",
+  "title": "Vœux 2027 : Raphaël Edzang, président du RPG, plaide pour une République fédérale gabonaise et l'autonomie des provinces",
+  "cover_title": "UN GABON\nFÉDÉRAL ?\nL'IDÉE DU RPG",
+  "cover_name": "Raphaël Edzang · Président du RPG",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "shots/portrait.jpg",
+      "credit": "Photo : AGP · 01/01/2027",
+      "kicker": "ACTU GABON",
+      "headline": "UN GABON\nFÉDÉRAL ?",
+      "headline_size": 135,
+      "voice": "L'opposant Raphaël Edzang veut des provinces qui décident et gèrent leur budget. On t'explique.",
+      "bands": true,
+      "lower_third": {
+        "name": "Raphaël Edzang",
+        "role": "Président du Rassemblement pour le Gabon (RPG)",
+        "at": 1.3
+      }
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "AGP · 01/01/2027",
+      "image": "shots/portrait.jpg",
+      "kicker": "CE QU'IL A DIT",
+      "headline": "PROVINCES\nAUTONOMES",
+      "voice": "Jeudi, dans son message de vœux, le président du R P G, Raphaël Edzang, a évoqué une République fédérale gabonaise. Chaque province aurait son autonomie administrative, budgétaire et de décision. Il propose aussi un conseil des sages au sommet de l'État."
+    },
+    {
+      "kind": "brief",
+      "image": "shots/agp.jpg",
+      "credit": "Photo : AGP · 01/01/2027",
+      "focus": [
+        0.55,
+        0.45
+      ],
+      "kicker": "CE QUE ÇA CHANGE",
+      "headline": "ET DANS TA\nPROVINCE ?",
+      "problem": "Son constat : exode rural, matières premières exportées",
+      "clear": "Sa réponse : provinces autonomes, transformation locale",
+      "voice": "Son idée : que chaque province valorise ses ressources, bâtisse ses infrastructures et réponde elle-même aux besoins de ses habitants. Il veut aussi transformer les matières premières sur place, pour freiner l'exode rural. Pour l'instant, c'est une proposition d'opposition, pas une réforme."
+    },
+    {
+      "kind": "cta",
+      "image": "shots/portrait.jpg",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Ton avis en commentaire !",
+      "voice": "Et toi, tu en penses quoi ? Dis-le en commentaire, et abonne-toi pour ne rien rater !"
+    }
+  ],
+  "sources": [
+    "Message de vœux de Raphaël Edzang, président du RPG, du 31/12/2026 (République fédérale gabonaise, autonomie des provinces, conseil des sages, transformation locale des matières premières) : https://agpgabon.ga/gabon-voeux-du-nouvel-an-raphael-edzang-plaide-pour-lautonomie-des-provinces-et-la-transformation-sur-place-des-matieres-premieres/ (AGP, 01/01/2027)",
+    "Raphaël Edzang à la tête du RPG : https://gabonactu.com/blog/2026/06/27/raphael-edzang-officiellement-investi-a-la-tete-du-rpg/ (Gabonactu, 27/06/2026) | https://www.gabonreview.com/rpg-raphael-edzang-devoile-son-manifeste-du-renouveau/ (Gabonreview)"
+  ],
+  "credits": "Photos : AGP (Raphaël Edzang, 01/01/2027). Capture d'écran : AGP.",
+  "hashtags": "#Gabon #Libreville #241degres #ActuGabon #InfoGabon #pourtoi #RPG #Edzang #Fédéralisme #Décentralisation #Opposition"
+}

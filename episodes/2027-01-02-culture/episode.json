@@ -1,0 +1,55 @@
+{
+  "type": "culture",
+  "cover_style": "short",
+  "cover_pill": "CULTURE",
+  "cover_pill_color": "green",
+  "cover_image_scene": 1,
+  "date": "2 JANV. 2027",
+  "title": "Le rap gabonais finit l'année en beauté 🎤🇬🇦 Eboloko dévoile le clip de « Jackpot » avec Kôba Building, tourné au Maroc !",
+  "cover_title": "EBOLOKO ×\nKÔBA BUILDING",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+5%",
+  "scenes": [
+    {
+      "kind": "hook",
+      "image": "https://images.unsplash.com/photo-1656283384093-1e227e621fad?w=2400&q=85",
+      "kicker": "CULTURE",
+      "headline": "JACKPOT\nPOUR LE\nRAP 241",
+      "voice": "Une légende et la relève du rap gabonais enfin réunies dans un clip. On t'explique !"
+    },
+    {
+      "kind": "screen",
+      "shot": "shots/01.png",
+      "source": "Star241 · 01/01/2027",
+      "kicker": "31 DÉCEMBRE",
+      "headline": "EBOLOKO ×\nKÔBA BUILDING",
+      "voice": "Ce jeudi 31 décembre, Eboloko a dévoilé le clip de « Jackpot », avec Kôba Building, le patron de GhettoBling. Pour le jeune rappeur, c'est un rêve : « merci légende », a-t-il écrit.",
+      "image": "shots/01.png",
+      "focus": [0.5, 0.3]
+    },
+    {
+      "kind": "brief",
+      "image": "https://images.unsplash.com/photo-1577648884063-1d3d1477b8a7?w=2400&q=85",
+      "kicker": "PRATIQUE",
+      "headline": "OÙ LE\nVOIR ?",
+      "problem": "Son sorti en audio le 21 mars 2026",
+      "clear": "Clip tourné au Maroc, à voir sur YouTube",
+      "voice": "Le son est sorti en audio le 21 mars 2026. Le clip a été tourné au Maroc en juin, sur une prod de Marshall Cyano. À voir sur YouTube !"
+    },
+    {
+      "kind": "cta",
+      "image": "https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?w=2400&q=85",
+      "kicker": "ABONNE-TOI",
+      "headline": "@241degres",
+      "sub": "Tu as vu le clip ? Dis-le en commentaire !",
+      "voice": "Et toi, tu as vu le clip ? Dis-le en commentaire, et abonne-toi pour ne rien rater de la culture au Gabon !"
+    }
+  ],
+  "sources": [
+    "Photo et infos (clip de « Jackpot » dévoilé par Eboloko le jeudi 31 décembre 2026, collaboration avec Kôba Building, patron de GhettoBling ; message d'Eboloko sur Facebook « Une collaboration dont j'ai rêvé. Aujourd'hui je viens de réaliser un de mes plus grands rêves, merci #LEGENDE » ; production Marshall Cyano, arrangements Thanos ; audio dévoilé le 21 mars 2026 sur la chaîne officielle de Kôba Building ; clip tourné au Maroc en juin), page lue le 02/01/2027 : Star241, « Avec « Jackpot », Eboloko réalise son rêve de partager le micro avec Kôba Building », 01/01/2027 : https://star241.com/avec-jackpot-eboloko-realise-son-reve-de-partager-le-micro-avec-koba-building-14962.html",
+    "Orthographe du titre et des artistes (« Jackpot (feat. Eboloko) - Kôba Building »), page de recherche lue le 02/01/2027 : Shazam : https://www.shazam.com/song/1893082709/jackpot-feat-eboloko"
+  ],
+  "credits": "Photo de l'article : Star241 (image du clip « Jackpot », Eboloko et Kôba Building). Photos d'illustration : Unsplash (eldhose kuriyan, A J., Samuel Regan-Asante).",
+  "hashtags": "#Gabon #Libreville #241degres #CultureGabon #RapGabonais #Eboloko #KobaBuilding #Jackpot #pourtoi",
+  "cover_shot_scene": 1
+}
